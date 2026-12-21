@@ -3,8 +3,8 @@
   "license_bucket": "cc_by_sa",
   "license_summary": "CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generated_at": "2026-12-21T13:28:36Z",
-  "total_assets": 5,
+  "generated_at": "2026-12-21T15:20:26Z",
+  "total_assets": 11,
   "assets": [
     {
       "asset_id": "oga_ccbysa_re_laser_rifle",
@@ -74,8 +74,8 @@
       },
       "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 10,055,625 B (4,124 tris) -> WEB 156,316 B (4,124 tris, meshopt) / VR 98,500 B (4,124 tris, 1 drawcalls) + COLLISION mesh.",
       "original_checksum_sha256": "f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2",
-      "downloaded_at": "2026-12-21T13:06:00Z",
-      "verified_at": "2026-12-21T13:06:00Z",
+      "downloaded_at": "2026-12-21T14:55:35Z",
+      "verified_at": "2026-12-21T14:55:35Z",
       "tags": [
         "opengameart",
         "cc-by-sa",
@@ -156,6 +156,155 @@
       }
     },
     {
+      "asset_id": "oga_ccbysa_hamburger",
+      "name": "HAMBURGER",
+      "name_ko": "HAMBURGER (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by mightydinosaurcol on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (HAMBURGER, 제작: mightydinosaurcol).",
+      "category": "prop",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "mightydinosaurcol",
+      "source_url": "https://opengameart.org/content/hamburger-1",
+      "original_download_url": "https://opengameart.org/sites/default/files/buns.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'HAMBURGER' by mightydinosaurcol (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/hamburger-1) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'HAMBURGER' by mightydinosaurcol (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/hamburger-1) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 1052,
+        "triangles": 1332,
+        "materials": 3,
+        "texture_resolution": 1024,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": true,
+        "bounding_box": {
+          "min": [
+            -0.2772,
+            0,
+            -0.2772
+          ],
+          "max": [
+            0.2772,
+            0.3292,
+            0.2772
+          ],
+          "size": [
+            0.5545,
+            0.3292,
+            0.5545
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,382,567 B (1,332 tris) -> WEB 153,080 B (1,332 tris, meshopt) / VR 82,888 B (1,332 tris, 3 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "a0a39207f45fc0e2fe6346b3f70d98d1a1bd4a357dd225238031f7e9fd35045e",
+      "downloaded_at": "2026-12-21T14:56:32Z",
+      "verified_at": "2026-12-21T14:56:32Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "prop",
+        "hamburger"
+      ],
+      "preview_image": "assets/prop/oga_ccbysa_hamburger/preview.png",
+      "turntable_image": "assets/prop/oga_ccbysa_hamburger/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 26788,
+          "vertices": 225,
+          "triangles": 398,
+          "draw_calls": 3,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "f64c2e7fc0de2ac984472893eba7201d0d8cbf5fb8297893e3ecb0cd2d42536d",
+          "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 204616,
+          "vertices": 1052,
+          "triangles": 1332,
+          "draw_calls": 3,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "e724b3fa1bc004044add8a3faa1a58183503075001223b9b49134ad397be94ae"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1615936,
+          "vertices": 1052,
+          "triangles": 1332,
+          "draw_calls": 3,
+          "texture_max_res": 1024,
+          "compression": "none",
+          "checksum": "0f031f5937b26086c02b05ecbfb966eb419f3fb63f2814b5cb69f414b345200a"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 3382567,
+          "vertices": 1052,
+          "triangles": 1332,
+          "draw_calls": 3,
+          "texture_max_res": 1024,
+          "compression": "original",
+          "checksum": "a0a39207f45fc0e2fe6346b3f70d98d1a1bd4a357dd225238031f7e9fd35045e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 82888,
+          "vertices": 1052,
+          "triangles": 1332,
+          "draw_calls": 3,
+          "texture_max_res": 512,
+          "compression": "meshopt",
+          "checksum": "03750dc954713fa66365127079b1cf30f4d4e545cdda8f33ee3dc1ffb46b8bdf",
+          "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 153080,
+          "vertices": 1052,
+          "triangles": 1332,
+          "draw_calls": 3,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "7d8f03744d8e7495bc58c3c6e78d51a7def4a55e4467e1c65b6370935882896e",
+          "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "oga_ccbysa_low_poly_boat",
       "name": "Low Poly Boat",
       "name_ko": "Low Poly Boat (OpenGameArt CC BY-SA)",
@@ -223,8 +372,8 @@
       },
       "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,900 B (306 tris) -> WEB 5,248 B (306 tris, meshopt) / VR 5,096 B (306 tris, 1 drawcalls) + COLLISION mesh.",
       "original_checksum_sha256": "b6a475d64046eae5799052cbaab230567a9b27f042a976364e0fca8129393b11",
-      "downloaded_at": "2026-12-21T13:06:04Z",
-      "verified_at": "2026-12-21T13:06:04Z",
+      "downloaded_at": "2026-12-21T14:55:42Z",
+      "verified_at": "2026-12-21T14:55:42Z",
       "tags": [
         "opengameart",
         "cc-by-sa",
@@ -305,11 +454,11 @@
       }
     },
     {
-      "asset_id": "oga_ccbysa_mining_unit",
-      "name": "Mining Unit",
-      "name_ko": "Mining Unit (OpenGameArt CC BY-SA)",
-      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
-      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Mining Unit, 제작: IllusionOfMana).",
+      "asset_id": "oga_ccbysa_overtone",
+      "name": "Overtone",
+      "name_ko": "Overtone (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by Kyratech on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Overtone, 제작: Kyratech).",
       "category": "prop",
       "subcategory": "opengameart_3d",
       "asset_tier": "A",
@@ -317,15 +466,15 @@
       "region": "Global",
       "location": "",
       "provider": "OpenGameArt.org (CC BY-SA Contributors)",
-      "author": "IllusionOfMana",
-      "source_url": "https://opengameart.org/content/mining-unit",
-      "original_download_url": "https://opengameart.org/sites/default/files/MineUnit.zip",
+      "author": "Kyratech",
+      "source_url": "https://opengameart.org/content/overtone",
+      "original_download_url": "https://opengameart.org/sites/default/files/overtone_sources.zip",
       "license": "CC BY-SA 4.0",
       "license_bucket": "cc_by_sa",
       "license_grade": "YELLOW",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "copyright_notice": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
-      "attribution": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "copyright_notice": "'Overtone' by Kyratech (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/overtone) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Overtone' by Kyratech (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/overtone) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
       "rights": {
         "free_download": "allowed",
         "commercial_use": "allowed",
@@ -341,115 +490,115 @@
       },
       "geometry": {
         "format": "ZIP",
-        "vertices": 21510,
-        "triangles": 20058,
-        "materials": 8,
-        "texture_resolution": 0,
-        "has_texture": false,
+        "vertices": 570,
+        "triangles": 528,
+        "materials": 1,
+        "texture_resolution": 1,
+        "has_texture": true,
         "has_pbr": true,
         "has_animation": false,
         "bounding_box": {
           "min": [
-            -0.2051,
+            -0.0682,
             0,
-            -0.3336
+            -0.0833
           ],
           "max": [
-            0.2051,
-            0.1862,
-            0.3336
+            0.0682,
+            0.0463,
+            0.0833
           ],
           "size": [
-            0.4101,
-            0.1862,
-            0.6672
+            0.1364,
+            0.0463,
+            0.1666
           ],
           "unit": "m"
         },
         "real_world_scale": false,
-        "quality_score": 75.0,
+        "quality_score": 93.0,
         "game_ready_score": 90.0
       },
-      "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,532,109 B (20,058 tris) -> WEB 154,172 B (15,080 tris, meshopt) / VR 107,224 B (8,446 tris, 8 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450",
-      "downloaded_at": "2026-12-21T13:06:03Z",
-      "verified_at": "2026-12-21T13:06:03Z",
+      "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 2,151,955 B (528 tris) -> WEB 8,736 B (528 tris, meshopt) / VR 8,560 B (528 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "59fe1b4105716127e85aedde00e137146176bc42f5556f5315bf05fa1a979a6d",
+      "downloaded_at": "2026-12-21T14:54:05Z",
+      "verified_at": "2026-12-21T14:54:05Z",
       "tags": [
         "opengameart",
         "cc-by-sa",
         "sharealike",
         "game-asset",
         "prop",
-        "mining_unit"
+        "overtone"
       ],
-      "preview_image": "assets/prop/oga_ccbysa_mining_unit/preview.png",
-      "turntable_image": "assets/prop/oga_ccbysa_mining_unit/turntable.png",
+      "preview_image": "assets/prop/oga_ccbysa_overtone/preview.png",
+      "turntable_image": "assets/prop/oga_ccbysa_overtone/turntable.png",
       "variants": {
         "COLLISION": {
           "format": "GLB",
-          "file_size": 285788,
-          "vertices": 10258,
-          "triangles": 6410,
+          "file_size": 14144,
+          "vertices": 440,
+          "triangles": 400,
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "bd6760a839edbf28587978619f4173b2760e09c0640f6c089f2064ff14e0a0ca",
-          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
+          "checksum": "e8b7120810909d205febb7761062f5580031457d76651408e13393550a7ab352",
+          "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_collision.glb"
         },
         "DESKTOP": {
           "format": "GLB",
-          "file_size": 763500,
-          "vertices": 21510,
-          "triangles": 20058,
-          "draw_calls": 8,
+          "file_size": 18304,
+          "vertices": 570,
+          "triangles": 528,
+          "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+          "checksum": "2d26f615557990690ec0d9d667529a5f3db8bc6be61c3103ed2d836addea003b"
         },
         "MASTER": {
           "format": "GLB",
-          "file_size": 763500,
-          "vertices": 21510,
-          "triangles": 20058,
-          "draw_calls": 8,
+          "file_size": 18304,
+          "vertices": 570,
+          "triangles": 528,
+          "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+          "checksum": "2d26f615557990690ec0d9d667529a5f3db8bc6be61c3103ed2d836addea003b"
         },
         "SOURCE": {
           "format": "ZIP",
-          "file_size": 1532109,
-          "vertices": 21510,
-          "triangles": 20058,
-          "draw_calls": 8,
-          "texture_max_res": 0,
+          "file_size": 2151955,
+          "vertices": 570,
+          "triangles": 528,
+          "draw_calls": 1,
+          "texture_max_res": 1,
           "compression": "original",
-          "checksum": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450"
+          "checksum": "59fe1b4105716127e85aedde00e137146176bc42f5556f5315bf05fa1a979a6d"
         },
         "VR": {
           "format": "GLB",
-          "file_size": 107224,
-          "vertices": 11787,
-          "triangles": 8446,
-          "draw_calls": 8,
+          "file_size": 8560,
+          "vertices": 570,
+          "triangles": 528,
+          "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "d37ccd06d6860dbdef70503214f4bca5de1076d9b5d75a5f4b7159ec54b12105",
-          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
+          "checksum": "9ddc27cb2bf08e5891a2716eeecf17e3912f1945a3352b57a15ed87980dbee1c",
+          "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_vr.glb"
         },
         "WEB": {
           "format": "GLB",
-          "file_size": 154172,
-          "vertices": 16977,
-          "triangles": 15080,
-          "draw_calls": 8,
+          "file_size": 8736,
+          "vertices": 570,
+          "triangles": 528,
+          "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "9dfed4098828a4e798db9acb11a4a27f4b837dcb83235dbf91045248ea852b09",
-          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
+          "checksum": "cc61aabcb2fbfadb20513fde055f0c26dee78ca755416064455c8cea5415029b",
+          "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_web.glb"
         }
       }
     },
@@ -490,39 +639,39 @@
       },
       "geometry": {
         "format": "ZIP",
-        "vertices": 9584,
+        "vertices": 9630,
         "triangles": 9808,
         "materials": 2,
-        "texture_resolution": 0,
-        "has_texture": false,
+        "texture_resolution": 1,
+        "has_texture": true,
         "has_pbr": true,
         "has_animation": false,
         "bounding_box": {
           "min": [
-            -0.5001,
+            -0.005,
             0,
-            -1.3284
+            -0.0144
           ],
           "max": [
-            0.5001,
-            2.8447,
-            1.3284
+            0.005,
+            0.0323,
+            0.0144
           ],
           "size": [
-            1.0002,
-            2.8447,
-            2.6567
+            0.01,
+            0.0323,
+            0.0288
           ],
           "unit": "m"
         },
         "real_world_scale": false,
-        "quality_score": 75.0,
+        "quality_score": 93.0,
         "game_ready_score": 90.0
       },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 90,332 B (9,808 tris, meshopt) / VR 90,152 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 108,160 B (9,634 tris, meshopt) / VR 95,704 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
       "original_checksum_sha256": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2",
-      "downloaded_at": "2026-12-21T13:06:42Z",
-      "verified_at": "2026-12-21T13:06:42Z",
+      "downloaded_at": "2026-12-21T14:56:20Z",
+      "verified_at": "2026-12-21T14:56:20Z",
       "tags": [
         "opengameart",
         "cc-by-sa",
@@ -536,69 +685,814 @@
       "variants": {
         "COLLISION": {
           "format": "GLB",
-          "file_size": 71332,
-          "vertices": 2572,
-          "triangles": 1416,
+          "file_size": 100400,
+          "vertices": 3507,
+          "triangles": 2508,
           "draw_calls": 1,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "16930437912fdeea96ca4e921340db047e1605aa5be5df4feb63bba4845144f6",
+          "checksum": "1180276abb42bae0a2e86ea67aee1bf4c4917953ada87a91edd9b6e41884b05a",
           "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb"
         },
         "DESKTOP": {
           "format": "GLB",
-          "file_size": 349672,
-          "vertices": 9584,
-          "triangles": 9808,
-          "draw_calls": 2,
+          "file_size": 282084,
+          "vertices": 9282,
+          "triangles": 9634,
+          "draw_calls": 60,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+          "checksum": "a1447d40301e4dee9629b611df00b6bf181f15949f9c94d4a4340438c7a88157"
         },
         "MASTER": {
           "format": "GLB",
-          "file_size": 349672,
-          "vertices": 9584,
-          "triangles": 9808,
-          "draw_calls": 2,
+          "file_size": 282084,
+          "vertices": 9282,
+          "triangles": 9634,
+          "draw_calls": 60,
           "texture_max_res": 0,
           "compression": "none",
-          "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+          "checksum": "a1447d40301e4dee9629b611df00b6bf181f15949f9c94d4a4340438c7a88157"
         },
         "SOURCE": {
           "format": "ZIP",
           "file_size": 591299,
-          "vertices": 9584,
+          "vertices": 9630,
           "triangles": 9808,
-          "draw_calls": 2,
-          "texture_max_res": 0,
+          "draw_calls": 65,
+          "texture_max_res": 1,
           "compression": "original",
           "checksum": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2"
         },
         "VR": {
           "format": "GLB",
-          "file_size": 90152,
-          "vertices": 9584,
+          "file_size": 95704,
+          "vertices": 9630,
           "triangles": 9808,
           "draw_calls": 2,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "41f3b0ce0c5d9c881d782231700713ee77b2b520bb9683947e2d619b78adeb0f",
+          "checksum": "35428c44bde0b0c5efb371ec0ad60759a8b1b854e3db06bcb7cfa216c72326fc",
           "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb"
         },
         "WEB": {
           "format": "GLB",
-          "file_size": 90332,
-          "vertices": 9584,
-          "triangles": 9808,
+          "file_size": 108160,
+          "vertices": 9282,
+          "triangles": 9634,
+          "draw_calls": 60,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "92be946b14f321768de90dac269e2ecbeb7d292a7879244a9f38e0819f62d52b",
+          "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_old_oak_tree",
+      "name": "Old oak tree",
+      "name_ko": "Old oak tree (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by Julius on OpenGameArt.org under CC BY-SA 3.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Old oak tree, 제작: Julius).",
+      "category": "nature",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "Julius",
+      "source_url": "https://opengameart.org/content/old-oak-tree",
+      "original_download_url": "https://opengameart.org/sites/default/files/jkm_oaktree.zip",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "copyright_notice": "'Old oak tree' by Julius (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/old-oak-tree) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'Old oak tree' by Julius (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/old-oak-tree) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 631,
+        "triangles": 555,
+        "materials": 1,
+        "texture_resolution": 2,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -106.0313,
+            0,
+            -140.7969
+          ],
+          "max": [
+            106.0313,
+            206.8281,
+            140.7969
+          ],
+          "size": [
+            212.0625,
+            206.8281,
+            281.5938
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 88.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 975,552 B (555 tris) -> WEB 18,668 B (555 tris, meshopt) / VR 17,972 B (555 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "91a9d7ba54bb990fad8a6e06ceb84d0f558c44b43f94caf1dc5ae69726df0e3c",
+      "downloaded_at": "2026-12-21T15:02:47Z",
+      "verified_at": "2026-12-21T15:02:47Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "nature",
+        "old_oak_tree"
+      ],
+      "preview_image": "assets/nature/oga_ccbysa_old_oak_tree/preview.png",
+      "turntable_image": "assets/nature/oga_ccbysa_old_oak_tree/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 11832,
+          "vertices": 631,
+          "triangles": 555,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b4b259504983145a87a9311a6736933da92fbff20610f42fdc8a81e624fc43b0",
+          "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 41428,
+          "vertices": 1665,
+          "triangles": 555,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0b045655fc9bf957fc750d3c95dad961f98943a1dbbbc96f28429453cf959ff7"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 41428,
+          "vertices": 1665,
+          "triangles": 555,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0b045655fc9bf957fc750d3c95dad961f98943a1dbbbc96f28429453cf959ff7"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 975552,
+          "vertices": 631,
+          "triangles": 555,
+          "draw_calls": 2,
+          "texture_max_res": 2,
+          "compression": "original",
+          "checksum": "91a9d7ba54bb990fad8a6e06ceb84d0f558c44b43f94caf1dc5ae69726df0e3c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 17972,
+          "vertices": 1665,
+          "triangles": 555,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "7345b1774d9b47c3d67247564276adb4a96ba062582985a8e026e01536d2bd39",
+          "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 18668,
+          "vertices": 1665,
+          "triangles": 555,
           "draw_calls": 2,
           "texture_max_res": 0,
           "compression": "meshopt",
-          "checksum": "056be3a5509b9731de00f173d45f7cc92c9eb601311e834c280ce334a27dd798",
-          "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
+          "checksum": "5f2ac96983889f8b9e6d4e2fafc725e5a268570bb827361416264da4c9893bbb",
+          "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_mining_unit",
+      "name": "Mining Unit",
+      "name_ko": "Mining Unit (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Mining Unit, 제작: IllusionOfMana).",
+      "category": "prop",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "IllusionOfMana",
+      "source_url": "https://opengameart.org/content/mining-unit",
+      "original_download_url": "https://opengameart.org/sites/default/files/MineUnit.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 21919,
+        "triangles": 20058,
+        "materials": 8,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": true,
+        "bounding_box": {
+          "min": [
+            -0.2051,
+            0,
+            -0.3336
+          ],
+          "max": [
+            0.2051,
+            0.1862,
+            0.3336
+          ],
+          "size": [
+            0.4101,
+            0.1862,
+            0.6672
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 80.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,532,109 B (20,058 tris) -> WEB 267,856 B (15,690 tris, meshopt) / VR 241,876 B (12,068 tris, 84 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450",
+      "downloaded_at": "2026-12-21T14:55:40Z",
+      "verified_at": "2026-12-21T14:55:40Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "prop",
+        "mining_unit"
+      ],
+      "preview_image": "assets/prop/oga_ccbysa_mining_unit/preview.png",
+      "turntable_image": "assets/prop/oga_ccbysa_mining_unit/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 359016,
+          "vertices": 9904,
+          "triangles": 6643,
+          "draw_calls": 82,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "da499f82c73bb3436d55519eef7ca160028fa769d36d014f2538878065a90d0c",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 656392,
+          "vertices": 19485,
+          "triangles": 18554,
+          "draw_calls": 84,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "f5f89b8b4eb6e7bad7b31cdaf5d55af7aeb4122ddc2db9f132653c7927ab70c1"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 656392,
+          "vertices": 19485,
+          "triangles": 18554,
+          "draw_calls": 84,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "f5f89b8b4eb6e7bad7b31cdaf5d55af7aeb4122ddc2db9f132653c7927ab70c1"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 1532109,
+          "vertices": 21919,
+          "triangles": 20058,
+          "draw_calls": 90,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 241876,
+          "vertices": 14270,
+          "triangles": 12068,
+          "draw_calls": 84,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5ad30f73fef4446f915aabe63a8f3f7139918467daf2147bcd4384edaee98eb7",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 267856,
+          "vertices": 16687,
+          "triangles": 15690,
+          "draw_calls": 84,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "fa449e79473688dab1fbbd10d448499fff4f54811bba04ef4d21dc762b737b83",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_simple_house_objects",
+      "name": "Simple House Objects",
+      "name_ko": "Simple House Objects (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Simple House Objects, 제작: IllusionOfMana).",
+      "category": "architecture",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "IllusionOfMana",
+      "source_url": "https://opengameart.org/content/simple-house-objects",
+      "original_download_url": "https://opengameart.org/sites/default/files/3D%20Home%20Objects.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Simple House Objects' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/simple-house-objects) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Simple House Objects' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/simple-house-objects) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 4494,
+        "triangles": 5392,
+        "materials": 3,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.0717,
+            0,
+            -0.0283
+          ],
+          "max": [
+            0.0717,
+            0.0566,
+            0.0283
+          ],
+          "size": [
+            0.1434,
+            0.0566,
+            0.0566
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 364,119 B (5,392 tris) -> WEB 68,592 B (5,392 tris, meshopt) / VR 52,768 B (5,392 tris, 3 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "0f5b70ab506965e4f462ac69d79fbd9f59d8ce264cde489731ec8c67abbd222e",
+      "downloaded_at": "2026-12-21T14:56:23Z",
+      "verified_at": "2026-12-21T14:56:23Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "architecture",
+        "simple_house_objects"
+      ],
+      "preview_image": "assets/architecture/oga_ccbysa_simple_house_objects/preview.png",
+      "turntable_image": "assets/architecture/oga_ccbysa_simple_house_objects/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 67128,
+          "vertices": 2238,
+          "triangles": 2032,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "be7d0df998d8be53ae9fc1d9281bc0b474de7edc1756fa339fbbcd5fedffb535",
+          "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 151788,
+          "vertices": 4494,
+          "triangles": 5392,
+          "draw_calls": 15,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d29c0d9747128f5dbca6a46da501f3c22a61c53565a7c384d319d26534763c4b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 151788,
+          "vertices": 4494,
+          "triangles": 5392,
+          "draw_calls": 15,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d29c0d9747128f5dbca6a46da501f3c22a61c53565a7c384d319d26534763c4b"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 364119,
+          "vertices": 4494,
+          "triangles": 5392,
+          "draw_calls": 15,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "0f5b70ab506965e4f462ac69d79fbd9f59d8ce264cde489731ec8c67abbd222e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 52768,
+          "vertices": 4494,
+          "triangles": 5392,
+          "draw_calls": 3,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e8eaed130367ffb8b8e5d470129d1b466716c811bffd16d7caf2e549a71c42f7",
+          "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 68592,
+          "vertices": 4494,
+          "triangles": 5392,
+          "draw_calls": 15,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9fd7a6a723d91c5dd719dd526375397af86fb0bf1c15c1f6b76f29e0e7f18ef4",
+          "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_star_ship_low_poly",
+      "name": "Star Ship (low Poly)",
+      "name_ko": "Star Ship (low Poly) (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Star Ship (low Poly), 제작: IllusionOfMana).",
+      "category": "vehicle",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "IllusionOfMana",
+      "source_url": "https://opengameart.org/content/star-ship-low-poly",
+      "original_download_url": "https://opengameart.org/sites/default/files/StarShip.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Star Ship (low Poly)' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/star-ship-low-poly) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Star Ship (low Poly)' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/star-ship-low-poly) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 209,
+        "triangles": 104,
+        "materials": 4,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.0746,
+            0,
+            -0.0857
+          ],
+          "max": [
+            0.0746,
+            0.04,
+            0.0857
+          ],
+          "size": [
+            0.1492,
+            0.04,
+            0.1714
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,661 B (104 tris) -> WEB 7,564 B (104 tris, meshopt) / VR 7,360 B (104 tris, 4 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4feb3e2b422fd34bc687b5cee056393b0fd10c9c976c3813b1a702e67228e6a0",
+      "downloaded_at": "2026-12-21T14:59:04Z",
+      "verified_at": "2026-12-21T14:59:04Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "vehicle",
+        "star_ship_low_poly"
+      ],
+      "preview_image": "assets/vehicle/oga_ccbysa_star_ship_low_poly/preview.png",
+      "turntable_image": "assets/vehicle/oga_ccbysa_star_ship_low_poly/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 6736,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "f7f10217b790671bf6a37372fff95f9cacd72cc7672fc824b2d4ce63773d43f2",
+          "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 9288,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 4,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "30d097439f7fddd9f40f5257b84038888e9eb06387be2bd99ef63958774d96ff"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 9288,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 4,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "30d097439f7fddd9f40f5257b84038888e9eb06387be2bd99ef63958774d96ff"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 16661,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 4,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "4feb3e2b422fd34bc687b5cee056393b0fd10c9c976c3813b1a702e67228e6a0"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 7360,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 4,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "f888daa096d5a9a15a0f1efc8383deb2f3e3b89cffa155b7c9afb9999b1f82d3",
+          "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 7564,
+          "vertices": 209,
+          "triangles": 104,
+          "draw_calls": 4,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "1da11da2f2e74c37c015020f87466299e60f3b606701334c0bde0341a136fbad",
+          "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_sci_fi_prop_set",
+      "name": "Sci-fi prop set",
+      "name_ko": "Sci-fi prop set (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by Osmic on OpenGameArt.org under CC BY-SA 3.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Sci-fi prop set, 제작: Osmic).",
+      "category": "industrial",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "Osmic",
+      "source_url": "https://opengameart.org/content/sci-fi-prop-set",
+      "original_download_url": "https://opengameart.org/sites/default/files/scifiprops.zip",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "copyright_notice": "'Sci-fi prop set' by Osmic (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/sci-fi-prop-set) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'Sci-fi prop set' by Osmic (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/sci-fi-prop-set) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 7179,
+        "triangles": 8412,
+        "materials": 0,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": false,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4017,
+            0,
+            -0.1175
+          ],
+          "max": [
+            0.4017,
+            0.5216,
+            0.1175
+          ],
+          "size": [
+            0.8033,
+            0.5216,
+            0.235
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 55.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 185,741 B (8,412 tris) -> WEB 76,800 B (8,412 tris, meshopt) / VR 76,584 B (8,412 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "1fc48b172e524366176d05de79d620d209d91bf0b41dd762c782c5a88d6174ff",
+      "downloaded_at": "2026-12-21T15:03:23Z",
+      "verified_at": "2026-12-21T15:03:23Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "industrial",
+        "sci_fi_prop_set"
+      ],
+      "preview_image": "assets/industrial/oga_ccbysa_sci_fi_prop_set/preview.png",
+      "turntable_image": "assets/industrial/oga_ccbysa_sci_fi_prop_set/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 66256,
+          "vertices": 2352,
+          "triangles": 1446,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "7567a7f965783fd9da5cbdbf32493d81650d8678ba64de084ae9504d74ee2def",
+          "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 274324,
+          "vertices": 7179,
+          "triangles": 8412,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c70c5cb49ffe29a7fe03faaffc07579371225d6cf2a0093e44e9ff70c64a017b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 274324,
+          "vertices": 7179,
+          "triangles": 8412,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c70c5cb49ffe29a7fe03faaffc07579371225d6cf2a0093e44e9ff70c64a017b"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 185741,
+          "vertices": 7179,
+          "triangles": 8412,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "1fc48b172e524366176d05de79d620d209d91bf0b41dd762c782c5a88d6174ff"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 76584,
+          "vertices": 7179,
+          "triangles": 8412,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9ab8c281e8c9ce948c0daf8bea8d6823e5e7519216b45855f53aaa530bc0418b",
+          "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 76800,
+          "vertices": 7179,
+          "triangles": 8412,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5cb989616314ecfa6f7a50ba0c958d540c3706c10abbe05d3c8a48c133370ea9",
+          "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_web.glb"
         }
       }
     },

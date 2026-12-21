@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_sci_fi_prop_set",
+  "name": "Sci-fi prop set",
+  "name_ko": "Sci-fi prop set (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by Osmic on OpenGameArt.org under CC BY-SA 3.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Sci-fi prop set, 제작: Osmic).",
+  "category": "industrial",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "Osmic",
+  "source_url": "https://opengameart.org/content/sci-fi-prop-set",
+  "original_download_url": "https://opengameart.org/sites/default/files/scifiprops.zip",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "copyright_notice": "'Sci-fi prop set' by Osmic (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/sci-fi-prop-set) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Sci-fi prop set' by Osmic (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/sci-fi-prop-set) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 7179,
+    "triangles": 8412,
+    "materials": 0,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4017,
+        0,
+        -0.1175
+      ],
+      "max": [
+        0.4017,
+        0.5216,
+        0.1175
+      ],
+      "size": [
+        0.8033,
+        0.5216,
+        0.235
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 55.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled mm->m (x0.001)); SOURCE 185,741 B (8,412 tris) -> WEB 76,800 B (8,412 tris, meshopt) / VR 76,584 B (8,412 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1fc48b172e524366176d05de79d620d209d91bf0b41dd762c782c5a88d6174ff",
+  "downloaded_at": "2026-12-21T15:03:23Z",
+  "verified_at": "2026-12-21T15:03:23Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "industrial",
+    "sci_fi_prop_set"
+  ],
+  "preview_image": "assets/industrial/oga_ccbysa_sci_fi_prop_set/preview.png",
+  "turntable_image": "assets/industrial/oga_ccbysa_sci_fi_prop_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 66256,
+      "vertices": 2352,
+      "triangles": 1446,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7567a7f965783fd9da5cbdbf32493d81650d8678ba64de084ae9504d74ee2def",
+      "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 274324,
+      "vertices": 7179,
+      "triangles": 8412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c70c5cb49ffe29a7fe03faaffc07579371225d6cf2a0093e44e9ff70c64a017b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 274324,
+      "vertices": 7179,
+      "triangles": 8412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c70c5cb49ffe29a7fe03faaffc07579371225d6cf2a0093e44e9ff70c64a017b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 185741,
+      "vertices": 7179,
+      "triangles": 8412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1fc48b172e524366176d05de79d620d209d91bf0b41dd762c782c5a88d6174ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 76584,
+      "vertices": 7179,
+      "triangles": 8412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ab8c281e8c9ce948c0daf8bea8d6823e5e7519216b45855f53aaa530bc0418b",
+      "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76800,
+      "vertices": 7179,
+      "triangles": 8412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5cb989616314ecfa6f7a50ba0c958d540c3706c10abbe05d3c8a48c133370ea9",
+      "repo_file": "assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_web.glb"
+    }
+  }
+}

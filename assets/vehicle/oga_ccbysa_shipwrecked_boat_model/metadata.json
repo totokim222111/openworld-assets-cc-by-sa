@@ -35,39 +35,39 @@
   },
   "geometry": {
     "format": "ZIP",
-    "vertices": 9584,
+    "vertices": 9630,
     "triangles": 9808,
     "materials": 2,
-    "texture_resolution": 0,
-    "has_texture": false,
+    "texture_resolution": 1,
+    "has_texture": true,
     "has_pbr": true,
     "has_animation": false,
     "bounding_box": {
       "min": [
-        -0.5001,
+        -0.005,
         0,
-        -1.3284
+        -0.0144
       ],
       "max": [
-        0.5001,
-        2.8447,
-        1.3284
+        0.005,
+        0.0323,
+        0.0144
       ],
       "size": [
-        1.0002,
-        2.8447,
-        2.6567
+        0.01,
+        0.0323,
+        0.0288
       ],
       "unit": "m"
     },
     "real_world_scale": false,
-    "quality_score": 75.0,
+    "quality_score": 93.0,
     "game_ready_score": 90.0
   },
-  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 90,332 B (9,808 tris, meshopt) / VR 90,152 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 108,160 B (9,634 tris, meshopt) / VR 95,704 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2",
-  "downloaded_at": "2026-12-21T13:06:42Z",
-  "verified_at": "2026-12-21T13:06:42Z",
+  "downloaded_at": "2026-12-21T14:56:20Z",
+  "verified_at": "2026-12-21T14:56:20Z",
   "tags": [
     "opengameart",
     "cc-by-sa",
@@ -81,67 +81,67 @@
   "variants": {
     "COLLISION": {
       "format": "GLB",
-      "file_size": 71332,
-      "vertices": 2572,
-      "triangles": 1416,
+      "file_size": 100400,
+      "vertices": 3507,
+      "triangles": 2508,
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "16930437912fdeea96ca4e921340db047e1605aa5be5df4feb63bba4845144f6",
+      "checksum": "1180276abb42bae0a2e86ea67aee1bf4c4917953ada87a91edd9b6e41884b05a",
       "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
-      "file_size": 349672,
-      "vertices": 9584,
-      "triangles": 9808,
-      "draw_calls": 2,
+      "file_size": 282084,
+      "vertices": 9282,
+      "triangles": 9634,
+      "draw_calls": 60,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+      "checksum": "a1447d40301e4dee9629b611df00b6bf181f15949f9c94d4a4340438c7a88157"
     },
     "MASTER": {
       "format": "GLB",
-      "file_size": 349672,
-      "vertices": 9584,
-      "triangles": 9808,
-      "draw_calls": 2,
+      "file_size": 282084,
+      "vertices": 9282,
+      "triangles": 9634,
+      "draw_calls": 60,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+      "checksum": "a1447d40301e4dee9629b611df00b6bf181f15949f9c94d4a4340438c7a88157"
     },
     "SOURCE": {
       "format": "ZIP",
       "file_size": 591299,
-      "vertices": 9584,
+      "vertices": 9630,
       "triangles": 9808,
-      "draw_calls": 2,
-      "texture_max_res": 0,
+      "draw_calls": 65,
+      "texture_max_res": 1,
       "compression": "original",
       "checksum": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2"
     },
     "VR": {
       "format": "GLB",
-      "file_size": 90152,
-      "vertices": 9584,
+      "file_size": 95704,
+      "vertices": 9630,
       "triangles": 9808,
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "41f3b0ce0c5d9c881d782231700713ee77b2b520bb9683947e2d619b78adeb0f",
+      "checksum": "35428c44bde0b0c5efb371ec0ad60759a8b1b854e3db06bcb7cfa216c72326fc",
       "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb"
     },
     "WEB": {
       "format": "GLB",
-      "file_size": 90332,
-      "vertices": 9584,
-      "triangles": 9808,
-      "draw_calls": 2,
+      "file_size": 108160,
+      "vertices": 9282,
+      "triangles": 9634,
+      "draw_calls": 60,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "056be3a5509b9731de00f173d45f7cc92c9eb601311e834c280ce334a27dd798",
+      "checksum": "92be946b14f321768de90dac269e2ecbeb7d292a7879244a9f38e0819f62d52b",
       "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
     }

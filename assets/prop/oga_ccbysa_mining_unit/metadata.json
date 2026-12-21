@@ -35,13 +35,13 @@
   },
   "geometry": {
     "format": "ZIP",
-    "vertices": 21510,
+    "vertices": 21919,
     "triangles": 20058,
     "materials": 8,
     "texture_resolution": 0,
     "has_texture": false,
     "has_pbr": true,
-    "has_animation": false,
+    "has_animation": true,
     "bounding_box": {
       "min": [
         -0.2051,
@@ -62,12 +62,12 @@
     },
     "real_world_scale": false,
     "quality_score": 75.0,
-    "game_ready_score": 90.0
+    "game_ready_score": 80.0
   },
-  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,532,109 B (20,058 tris) -> WEB 154,172 B (15,080 tris, meshopt) / VR 107,224 B (8,446 tris, 8 drawcalls) + COLLISION mesh.",
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,532,109 B (20,058 tris) -> WEB 267,856 B (15,690 tris, meshopt) / VR 241,876 B (12,068 tris, 84 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450",
-  "downloaded_at": "2026-12-21T13:06:03Z",
-  "verified_at": "2026-12-21T13:06:03Z",
+  "downloaded_at": "2026-12-21T14:55:40Z",
+  "verified_at": "2026-12-21T14:55:40Z",
   "tags": [
     "opengameart",
     "cc-by-sa",
@@ -81,67 +81,67 @@
   "variants": {
     "COLLISION": {
       "format": "GLB",
-      "file_size": 285788,
-      "vertices": 10258,
-      "triangles": 6410,
-      "draw_calls": 1,
+      "file_size": 359016,
+      "vertices": 9904,
+      "triangles": 6643,
+      "draw_calls": 82,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "bd6760a839edbf28587978619f4173b2760e09c0640f6c089f2064ff14e0a0ca",
+      "checksum": "da499f82c73bb3436d55519eef7ca160028fa769d36d014f2538878065a90d0c",
       "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
-      "file_size": 763500,
-      "vertices": 21510,
-      "triangles": 20058,
-      "draw_calls": 8,
+      "file_size": 656392,
+      "vertices": 19485,
+      "triangles": 18554,
+      "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+      "checksum": "f5f89b8b4eb6e7bad7b31cdaf5d55af7aeb4122ddc2db9f132653c7927ab70c1"
     },
     "MASTER": {
       "format": "GLB",
-      "file_size": 763500,
-      "vertices": 21510,
-      "triangles": 20058,
-      "draw_calls": 8,
+      "file_size": 656392,
+      "vertices": 19485,
+      "triangles": 18554,
+      "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+      "checksum": "f5f89b8b4eb6e7bad7b31cdaf5d55af7aeb4122ddc2db9f132653c7927ab70c1"
     },
     "SOURCE": {
       "format": "ZIP",
       "file_size": 1532109,
-      "vertices": 21510,
+      "vertices": 21919,
       "triangles": 20058,
-      "draw_calls": 8,
+      "draw_calls": 90,
       "texture_max_res": 0,
       "compression": "original",
       "checksum": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450"
     },
     "VR": {
       "format": "GLB",
-      "file_size": 107224,
-      "vertices": 11787,
-      "triangles": 8446,
-      "draw_calls": 8,
+      "file_size": 241876,
+      "vertices": 14270,
+      "triangles": 12068,
+      "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d37ccd06d6860dbdef70503214f4bca5de1076d9b5d75a5f4b7159ec54b12105",
+      "checksum": "5ad30f73fef4446f915aabe63a8f3f7139918467daf2147bcd4384edaee98eb7",
       "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
     },
     "WEB": {
       "format": "GLB",
-      "file_size": 154172,
-      "vertices": 16977,
-      "triangles": 15080,
-      "draw_calls": 8,
+      "file_size": 267856,
+      "vertices": 16687,
+      "triangles": 15690,
+      "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9dfed4098828a4e798db9acb11a4a27f4b837dcb83235dbf91045248ea852b09",
+      "checksum": "fa449e79473688dab1fbbd10d448499fff4f54811bba04ef4d21dc762b737b83",
       "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
       "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
     }

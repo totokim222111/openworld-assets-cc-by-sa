@@ -66,8 +66,8 @@
   },
   "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,900 B (306 tris) -> WEB 5,248 B (306 tris, meshopt) / VR 5,096 B (306 tris, 1 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "b6a475d64046eae5799052cbaab230567a9b27f042a976364e0fca8129393b11",
-  "downloaded_at": "2026-12-21T13:06:04Z",
-  "verified_at": "2026-12-21T13:06:04Z",
+  "downloaded_at": "2026-12-21T14:55:42Z",
+  "verified_at": "2026-12-21T14:55:42Z",
   "tags": [
     "opengameart",
     "cc-by-sa",

@@ -9,8 +9,8 @@
 - **License**: CC BY-SA 4.0 (`YELLOW` / `cc_by_sa`)
 - **License URL**: https://creativecommons.org/licenses/by-sa/4.0/
 - **Copyright Notice**: 'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
-- **Verified Date**: 2026-12-21T13:06:00Z
-- **Downloaded Date**: 2026-12-21T13:06:00Z
+- **Verified Date**: 2026-12-21T14:55:35Z
+- **Downloaded Date**: 2026-12-21T14:55:35Z
 - **Original SHA-256 Checksum**: `f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2`
 
 ## Usage Rights Matrix

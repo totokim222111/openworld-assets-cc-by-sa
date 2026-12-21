@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_simple_house_objects",
+  "name": "Simple House Objects",
+  "name_ko": "Simple House Objects (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Simple House Objects, 제작: IllusionOfMana).",
+  "category": "architecture",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "IllusionOfMana",
+  "source_url": "https://opengameart.org/content/simple-house-objects",
+  "original_download_url": "https://opengameart.org/sites/default/files/3D%20Home%20Objects.zip",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright_notice": "'Simple House Objects' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/simple-house-objects) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Simple House Objects' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/simple-house-objects) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 4494,
+    "triangles": 5392,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0717,
+        0,
+        -0.0283
+      ],
+      "max": [
+        0.0717,
+        0.0566,
+        0.0283
+      ],
+      "size": [
+        0.1434,
+        0.0566,
+        0.0566
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 364,119 B (5,392 tris) -> WEB 68,592 B (5,392 tris, meshopt) / VR 52,768 B (5,392 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0f5b70ab506965e4f462ac69d79fbd9f59d8ce264cde489731ec8c67abbd222e",
+  "downloaded_at": "2026-12-21T14:56:23Z",
+  "verified_at": "2026-12-21T14:56:23Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "architecture",
+    "simple_house_objects"
+  ],
+  "preview_image": "assets/architecture/oga_ccbysa_simple_house_objects/preview.png",
+  "turntable_image": "assets/architecture/oga_ccbysa_simple_house_objects/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 67128,
+      "vertices": 2238,
+      "triangles": 2032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be7d0df998d8be53ae9fc1d9281bc0b474de7edc1756fa339fbbcd5fedffb535",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 151788,
+      "vertices": 4494,
+      "triangles": 5392,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d29c0d9747128f5dbca6a46da501f3c22a61c53565a7c384d319d26534763c4b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 151788,
+      "vertices": 4494,
+      "triangles": 5392,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d29c0d9747128f5dbca6a46da501f3c22a61c53565a7c384d319d26534763c4b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 364119,
+      "vertices": 4494,
+      "triangles": 5392,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0f5b70ab506965e4f462ac69d79fbd9f59d8ce264cde489731ec8c67abbd222e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52768,
+      "vertices": 4494,
+      "triangles": 5392,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e8eaed130367ffb8b8e5d470129d1b466716c811bffd16d7caf2e549a71c42f7",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 68592,
+      "vertices": 4494,
+      "triangles": 5392,
+      "draw_calls": 15,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9fd7a6a723d91c5dd719dd526375397af86fb0bf1c15c1f6b76f29e0e7f18ef4",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_star_ship_low_poly",
+  "name": "Star Ship (low Poly)",
+  "name_ko": "Star Ship (low Poly) (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Star Ship (low Poly), 제작: IllusionOfMana).",
+  "category": "vehicle",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "IllusionOfMana",
+  "source_url": "https://opengameart.org/content/star-ship-low-poly",
+  "original_download_url": "https://opengameart.org/sites/default/files/StarShip.zip",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright_notice": "'Star Ship (low Poly)' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/star-ship-low-poly) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Star Ship (low Poly)' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/star-ship-low-poly) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 209,
+    "triangles": 104,
+    "materials": 4,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0746,
+        0,
+        -0.0857
+      ],
+      "max": [
+        0.0746,
+        0.04,
+        0.0857
+      ],
+      "size": [
+        0.1492,
+        0.04,
+        0.1714
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,661 B (104 tris) -> WEB 7,564 B (104 tris, meshopt) / VR 7,360 B (104 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4feb3e2b422fd34bc687b5cee056393b0fd10c9c976c3813b1a702e67228e6a0",
+  "downloaded_at": "2026-12-21T14:59:04Z",
+  "verified_at": "2026-12-21T14:59:04Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "vehicle",
+    "star_ship_low_poly"
+  ],
+  "preview_image": "assets/vehicle/oga_ccbysa_star_ship_low_poly/preview.png",
+  "turntable_image": "assets/vehicle/oga_ccbysa_star_ship_low_poly/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6736,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7f10217b790671bf6a37372fff95f9cacd72cc7672fc824b2d4ce63773d43f2",
+      "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9288,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "30d097439f7fddd9f40f5257b84038888e9eb06387be2bd99ef63958774d96ff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9288,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "30d097439f7fddd9f40f5257b84038888e9eb06387be2bd99ef63958774d96ff"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16661,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4feb3e2b422fd34bc687b5cee056393b0fd10c9c976c3813b1a702e67228e6a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7360,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f888daa096d5a9a15a0f1efc8383deb2f3e3b89cffa155b7c9afb9999b1f82d3",
+      "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7564,
+      "vertices": 209,
+      "triangles": 104,
+      "draw_calls": 4,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1da11da2f2e74c37c015020f87466299e60f3b606701334c0bde0341a136fbad",
+      "repo_file": "assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_star_ship_low_poly/oga_ccbysa_star_ship_low_poly_web.glb"
+    }
+  }
+}

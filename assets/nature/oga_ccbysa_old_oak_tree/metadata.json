@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_old_oak_tree",
+  "name": "Old oak tree",
+  "name_ko": "Old oak tree (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by Julius on OpenGameArt.org under CC BY-SA 3.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Old oak tree, 제작: Julius).",
+  "category": "nature",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "Julius",
+  "source_url": "https://opengameart.org/content/old-oak-tree",
+  "original_download_url": "https://opengameart.org/sites/default/files/jkm_oaktree.zip",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "copyright_notice": "'Old oak tree' by Julius (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/old-oak-tree) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Old oak tree' by Julius (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/old-oak-tree) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 631,
+    "triangles": 555,
+    "materials": 1,
+    "texture_resolution": 2,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -106.0313,
+        0,
+        -140.7969
+      ],
+      "max": [
+        106.0313,
+        206.8281,
+        140.7969
+      ],
+      "size": [
+        212.0625,
+        206.8281,
+        281.5938
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 88.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 975,552 B (555 tris) -> WEB 18,668 B (555 tris, meshopt) / VR 17,972 B (555 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "91a9d7ba54bb990fad8a6e06ceb84d0f558c44b43f94caf1dc5ae69726df0e3c",
+  "downloaded_at": "2026-12-21T15:02:47Z",
+  "verified_at": "2026-12-21T15:02:47Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "nature",
+    "old_oak_tree"
+  ],
+  "preview_image": "assets/nature/oga_ccbysa_old_oak_tree/preview.png",
+  "turntable_image": "assets/nature/oga_ccbysa_old_oak_tree/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11832,
+      "vertices": 631,
+      "triangles": 555,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4b259504983145a87a9311a6736933da92fbff20610f42fdc8a81e624fc43b0",
+      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 41428,
+      "vertices": 1665,
+      "triangles": 555,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b045655fc9bf957fc750d3c95dad961f98943a1dbbbc96f28429453cf959ff7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 41428,
+      "vertices": 1665,
+      "triangles": 555,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b045655fc9bf957fc750d3c95dad961f98943a1dbbbc96f28429453cf959ff7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 975552,
+      "vertices": 631,
+      "triangles": 555,
+      "draw_calls": 2,
+      "texture_max_res": 2,
+      "compression": "original",
+      "checksum": "91a9d7ba54bb990fad8a6e06ceb84d0f558c44b43f94caf1dc5ae69726df0e3c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 17972,
+      "vertices": 1665,
+      "triangles": 555,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7345b1774d9b47c3d67247564276adb4a96ba062582985a8e026e01536d2bd39",
+      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18668,
+      "vertices": 1665,
+      "triangles": 555,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5f2ac96983889f8b9e6d4e2fafc725e5a268570bb827361416264da4c9893bbb",
+      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb"
+    }
+  }
+}
