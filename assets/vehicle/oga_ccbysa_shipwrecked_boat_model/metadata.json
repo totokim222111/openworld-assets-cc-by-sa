@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_shipwrecked_boat_model",
+  "name": "Shipwrecked boat model",
+  "name_ko": "Shipwrecked boat model (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Shipwrecked boat model, 제작: IllusionOfMana).",
+  "category": "vehicle",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "IllusionOfMana",
+  "source_url": "https://opengameart.org/content/shipwrecked-boat-model",
+  "original_download_url": "https://opengameart.org/sites/default/files/3D%20Boat.zip",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright_notice": "'Shipwrecked boat model' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/shipwrecked-boat-model) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Shipwrecked boat model' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/shipwrecked-boat-model) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 9584,
+    "triangles": 9808,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5001,
+        0,
+        -1.3284
+      ],
+      "max": [
+        0.5001,
+        2.8447,
+        1.3284
+      ],
+      "size": [
+        1.0002,
+        2.8447,
+        2.6567
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 90,332 B (9,808 tris, meshopt) / VR 90,152 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2",
+  "downloaded_at": "2026-12-21T13:06:42Z",
+  "verified_at": "2026-12-21T13:06:42Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "vehicle",
+    "shipwrecked_boat_model"
+  ],
+  "preview_image": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/preview.png",
+  "turntable_image": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 71332,
+      "vertices": 2572,
+      "triangles": 1416,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "16930437912fdeea96ca4e921340db047e1605aa5be5df4feb63bba4845144f6",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 349672,
+      "vertices": 9584,
+      "triangles": 9808,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 349672,
+      "vertices": 9584,
+      "triangles": 9808,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 591299,
+      "vertices": 9584,
+      "triangles": 9808,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 90152,
+      "vertices": 9584,
+      "triangles": 9808,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "41f3b0ce0c5d9c881d782231700713ee77b2b520bb9683947e2d619b78adeb0f",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 90332,
+      "vertices": 9584,
+      "triangles": 9808,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "056be3a5509b9731de00f173d45f7cc92c9eb601311e834c280ce334a27dd798",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
+    }
+  }
+}

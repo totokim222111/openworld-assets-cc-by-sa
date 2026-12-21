@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_mining_unit",
+  "name": "Mining Unit",
+  "name_ko": "Mining Unit (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Mining Unit, 제작: IllusionOfMana).",
+  "category": "prop",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "IllusionOfMana",
+  "source_url": "https://opengameart.org/content/mining-unit",
+  "original_download_url": "https://opengameart.org/sites/default/files/MineUnit.zip",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright_notice": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 21510,
+    "triangles": 20058,
+    "materials": 8,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2051,
+        0,
+        -0.3336
+      ],
+      "max": [
+        0.2051,
+        0.1862,
+        0.3336
+      ],
+      "size": [
+        0.4101,
+        0.1862,
+        0.6672
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,532,109 B (20,058 tris) -> WEB 154,172 B (15,080 tris, meshopt) / VR 107,224 B (8,446 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450",
+  "downloaded_at": "2026-12-21T13:06:03Z",
+  "verified_at": "2026-12-21T13:06:03Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "prop",
+    "mining_unit"
+  ],
+  "preview_image": "assets/prop/oga_ccbysa_mining_unit/preview.png",
+  "turntable_image": "assets/prop/oga_ccbysa_mining_unit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 285788,
+      "vertices": 10258,
+      "triangles": 6410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bd6760a839edbf28587978619f4173b2760e09c0640f6c089f2064ff14e0a0ca",
+      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 763500,
+      "vertices": 21510,
+      "triangles": 20058,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 763500,
+      "vertices": 21510,
+      "triangles": 20058,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1532109,
+      "vertices": 21510,
+      "triangles": 20058,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 107224,
+      "vertices": 11787,
+      "triangles": 8446,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d37ccd06d6860dbdef70503214f4bca5de1076d9b5d75a5f4b7159ec54b12105",
+      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 154172,
+      "vertices": 16977,
+      "triangles": 15080,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9dfed4098828a4e798db9acb11a4a27f4b837dcb83235dbf91045248ea852b09",
+      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
+    }
+  }
+}

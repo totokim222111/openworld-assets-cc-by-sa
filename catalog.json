@@ -1,0 +1,760 @@
+{
+  "repository": "totokim222111/openworld-assets-cc-by-sa",
+  "license_bucket": "cc_by_sa",
+  "license_summary": "CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "generated_at": "2026-12-21T13:28:36Z",
+  "total_assets": 5,
+  "assets": [
+    {
+      "asset_id": "oga_ccbysa_re_laser_rifle",
+      "name": "RE Laser Rifle",
+      "name_ko": "RE Laser Rifle (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by Unnamed on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (RE Laser Rifle, 제작: Unnamed).",
+      "category": "prop",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "Unnamed",
+      "source_url": "https://opengameart.org/content/re-laser-rifle",
+      "original_download_url": "https://opengameart.org/sites/default/files/RE_rifle.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 5399,
+        "triangles": 4124,
+        "materials": 1,
+        "texture_resolution": 2048,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.0778,
+            0,
+            -0.0052
+          ],
+          "max": [
+            0.0778,
+            0.0391,
+            0.0052
+          ],
+          "size": [
+            0.1556,
+            0.0391,
+            0.0105
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 100.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 10,055,625 B (4,124 tris) -> WEB 156,316 B (4,124 tris, meshopt) / VR 98,500 B (4,124 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2",
+      "downloaded_at": "2026-12-21T13:06:00Z",
+      "verified_at": "2026-12-21T13:06:00Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "prop",
+        "re_laser_rifle"
+      ],
+      "preview_image": "assets/prop/oga_ccbysa_re_laser_rifle/preview.png",
+      "turntable_image": "assets/prop/oga_ccbysa_re_laser_rifle/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 106320,
+          "vertices": 3775,
+          "triangles": 2425,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6b25e6bff8d083ca9b0f169cff53a2185f7f54d9103a55a13d636788ec919c02",
+          "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 522616,
+          "vertices": 5399,
+          "triangles": 4124,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "6f4c84798beff775030b33d518c8fb9bfbc6c79073b9e136abf2751e8473c156"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 3023724,
+          "vertices": 5399,
+          "triangles": 4124,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "295b1fd4f6d2ecfb72d787941c6eb59d87bc7b480f45d46f6ce306007e9e4d2d"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 10055625,
+          "vertices": 5399,
+          "triangles": 4124,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "original",
+          "checksum": "f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 98500,
+          "vertices": 5399,
+          "triangles": 4124,
+          "draw_calls": 1,
+          "texture_max_res": 512,
+          "compression": "meshopt",
+          "checksum": "bbbdb438e11eb22685f836f691c3a1f28e72c5a53d236cf49c7c0db65b685b0d",
+          "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 156316,
+          "vertices": 5399,
+          "triangles": 4124,
+          "draw_calls": 1,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "a5037bed6c8429ecd1042bab91841e4ea71bc48e4f20e3176566e1e3181bc366",
+          "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_low_poly_boat",
+      "name": "Low Poly Boat",
+      "name_ko": "Low Poly Boat (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by Elegant Crow on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Low Poly Boat, 제작: Elegant Crow).",
+      "category": "vehicle",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "Elegant Crow",
+      "source_url": "https://opengameart.org/content/low-poly-boat",
+      "original_download_url": "https://opengameart.org/sites/default/files/lowpoly_boat.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Low Poly Boat' by Elegant Crow (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/low-poly-boat) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Low Poly Boat' by Elegant Crow (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/low-poly-boat) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 250,
+        "triangles": 306,
+        "materials": 1,
+        "texture_resolution": 2,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -1.5993,
+            0,
+            -2.9116
+          ],
+          "max": [
+            1.5993,
+            1.3,
+            2.9116
+          ],
+          "size": [
+            3.1986,
+            1.3,
+            5.8232
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 93.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,900 B (306 tris) -> WEB 5,248 B (306 tris, meshopt) / VR 5,096 B (306 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "b6a475d64046eae5799052cbaab230567a9b27f042a976364e0fca8129393b11",
+      "downloaded_at": "2026-12-21T13:06:04Z",
+      "verified_at": "2026-12-21T13:06:04Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "vehicle",
+        "low_poly_boat"
+      ],
+      "preview_image": "assets/vehicle/oga_ccbysa_low_poly_boat/preview.png",
+      "turntable_image": "assets/vehicle/oga_ccbysa_low_poly_boat/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 8896,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "414e83b3a86b88ecdbe6e7daf57ec048be2e556a665fe69c3b49af99234fb22a",
+          "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 10852,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "464fe696c46f393c0575a00a05b685814a280ba9f1c221e74b5e962714f535de"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 10852,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "464fe696c46f393c0575a00a05b685814a280ba9f1c221e74b5e962714f535de"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 11900,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 2,
+          "compression": "original",
+          "checksum": "b6a475d64046eae5799052cbaab230567a9b27f042a976364e0fca8129393b11"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 5096,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ecb76cc841f83bcb99a500ede612e2b39278e2edf9009ac25825ce25ae8bacfb",
+          "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 5248,
+          "vertices": 250,
+          "triangles": 306,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "30c6c0d8b3f9d08d16aee28e2486a0c406c1a3ba4384337cffa620debf4307a6",
+          "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_mining_unit",
+      "name": "Mining Unit",
+      "name_ko": "Mining Unit (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Mining Unit, 제작: IllusionOfMana).",
+      "category": "prop",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "IllusionOfMana",
+      "source_url": "https://opengameart.org/content/mining-unit",
+      "original_download_url": "https://opengameart.org/sites/default/files/MineUnit.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 21510,
+        "triangles": 20058,
+        "materials": 8,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2051,
+            0,
+            -0.3336
+          ],
+          "max": [
+            0.2051,
+            0.1862,
+            0.3336
+          ],
+          "size": [
+            0.4101,
+            0.1862,
+            0.6672
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 1,532,109 B (20,058 tris) -> WEB 154,172 B (15,080 tris, meshopt) / VR 107,224 B (8,446 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450",
+      "downloaded_at": "2026-12-21T13:06:03Z",
+      "verified_at": "2026-12-21T13:06:03Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "prop",
+        "mining_unit"
+      ],
+      "preview_image": "assets/prop/oga_ccbysa_mining_unit/preview.png",
+      "turntable_image": "assets/prop/oga_ccbysa_mining_unit/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 285788,
+          "vertices": 10258,
+          "triangles": 6410,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "bd6760a839edbf28587978619f4173b2760e09c0640f6c089f2064ff14e0a0ca",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 763500,
+          "vertices": 21510,
+          "triangles": 20058,
+          "draw_calls": 8,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 763500,
+          "vertices": 21510,
+          "triangles": 20058,
+          "draw_calls": 8,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2f413b1ac5167fa19495bb8e40eb295863baa1d55999bae756d8b7a79b0836f9"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 1532109,
+          "vertices": 21510,
+          "triangles": 20058,
+          "draw_calls": 8,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "16ea65c757e5f8ad647bdb49309ee8444c6b2a1aa1ce3434fde6d02582b71450"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 107224,
+          "vertices": 11787,
+          "triangles": 8446,
+          "draw_calls": 8,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d37ccd06d6860dbdef70503214f4bca5de1076d9b5d75a5f4b7159ec54b12105",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 154172,
+          "vertices": 16977,
+          "triangles": 15080,
+          "draw_calls": 8,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9dfed4098828a4e798db9acb11a4a27f4b837dcb83235dbf91045248ea852b09",
+          "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "oga_ccbysa_shipwrecked_boat_model",
+      "name": "Shipwrecked boat model",
+      "name_ko": "Shipwrecked boat model (OpenGameArt CC BY-SA)",
+      "description": "Community open-source 3D asset by IllusionOfMana on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+      "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (Shipwrecked boat model, 제작: IllusionOfMana).",
+      "category": "vehicle",
+      "subcategory": "opengameart_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+      "author": "IllusionOfMana",
+      "source_url": "https://opengameart.org/content/shipwrecked-boat-model",
+      "original_download_url": "https://opengameart.org/sites/default/files/3D%20Boat.zip",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Shipwrecked boat model' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/shipwrecked-boat-model) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Shipwrecked boat model' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/shipwrecked-boat-model) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "ZIP",
+        "vertices": 9584,
+        "triangles": 9808,
+        "materials": 2,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5001,
+            0,
+            -1.3284
+          ],
+          "max": [
+            0.5001,
+            2.8447,
+            1.3284
+          ],
+          "size": [
+            1.0002,
+            2.8447,
+            2.6567
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": false,
+        "quality_score": 75.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 591,299 B (9,808 tris) -> WEB 90,332 B (9,808 tris, meshopt) / VR 90,152 B (9,808 tris, 2 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2",
+      "downloaded_at": "2026-12-21T13:06:42Z",
+      "verified_at": "2026-12-21T13:06:42Z",
+      "tags": [
+        "opengameart",
+        "cc-by-sa",
+        "sharealike",
+        "game-asset",
+        "vehicle",
+        "shipwrecked_boat_model"
+      ],
+      "preview_image": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/preview.png",
+      "turntable_image": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 71332,
+          "vertices": 2572,
+          "triangles": 1416,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "16930437912fdeea96ca4e921340db047e1605aa5be5df4feb63bba4845144f6",
+          "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 349672,
+          "vertices": 9584,
+          "triangles": 9808,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 349672,
+          "vertices": 9584,
+          "triangles": 9808,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "32911836be42d12b8ff8c81ea8c096ffade259457887ea06b55009e62a713e9b"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 591299,
+          "vertices": 9584,
+          "triangles": 9808,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "920bc8522f36972aaade72a507ab82a3eee49fe05da460ac192724104fd06aa2"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 90152,
+          "vertices": 9584,
+          "triangles": 9808,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "41f3b0ce0c5d9c881d782231700713ee77b2b520bb9683947e2d619b78adeb0f",
+          "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 90332,
+          "vertices": 9584,
+          "triangles": 9808,
+          "draw_calls": 2,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "056be3a5509b9731de00f173d45f7cc92c9eb601311e834c280ce334a27dd798",
+          "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "threejs_nefertiti_bust",
+      "name": "Nefertiti Bust Museum Scan",
+      "name_ko": "네페르티티 흉상 박물관 실측 스캔",
+      "description": "High-resolution museum 3D scan of the Bust of Nefertiti (Ägyptisches Museum Berlin, CC BY-SA / Public Archive mirror via Three.js).",
+      "description_ko": "베를린 이집트 박물관 네페르티티 흉상 3D 실측 스캔 (CC BY-SA 4.0).",
+      "category": "heritage",
+      "subcategory": "sculpture",
+      "asset_tier": "S",
+      "country": "EG",
+      "region": "Africa",
+      "location": "Amarna, Egypt / Berlin Museum",
+      "provider": "Three.js / Egyptian Museum Scan Archive",
+      "author": "Nora Al-Badri & Jan Nikolai Nelles / Museum Scan",
+      "source_url": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti",
+      "original_download_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Nefertiti/Nefertiti.glb",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "'Nefertiti Bust Museum Scan' by Nora Al-Badri & Jan Nikolai Nelles / Museum Scan (Three.js / Egyptian Museum Scan Archive, https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Nefertiti Bust Museum Scan' by Nora Al-Badri & Jan Nikolai Nelles / Museum Scan (Three.js / Egyptian Museum Scan Archive, https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "GLB",
+        "vertices": 11378,
+        "triangles": 19482,
+        "materials": 1,
+        "texture_resolution": 2048,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -5.8556,
+            0,
+            -9.0475
+          ],
+          "max": [
+            5.8556,
+            29.3843,
+            9.0475
+          ],
+          "size": [
+            11.7112,
+            29.3843,
+            18.0951
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 100.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,233,240 B (19,482 tris) -> WEB 521,616 B (19,482 tris, meshopt) / VR 332,332 B (19,482 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "d8c00c742b59137695245eefeef0e217d6e33c64eeaeb1904ff39f6b31542639",
+      "downloaded_at": "2026-12-21T12:57:09Z",
+      "verified_at": "2026-12-21T12:57:09Z",
+      "tags": [
+        "egypt",
+        "africa",
+        "nefertiti",
+        "statue",
+        "sculpture",
+        "heritage",
+        "museum",
+        "cc-by-sa",
+        "유물",
+        "조각상",
+        "실측"
+      ],
+      "preview_image": "assets/heritage/threejs_nefertiti_bust/preview.png",
+      "turntable_image": "assets/heritage/threejs_nefertiti_bust/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 28924,
+          "vertices": 786,
+          "triangles": 1500,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "05bc9cbd052abd798ad147c20c1358f3b90ed600cd95049fef1ae7e324f0f009",
+          "repo_file": "assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 950496,
+          "vertices": 11378,
+          "triangles": 19482,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "53bb0614cd5a36271cafedc026626f356304ae678d819640a8c7b0bfa85a5d52"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 1232836,
+          "vertices": 11378,
+          "triangles": 19482,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "none",
+          "checksum": "c87eef5f5020a546c844c30d4364ad5e28904cf94601ee7284793ec51aa421be"
+        },
+        "SOURCE": {
+          "format": "GLB",
+          "file_size": 1233240,
+          "vertices": 11378,
+          "triangles": 19482,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "original",
+          "checksum": "d8c00c742b59137695245eefeef0e217d6e33c64eeaeb1904ff39f6b31542639"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 332332,
+          "vertices": 11378,
+          "triangles": 19482,
+          "draw_calls": 1,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "f57d5ab2ef9ecece9b5d19c2df97f8bdd8325de0ca5a198011304c8051631687",
+          "repo_file": "assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 521616,
+          "vertices": 11378,
+          "triangles": 19482,
+          "draw_calls": 1,
+          "texture_max_res": 2048,
+          "compression": "meshopt",
+          "checksum": "5b9e4d152b4a95a8cee077424074ba9deb3b8ca330cf5ca6fd9c0e9306ee2018",
+          "repo_file": "assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_web.glb"
+        }
+      }
+    }
+  ]
+}

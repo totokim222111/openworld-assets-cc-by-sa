@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_ccbysa_re_laser_rifle",
+  "name": "RE Laser Rifle",
+  "name_ko": "RE Laser Rifle (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by Unnamed on OpenGameArt.org under CC BY-SA 4.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (RE Laser Rifle, 제작: Unnamed).",
+  "category": "prop",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "Unnamed",
+  "source_url": "https://opengameart.org/content/re-laser-rifle",
+  "original_download_url": "https://opengameart.org/sites/default/files/RE_rifle.zip",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "copyright_notice": "'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 5399,
+    "triangles": 4124,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0778,
+        0,
+        -0.0052
+      ],
+      "max": [
+        0.0778,
+        0.0391,
+        0.0052
+      ],
+      "size": [
+        0.1556,
+        0.0391,
+        0.0105
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 10,055,625 B (4,124 tris) -> WEB 156,316 B (4,124 tris, meshopt) / VR 98,500 B (4,124 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2",
+  "downloaded_at": "2026-12-21T13:06:00Z",
+  "verified_at": "2026-12-21T13:06:00Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "prop",
+    "re_laser_rifle"
+  ],
+  "preview_image": "assets/prop/oga_ccbysa_re_laser_rifle/preview.png",
+  "turntable_image": "assets/prop/oga_ccbysa_re_laser_rifle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 106320,
+      "vertices": 3775,
+      "triangles": 2425,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b25e6bff8d083ca9b0f169cff53a2185f7f54d9103a55a13d636788ec919c02",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 522616,
+      "vertices": 5399,
+      "triangles": 4124,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6f4c84798beff775030b33d518c8fb9bfbc6c79073b9e136abf2751e8473c156"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3023724,
+      "vertices": 5399,
+      "triangles": 4124,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "295b1fd4f6d2ecfb72d787941c6eb59d87bc7b480f45d46f6ce306007e9e4d2d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10055625,
+      "vertices": 5399,
+      "triangles": 4124,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f4727749ccab71b67e6777639ecddcde098bc60413a4ef87d1414774e95628c2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 98500,
+      "vertices": 5399,
+      "triangles": 4124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bbbdb438e11eb22685f836f691c3a1f28e72c5a53d236cf49c7c0db65b685b0d",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 156316,
+      "vertices": 5399,
+      "triangles": 4124,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a5037bed6c8429ecd1042bab91841e4ea71bc48e4f20e3176566e1e3181bc366",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb"
+    }
+  }
+}

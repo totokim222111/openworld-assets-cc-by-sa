@@ -1,0 +1,35 @@
+# CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
+# Generated: 2026-12-21T13:28:36Z
+# License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
+# Include the entries below when using these assets in games, videos, or WebXR worlds.
+========================================================================================
+
+[oga_ccbysa_re_laser_rifle] RE Laser Rifle (RE Laser Rifle (OpenGameArt CC BY-SA))
+  Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: Unnamed
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Source   : https://opengameart.org/content/re-laser-rifle
+  Credit   : 'RE Laser Rifle' by Unnamed (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/re-laser-rifle) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[oga_ccbysa_low_poly_boat] Low Poly Boat (Low Poly Boat (OpenGameArt CC BY-SA))
+  Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: Elegant Crow
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Source   : https://opengameart.org/content/low-poly-boat
+  Credit   : 'Low Poly Boat' by Elegant Crow (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/low-poly-boat) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[oga_ccbysa_mining_unit] Mining Unit (Mining Unit (OpenGameArt CC BY-SA))
+  Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: IllusionOfMana
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Source   : https://opengameart.org/content/mining-unit
+  Credit   : 'Mining Unit' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/mining-unit) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[oga_ccbysa_shipwrecked_boat_model] Shipwrecked boat model (Shipwrecked boat model (OpenGameArt CC BY-SA))
+  Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: IllusionOfMana
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Source   : https://opengameart.org/content/shipwrecked-boat-model
+  Credit   : 'Shipwrecked boat model' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/shipwrecked-boat-model) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[threejs_nefertiti_bust] Nefertiti Bust Museum Scan (네페르티티 흉상 박물관 실측 스캔)
+  Provider : Three.js / Egyptian Museum Scan Archive | Author: Nora Al-Badri & Jan Nikolai Nelles / Museum Scan
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Source   : https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti
+  Credit   : 'Nefertiti Bust Museum Scan' by Nora Al-Badri & Jan Nikolai Nelles / Museum Scan (Three.js / Egyptian Museum Scan Archive, https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
