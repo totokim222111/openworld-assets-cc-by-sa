@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_notamacropus_dorsalis_skull_3d_scan_",
+  "name": "Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144",
+  "name_ko": "Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of black-striped wallaby, Notamacropus dorsalis (Gray, 1837), 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Notamacropus_dorsalis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Notamacropus_dorsalis_%28skull%29_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_dorsalis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_dorsalis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45065,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5513,
+        0,
+        -0.454
+      ],
+      "max": [
+        0.5513,
+        1.65,
+        0.454
+      ],
+      "size": [
+        1.1027,
+        1.65,
+        0.908
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,295,734 B (90,000 tris) -> WEB 2,175,052 B (90,000 tris, meshopt) / VR 2,174,872 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "64597e890d89c09f6e648ce60b165740cfb0a0bf97987fba5014815ea052fb13",
+  "downloaded_at": "2026-12-22T05:30:50Z",
+  "verified_at": "2026-12-22T05:30:50Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22668,
+      "vertices": 909,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d3da424e137ea5d1cdd4cd88f3753294a2a7ed0c5fb86d96a8633d7d62391c2",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68a976ba557c264d9b1ebab0d908d5b7c51e0ddb38c20a281421797389a2015f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68a976ba557c264d9b1ebab0d908d5b7c51e0ddb38c20a281421797389a2015f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 31295734,
+      "vertices": 45065,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "64597e890d89c09f6e648ce60b165740cfb0a0bf97987fba5014815ea052fb13"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2174872,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "37d5251ed9e3dbae5be73ef181b7738f073c6e8b6678b242d207bb832d9c9a69",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2175052,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4c136ab20b1e44a2faa71d4f7f24f185684978d8ad9933ea8fe50539b93a5f6d",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__web.glb"
+    }
+  }
+}

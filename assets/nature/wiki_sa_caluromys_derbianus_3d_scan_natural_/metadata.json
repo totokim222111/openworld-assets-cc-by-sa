@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_caluromys_derbianus_3d_scan_natural_",
+  "name": "Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104",
+  "name_ko": "Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of Derby’s woolly opossum, Caluromys derbianus Waterhouse, 1841, 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45010,
+    "triangles": 89999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5386,
+        0,
+        -0.4071
+      ],
+      "max": [
+        0.5386,
+        1.65,
+        0.4071
+      ],
+      "size": [
+        1.0772,
+        1.65,
+        0.8141
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,601,534 B (89,999 tris) -> WEB 2,186,332 B (89,958 tris, meshopt) / VR 2,186,152 B (89,958 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8ed114f3b5ba8487238b2209a88bb5e081e11e2ac4863bebb9d0f176d62cf94f",
+  "downloaded_at": "2026-12-22T05:30:05Z",
+  "verified_at": "2026-12-22T05:30:05Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22472,
+      "vertices": 892,
+      "triangles": 1799,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "593ccd3a113e8094982b5eccd19cc9fc732298777e87f7e9d94dde11bebc91d5",
+      "repo_file": "assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d522ddfc7979c43cad8637e5e1f6f933f885d551b9011cb0246da3043ed8275"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d522ddfc7979c43cad8637e5e1f6f933f885d551b9011cb0246da3043ed8275"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 12601534,
+      "vertices": 45010,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8ed114f3b5ba8487238b2209a88bb5e081e11e2ac4863bebb9d0f176d62cf94f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2186152,
+      "vertices": 269874,
+      "triangles": 89958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fa48e9ace5a00ee93754f430973d9a05f4b2ed2a59687246ef3e8e276602cffc",
+      "repo_file": "assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2186332,
+      "vertices": 269874,
+      "triangles": 89958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a58e2b0c39123a7fb2eaacf53a4ff4a76e3848230abc80d828c09158e3a8303",
+      "repo_file": "assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_caluromys_derbianus_3d_scan_natural_/wiki_sa_caluromys_derbianus_3d_scan_natural__web.glb"
+    }
+  }
+}

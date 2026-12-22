@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_eiffeltower_fixed",
+  "name": "EiffelTower fixed",
+  "name_ko": "EiffelTower fixed (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "Eiffel Tower 3D simplfied printable model from Thingiverse",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (EiffelTower fixed).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Newcandle from Thingiverse",
+  "source_url": "https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/EiffelTower_fixed.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'EiffelTower fixed' by Newcandle from Thingiverse (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'EiffelTower fixed' by Newcandle from Thingiverse (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 32384,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3728,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3728,
+        0.7457,
+        0.825
+      ],
+      "size": [
+        0.7457,
+        0.7457,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,380,284 B (90,000 tris) -> WEB 1,853,240 B (89,724 tris, meshopt) / VR 1,853,060 B (89,724 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bff2ce1d08609b2d761a225cb7c8c1da782369714011567ede7a5008a1e55adf",
+  "downloaded_at": "2026-12-22T05:29:42Z",
+  "verified_at": "2026-12-22T05:29:42Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_eiffeltower_fixed/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_eiffeltower_fixed/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16144,
+      "vertices": 394,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "371f9b1ef197a2cd5749d66c78ff13f5ca0dbe01b18c37b76411c90894fbb5ee",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481040,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8941365919245302b9af6c454236784e2d8b1f8f4485341744e9cdf6549988ce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481040,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8941365919245302b9af6c454236784e2d8b1f8f4485341744e9cdf6549988ce"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7380284,
+      "vertices": 32384,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bff2ce1d08609b2d761a225cb7c8c1da782369714011567ede7a5008a1e55adf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1853060,
+      "vertices": 253401,
+      "triangles": 89724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ef4d56ed333ba63103a0e075e34389f07680e40b88b604135313634acb50ebde",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1853240,
+      "vertices": 253401,
+      "triangles": 89724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a8b3859e243273ab3f77b9d5fea3b1882372c31482289b882c30c5ebfb84d885",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_web.glb"
+    }
+  }
+}

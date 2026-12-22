@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_alc_zar_de_segovia",
+  "name": "Alcázar de Segovia",
+  "name_ko": "Alcázar de Segovia (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "Esta fotogrametría 3D del Alcázar de Segovia es fruto del trabajo realizado por Néstor F. Marqués y Virtuanostrum con motivo de la grabación por parte de National Geographic del documental \"Europa desde el cielo\"",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (Alcázar de Segovia).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Alcázar de Segovia",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Alc%C3%A1zar_de_Segovia.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Alcázar de Segovia' by Alcázar de Segovia (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Alcázar de Segovia' by Alcázar de Segovia (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44747,
+    "triangles": 89999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.65
+      ],
+      "max": [
+        0.825,
+        0.7858,
+        0.65
+      ],
+      "size": [
+        1.65,
+        0.7858,
+        1.3001
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,000,084 B (89,999 tris) -> WEB 2,206,032 B (89,814 tris, meshopt) / VR 2,205,856 B (89,814 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aa8f1eb2544a0a41dec8ba89b0f320b8c2bc37cc1b9c13b1839ff62a53126170",
+  "downloaded_at": "2026-12-22T05:29:30Z",
+  "verified_at": "2026-12-22T05:29:30Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_alc_zar_de_segovia/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_alc_zar_de_segovia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21984,
+      "vertices": 870,
+      "triangles": 1759,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36d137b8d82ce94cf10d69ac3521df5b567c0476b8445cf782decf36f32d1d93",
+      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4fbe8908d1c6698e77ada88a8630d72ea8191aaa58b9149881b011580e53e37e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4fbe8908d1c6698e77ada88a8630d72ea8191aaa58b9149881b011580e53e37e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 15000084,
+      "vertices": 44747,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "aa8f1eb2544a0a41dec8ba89b0f320b8c2bc37cc1b9c13b1839ff62a53126170"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2205856,
+      "vertices": 269226,
+      "triangles": 89814,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2ef628c7f221ee4527904fc696816c45abe332ff615c48cfd3a8ff9e13ef557c",
+      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2206032,
+      "vertices": 269226,
+      "triangles": 89814,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "38ee617f65d94a97bb5b11b59e40ced6a13d841eb5a0be62551309b6ba8cb3f2",
+      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_web.glb"
+    }
+  }
+}

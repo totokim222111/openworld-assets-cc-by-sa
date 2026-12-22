@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_rome_tower_bolt",
+  "name": "0 A.D. rome tower bolt",
+  "name_ko": "0 A.D. rome tower bolt (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. rome tower bolt).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_bolt.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/0_A.D._rome_tower_bolt.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. rome tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. rome tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1229,
+    "triangles": 1652,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2071,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2071,
+        0.4826,
+        0.825
+      ],
+      "size": [
+        0.4142,
+        0.4826,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 82,684 B (1,652 tris) -> WEB 37,436 B (1,652 tris, meshopt) / VR 39,244 B (1,652 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f82b40b0e1108500c0d1e5522ff1f7a3d877d9791880878ef4abef1110def028",
+  "downloaded_at": "2026-12-22T05:29:08Z",
+  "verified_at": "2026-12-22T05:29:08Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24220,
+      "vertices": 1139,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "002227e550a7bf7e51d17b49b411c7378c807b7eb95cf25f5d0305870358a777",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 120556,
+      "vertices": 4956,
+      "triangles": 1652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3a369beb4226c84b8bb3dc6b0c21d321460800cf432711fe8b49d33e3cfb531"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 120556,
+      "vertices": 4956,
+      "triangles": 1652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3a369beb4226c84b8bb3dc6b0c21d321460800cf432711fe8b49d33e3cfb531"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 82684,
+      "vertices": 1229,
+      "triangles": 1652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f82b40b0e1108500c0d1e5522ff1f7a3d877d9791880878ef4abef1110def028"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39244,
+      "vertices": 4956,
+      "triangles": 1652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "354a55fedc2d2dec7306a862595b05add11f20aeef8cc782f17b08585216790e",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 37436,
+      "vertices": 4956,
+      "triangles": 1652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6dfd8fbbe2edbb6769b0727a3480847133e2071a9fac34367577bbdc953e9a1d",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_web.glb"
+    }
+  }
+}

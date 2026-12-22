@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_skull_3d_sr_file_nevit_dilmen",
+  "name": "Skull 3D SR File Nevit Dilmen",
+  "name_ko": "Skull 3D SR File Nevit Dilmen (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull with deformity",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Skull 3D SR File Nevit Dilmen).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Nevit Dilmen (talk)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Skull_3D_SR_File_Nevit_Dilmen.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'Skull 3D SR File Nevit Dilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Skull 3D SR File Nevit Dilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 41779,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5462,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5462,
+        1.3162,
+        0.825
+      ],
+      "size": [
+        1.0925,
+        1.3162,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,500,084 B (90,000 tris) -> WEB 2,308,636 B (89,868 tris, meshopt) / VR 2,308,460 B (89,868 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "68a3370d00e86770d6254e8a498746c4cda77a53ac5ca7d00f34d3776bc6b71c",
+  "downloaded_at": "2026-12-22T05:30:58Z",
+  "verified_at": "2026-12-22T05:30:58Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20012,
+      "vertices": 688,
+      "triangles": 1794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d5580bd70fe00416d42b32bb5535e3fb1b1e9f2260808e7f3ec136aaae16ff34",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7873a54ead3b73db2249cdf9e9a6665958ed381515e8d55478540b0bb87c7c3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7873a54ead3b73db2249cdf9e9a6665958ed381515e8d55478540b0bb87c7c3c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7500084,
+      "vertices": 41779,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "68a3370d00e86770d6254e8a498746c4cda77a53ac5ca7d00f34d3776bc6b71c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2308460,
+      "vertices": 269583,
+      "triangles": 89868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "04808b9a8679c4d338681166fc0386e48b2ba2477edc1c75a2901b780395d1bf",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2308636,
+      "vertices": 269583,
+      "triangles": 89868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "087865bf6f6b0eb49fd6b22019f1d8db43e333eb6d9525fd4b306ce48bc1d250",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_web.glb"
+    }
+  }
+}

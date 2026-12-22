@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-21T15:20:26Z
+# Generated: 2026-12-22T08:20:38Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -57,6 +57,132 @@
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
   Source   : https://opengameart.org/content/star-ship-low-poly
   Credit   : 'Star Ship (low Poly)' by IllusionOfMana (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/star-ship-low-poly) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_0_a_d_kart_tower_bolt] 0 A.D. kart tower bolt (0 A.D. kart tower bolt (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_bolt.stl
+  Credit   : '0 A.D. kart tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_tower_bolt] 0 A.D. ptol tower bolt (0 A.D. ptol tower bolt (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_bolt.stl
+  Credit   : '0 A.D. ptol tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_rome_tower_artillery] 0 A.D. rome tower artillery (0 A.D. rome tower artillery (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_artillery.stl
+  Credit   : '0 A.D. rome tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_rome_tower_bolt] 0 A.D. rome tower bolt (0 A.D. rome tower bolt (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_bolt.stl
+  Credit   : '0 A.D. rome tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_sele_tower_artillery] 0 A.D. sele tower artillery (0 A.D. sele tower artillery (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl
+  Credit   : '0 A.D. sele tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_spart_tower_bolt] 0 A.D. spart tower bolt (0 A.D. spart tower bolt (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl
+  Credit   : '0 A.D. spart tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_alc_zar_de_segovia] Alcázar de Segovia (Alcázar de Segovia (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Alcázar de Segovia
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl
+  Credit   : 'Alcázar de Segovia' by Alcázar de Segovia (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_atlasbone_3d] AtlasBone 3D (AtlasBone 3D (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Jlabanimation
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl
+  Credit   : 'AtlasBone 3D' by Jlabanimation (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_bodyparts3d_skull] BodyParts3D Skull (BodyParts3D Skull (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Database Center for Life Science (DBCLS)[1].
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)
+  Source   : https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl
+  Credit   : 'BodyParts3D Skull' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_caluromys_derbianus_3d_scan_natural_] Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104 (Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl
+  Credit   : 'Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_chelydra_serpentina_3d_scan_natural_] Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030 (Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl
+  Credit   : 'Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_colonna_castle_of_eboli] Colonna Castle of Eboli (Colonna Castle of Eboli (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: TheDastanMR
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Colonna_Castle_of_Eboli.stl
+  Credit   : 'Colonna Castle of Eboli' by TheDastanMR (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Colonna_Castle_of_Eboli.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_daubentonia_madagascariensis_3d_scan] Daubentonia madagascariensis 3d scan Natural History Museum University of Pisa C 1065 (Daubentonia madagascariensis 3d scan Natural History Museum University of Pisa C 1065 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Daubentonia_madagascariensis_3d_scan_Natural_History_Museum_University_of_Pisa_C_1065.stl
+  Credit   : 'Daubentonia madagascariensis 3d scan Natural History Museum University of Pisa C 1065' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Daubentonia_madagascariensis_3d_scan_Natural_History_Museum_University_of_Pisa_C_1065.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_didelphis_sp_3d_scan_natural_history] Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261 (Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl
+  Credit   : 'Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_eiffeltower_fixed] EiffelTower fixed (EiffelTower fixed (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Newcandle from Thingiverse
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl
+  Credit   : 'EiffelTower fixed' by Newcandle from Thingiverse (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_notamacropus_agilis_skull_3d_scan_na] Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Notamacropus_agilis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl
+  Credit   : 'Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_agilis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_notamacropus_dorsalis_skull_3d_scan_] Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144 (Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Notamacropus_dorsalis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl
+  Credit   : 'Notamacropus dorsalis (skull) 3d scan Natural History Museum University of Pisa C 144' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_dorsalis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_144.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt] Reconstrução facial - crânio - Cáceres-MT (Reconstrução facial - crânio - Cáceres-MT (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Cicero Moraes
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Reconstrução_facial_-_crânio_-_Cáceres-MT.stl
+  Credit   : 'Reconstrução facial - crânio - Cáceres-MT' by Cicero Moraes (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Reconstrução_facial_-_crânio_-_Cáceres-MT.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_scherk_tower_surface] Scherk tower surface (Scherk tower surface (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Kilom691
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Scherk_tower_surface.stl
+  Credit   : 'Scherk tower surface' by Kilom691 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scherk_tower_surface.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_skull_3d_sr_file_nevit_dilmen] Skull 3D SR File Nevit Dilmen (Skull 3D SR File Nevit Dilmen (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Nevit Dilmen (talk)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl
+  Credit   : 'Skull 3D SR File Nevit Dilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_thingiverse_minisabertoothskull] Thingiverse - MiniSaberToothSkull (Thingiverse - MiniSaberToothSkull (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: MakerBot (https://www.thingiverse.com/MakerBot)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl
+  Credit   : 'Thingiverse - MiniSaberToothSkull' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [oga_ccbysa_sci_fi_prop_set] Sci-fi prop set (Sci-fi prop set (OpenGameArt CC BY-SA))
   Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: Osmic

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_sele_tower_artillery",
+  "name": "0 A.D. sele tower artillery",
+  "name_ko": "0 A.D. sele tower artillery (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the Seleucid civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. sele tower artillery).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/0_A.D._sele_tower_artillery.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. sele tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. sele tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1619,
+    "triangles": 2360,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3015,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3015,
+        0.5896,
+        0.825
+      ],
+      "size": [
+        0.6031,
+        0.5896,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 118,084 B (2,360 tris) -> WEB 50,364 B (2,360 tris, meshopt) / VR 52,884 B (2,360 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6c06ca31760bd58e3c98340cc79f1430d4410f9d875494c0b2d0ea3e1e016892",
+  "downloaded_at": "2026-12-22T05:29:11Z",
+  "verified_at": "2026-12-22T05:29:11Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24804,
+      "vertices": 1186,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e660fe6b9d75d643adcfbbd4bfb7f13202010a291adc3a9769bc02a645f03d51",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 171548,
+      "vertices": 7080,
+      "triangles": 2360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad62d5e084921d6f8803d69addbdae1b3c9897f0ace1db5c3de7c606ccc2dd52"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 171548,
+      "vertices": 7080,
+      "triangles": 2360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad62d5e084921d6f8803d69addbdae1b3c9897f0ace1db5c3de7c606ccc2dd52"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 118084,
+      "vertices": 1619,
+      "triangles": 2360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6c06ca31760bd58e3c98340cc79f1430d4410f9d875494c0b2d0ea3e1e016892"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52884,
+      "vertices": 7080,
+      "triangles": 2360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "92172214ca78c02671bbdb02dbba2acd7f853fc3c92ce3beb540f8a60665e4e0",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50364,
+      "vertices": 7080,
+      "triangles": 2360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "93656b7b57ca678e8ca2f9a92ffcaeaab0b7d332bc6b68eac5bc38abd7c71188",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_web.glb"
+    }
+  }
+}

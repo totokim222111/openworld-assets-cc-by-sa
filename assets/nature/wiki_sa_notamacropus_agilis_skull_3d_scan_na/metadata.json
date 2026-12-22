@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_notamacropus_agilis_skull_3d_scan_na",
+  "name": "Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252",
+  "name_ko": "Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of agile wallaby, Notamacropus agilis (Gould, 1842), 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Notamacropus_agilis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Notamacropus_agilis_%28skull%29_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_agilis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Notamacropus_agilis_(skull)_3d_scan_Natural_History_Museum_University_of_Pisa_C_1252.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44995,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.599,
+        0,
+        -0.4886
+      ],
+      "max": [
+        0.599,
+        1.65,
+        0.4886
+      ],
+      "size": [
+        1.1981,
+        1.65,
+        0.9771
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 26,793,284 B (90,000 tris) -> WEB 2,186,096 B (89,994 tris, meshopt) / VR 2,185,920 B (89,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6c4120fa6f1a155970f6d586b9b90fd67b894dff646c40c34bd82399c3393093",
+  "downloaded_at": "2026-12-22T05:30:42Z",
+  "verified_at": "2026-12-22T05:30:42Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22432,
+      "vertices": 888,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78a1e61a7928527ce75279498c6918cc154e9dffd61f9727b753571e36bd82e6",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed3b7ae74728c75f386ed3fcb0e783285fd0afca26b2ba0c87d7a239c74dd3db"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed3b7ae74728c75f386ed3fcb0e783285fd0afca26b2ba0c87d7a239c74dd3db"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 26793284,
+      "vertices": 44995,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6c4120fa6f1a155970f6d586b9b90fd67b894dff646c40c34bd82399c3393093"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2185920,
+      "vertices": 269982,
+      "triangles": 89994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5790186a79ff2f671d16b726210bd51fb4cf1a89d7135c59467a13b27e4272f",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2186096,
+      "vertices": 269982,
+      "triangles": 89994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1f9c8f973505b0a81a86564f2c7a5f4d82f82ee8a5310443dcd463320d40c399",
+      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_web.glb"
+    }
+  }
+}

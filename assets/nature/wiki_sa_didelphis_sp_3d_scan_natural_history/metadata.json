@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_didelphis_sp_3d_scan_natural_history",
+  "name": "Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261",
+  "name_ko": "Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of Didelphis sp., 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Didelphis sp. 3d scan Natural History Museum University of Pisa C 1261' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Didelphis_sp._3d_scan_Natural_History_Museum_University_of_Pisa_C_1261.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44979,
+    "triangles": 89998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.402,
+        0,
+        -0.2902
+      ],
+      "max": [
+        0.402,
+        1.65,
+        0.2902
+      ],
+      "size": [
+        0.8039,
+        1.65,
+        0.5805
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,311,684 B (89,998 tris) -> WEB 2,146,936 B (89,998 tris, meshopt) / VR 2,146,756 B (89,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd4f6614c790b6c710b99712aa4a8b0df4b63e53dba8c254354f48e510ce75eb",
+  "downloaded_at": "2026-12-22T05:30:34Z",
+  "verified_at": "2026-12-22T05:30:34Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22328,
+      "vertices": 883,
+      "triangles": 1790,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3f15be00f67478856c1b065843f93ce171661a21081c34fae49fa48fd9f10fd",
+      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480892,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61b8fd6c1170f22119c4e243e70b9e915f32f25b05df017e34d42b2c4a45296b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480892,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61b8fd6c1170f22119c4e243e70b9e915f32f25b05df017e34d42b2c4a45296b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 31311684,
+      "vertices": 44979,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bd4f6614c790b6c710b99712aa4a8b0df4b63e53dba8c254354f48e510ce75eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2146756,
+      "vertices": 269984,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6dd2bb3b1ff8a32ec5fc81ff1232f4fafa3f0433fa050adf70dabe679e881e1d",
+      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2146936,
+      "vertices": 269984,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "86efff12957fd5da21fa523930c7f196ca30d7ed0662ec89954125fb624aedc5",
+      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_web.glb"
+    }
+  }
+}

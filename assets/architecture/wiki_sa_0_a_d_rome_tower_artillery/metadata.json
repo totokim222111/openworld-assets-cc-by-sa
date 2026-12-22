@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_rome_tower_artillery",
+  "name": "0 A.D. rome tower artillery",
+  "name_ko": "0 A.D. rome tower artillery (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. rome tower artillery).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_artillery.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/0_A.D._rome_tower_artillery.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. rome tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. rome tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2209,
+    "triangles": 3081,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2114,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2114,
+        0.5041,
+        0.825
+      ],
+      "size": [
+        0.4229,
+        0.5041,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 154,134 B (3,081 tris) -> WEB 65,600 B (3,081 tris, meshopt) / VR 68,836 B (3,081 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62a3730ea974f17ebbc545b15efe5d3f1c33283ccf0d7fb240415736217b99c1",
+  "downloaded_at": "2026-12-22T05:29:06Z",
+  "verified_at": "2026-12-22T05:29:06Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26244,
+      "vertices": 1306,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abbf3bb6d38b5d83b63b64820d150cb7456b621678feb75e97eedfd79ab65a00",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 223464,
+      "vertices": 9243,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d03a08796cdde2f64eecdd3a5e58f9826966fdf11cf7655c78f78ef8f1de8959"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 223464,
+      "vertices": 9243,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d03a08796cdde2f64eecdd3a5e58f9826966fdf11cf7655c78f78ef8f1de8959"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 154134,
+      "vertices": 2209,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "62a3730ea974f17ebbc545b15efe5d3f1c33283ccf0d7fb240415736217b99c1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 68836,
+      "vertices": 9243,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "820ffc62cc2d3094e7db4bd5ec8956d7c30e3b37af476e4f5fc6002b388f4434",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 65600,
+      "vertices": 9243,
+      "triangles": 3081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7a02cc8f7f9f3a2996dbd6e7b4688aa081578d5c569384ebc95ba63c77940cb2",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_web.glb"
+    }
+  }
+}

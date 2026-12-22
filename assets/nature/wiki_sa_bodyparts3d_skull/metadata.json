@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_bodyparts3d_skull",
+  "name": "BodyParts3D Skull",
+  "name_ko": "BodyParts3D Skull (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (BodyParts3D Skull).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Database Center for Life Science (DBCLS)[1].",
+  "source_url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/BodyParts3D_Skull.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+  "copyright_notice": "'BodyParts3D Skull' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'BodyParts3D Skull' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45064,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5806,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5806,
+        1.6054,
+        0.825
+      ],
+      "size": [
+        1.1611,
+        1.6054,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,562,484 B (90,000 tris) -> WEB 2,269,752 B (90,000 tris, meshopt) / VR 2,269,576 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed6cfcc6c4f5ad820ae0e7dd667a26be61713f218bc37c35206b3fc5156d633f",
+  "downloaded_at": "2026-12-22T05:29:56Z",
+  "verified_at": "2026-12-22T05:29:56Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_bodyparts3d_skull/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_bodyparts3d_skull/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23528,
+      "vertices": 980,
+      "triangles": 1796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f26a1597b88a030c7216659f13b9d8380b8100d7c7ecce26680df8b34c5fbb57",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3487ff32846fffa2867478e2662693717f4076adf70f9939d841e1e525f7983c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3487ff32846fffa2867478e2662693717f4076adf70f9939d841e1e525f7983c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 8562484,
+      "vertices": 45064,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ed6cfcc6c4f5ad820ae0e7dd667a26be61713f218bc37c35206b3fc5156d633f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2269576,
+      "vertices": 269997,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "da1c1e10f2be3ed9718d80b51249706840c616de0d75f4c0c19eabbeb09663d1",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2269752,
+      "vertices": 269997,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6e3bdaec7629a7da32c9303dbb79a420af937085fa088936ffec3e07a63fc402",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb"
+    }
+  }
+}

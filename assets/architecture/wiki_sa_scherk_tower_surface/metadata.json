@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_scherk_tower_surface",
+  "name": "Scherk tower surface",
+  "name_ko": "Scherk tower surface (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "surface minimale mono-périodique de Scherk",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (Scherk tower surface).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Kilom691",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Scherk_tower_surface.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Scherk_tower_surface.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Scherk tower surface' by Kilom691 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scherk_tower_surface.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Scherk tower surface' by Kilom691 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scherk_tower_surface.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 4280,
+    "triangles": 8254,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4125,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4125,
+        0.825,
+        0.825
+      ],
+      "size": [
+        0.825,
+        0.825,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 412,784 B (8,254 tris) -> WEB 181,636 B (8,254 tris, meshopt) / VR 190,100 B (8,254 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad9e7dd221f2d8a999917781aeb1cdbbe23da75940fba46b2c70705e40acaba5",
+  "downloaded_at": "2026-12-22T05:29:45Z",
+  "verified_at": "2026-12-22T05:29:45Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_scherk_tower_surface/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_scherk_tower_surface/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19520,
+      "vertices": 783,
+      "triangles": 1499,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fb32e3b3928d16f7f25ef3fab7f0ee480031dabe76bce4e05a1f851073915ea6",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 595476,
+      "vertices": 24762,
+      "triangles": 8254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84aea7f6d05265194ef47a4bc96f51844b358cf42437d6bc8d0531b82c9cab9b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 595476,
+      "vertices": 24762,
+      "triangles": 8254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84aea7f6d05265194ef47a4bc96f51844b358cf42437d6bc8d0531b82c9cab9b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 412784,
+      "vertices": 4280,
+      "triangles": 8254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ad9e7dd221f2d8a999917781aeb1cdbbe23da75940fba46b2c70705e40acaba5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 190100,
+      "vertices": 24762,
+      "triangles": 8254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7ed6aca855246ac15aebc0947ad573afc660b2a8230ab9a3ac772be6edd6c9c7",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 181636,
+      "vertices": 24762,
+      "triangles": 8254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b3ec817866e822d5d42a70793a5bbd0fa532d43a4e9da23ab24ba164ef121371",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_web.glb"
+    }
+  }
+}

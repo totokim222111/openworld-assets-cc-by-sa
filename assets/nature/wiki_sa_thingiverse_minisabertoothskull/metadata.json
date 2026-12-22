@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_thingiverse_minisabertoothskull",
+  "name": "Thingiverse - MiniSaberToothSkull",
+  "name_ko": "Thingiverse - MiniSaberToothSkull (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Just one look at the impressive skull of this massive feline and you’ll be glad it’s been\nextinct for 11,000 years. Walking the Earth alongside our human ancestors for millennia, saber-toothed cats’ impressive fangs were precision killing tools that helped earn them the scientific name Smilodon fatalis.\nWith the intent",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Thingiverse - MiniSaberToothSkull).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "MakerBot (https://www.thingiverse.com/MakerBot)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Thingiverse_-_MiniSaberToothSkull.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'Thingiverse - MiniSaberToothSkull' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Thingiverse - MiniSaberToothSkull' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44962,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6905,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6905,
+        1.0152,
+        0.825
+      ],
+      "size": [
+        1.3809,
+        1.0152,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,730,784 B (90,000 tris) -> WEB 2,390,544 B (89,958 tris, meshopt) / VR 2,390,372 B (89,958 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "936298f3e93804be1d918231179e78a407c4e067566c7871ede2f9855511e1f2",
+  "downloaded_at": "2026-12-22T05:31:04Z",
+  "verified_at": "2026-12-22T05:31:04Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22468,
+      "vertices": 891,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c37dc274feb0269a10c8da400513996de826ac3b2c32b3e56c41a4c4e8b62456",
+      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0031941d378fcf27d66e155978887a14a3e3e9bf5869a8ce946cc27b1b6cf3c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0031941d378fcf27d66e155978887a14a3e3e9bf5869a8ce946cc27b1b6cf3c3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 15730784,
+      "vertices": 44962,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "936298f3e93804be1d918231179e78a407c4e067566c7871ede2f9855511e1f2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2390372,
+      "vertices": 269587,
+      "triangles": 89958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5595bf283356e069e07e386065d21b07e975cdf218253a1a978a3cce7de2a768",
+      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2390544,
+      "vertices": 269587,
+      "triangles": 89958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "15b1271029d72f640b28f060d0c2cb6ed2a047df99db4bd7c73518f64f609815",
+      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_web.glb"
+    }
+  }
+}

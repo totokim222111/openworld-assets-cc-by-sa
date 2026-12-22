@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_atlasbone_3d",
+  "name": "AtlasBone 3D",
+  "name_ko": "AtlasBone 3D (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "A high-quality 3D object of the atlas bone",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (AtlasBone 3D).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Jlabanimation",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/AtlasBone_3D.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'AtlasBone 3D' by Jlabanimation (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'AtlasBone 3D' by Jlabanimation (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 7082,
+    "triangles": 14172,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.198
+      ],
+      "max": [
+        0.825,
+        1.1168,
+        0.198
+      ],
+      "size": [
+        1.65,
+        1.1168,
+        0.396
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 708,684 B (14,172 tris) -> WEB 332,688 B (14,172 tris, meshopt) / VR 347,020 B (14,172 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86f071bab16815a597207584a43cd5f0e61947dd54cd78fab42ec8e2d4dcbdec",
+  "downloaded_at": "2026-12-22T05:29:50Z",
+  "verified_at": "2026-12-22T05:29:50Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_atlasbone_3d/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_atlasbone_3d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8664,
+      "vertices": 296,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ea31e5a1aee4472b8f6080c89765103bb8a614a5e81c0e2461457a3db3df5a1",
+      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1021944,
+      "vertices": 42516,
+      "triangles": 14172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fef93375e62c6fcc423a2f93fbc99e72e947f3b469b3c2c9b2ffd30c79d476ec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1021944,
+      "vertices": 42516,
+      "triangles": 14172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fef93375e62c6fcc423a2f93fbc99e72e947f3b469b3c2c9b2ffd30c79d476ec"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 708684,
+      "vertices": 7082,
+      "triangles": 14172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "86f071bab16815a597207584a43cd5f0e61947dd54cd78fab42ec8e2d4dcbdec"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 347020,
+      "vertices": 42516,
+      "triangles": 14172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b5c7631b12fbf671f4aea398097d176398ddce5f6003dff2c0be0eba7a74437",
+      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 332688,
+      "vertices": 42516,
+      "triangles": 14172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "933a704b164d42b8cb8e141c828329c50b31c14808b236f7da9276669652ecf1",
+      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_web.glb"
+    }
+  }
+}

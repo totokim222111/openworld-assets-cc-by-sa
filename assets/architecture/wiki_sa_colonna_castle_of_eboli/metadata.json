@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_colonna_castle_of_eboli",
+  "name": "Colonna Castle of Eboli",
+  "name_ko": "Colonna Castle of Eboli (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "Colonna Castle of Eboli",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (Colonna Castle of Eboli).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "TheDastanMR",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colonna_Castle_of_Eboli.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Colonna_Castle_of_Eboli.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Colonna Castle of Eboli' by TheDastanMR (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Colonna_Castle_of_Eboli.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Colonna Castle of Eboli' by TheDastanMR (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Colonna_Castle_of_Eboli.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 16462,
+    "triangles": 35448,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3006
+      ],
+      "max": [
+        0.825,
+        1.65,
+        0.3006
+      ],
+      "size": [
+        1.65,
+        1.65,
+        0.6012
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,772,484 B (35,448 tris) -> WEB 642,752 B (35,448 tris, meshopt) / VR 534,020 B (32,195 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e0b3dfd56d1fd76a096a4a8ee6a7255b9ebaab9de1ce60a9ecd0a3c487761895",
+  "downloaded_at": "2026-12-22T05:29:34Z",
+  "verified_at": "2026-12-22T05:29:34Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_colonna_castle_of_eboli/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_colonna_castle_of_eboli/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17084,
+      "vertices": 562,
+      "triangles": 1476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d20b0abd6597e12ea636f6823f25be883305a1eb999c415dfa6adb4a0664d07b",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2553788,
+      "vertices": 106344,
+      "triangles": 35448,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be6c062314751c3cb31534be94377eb44c2faaf81d5412d3822b560772602ff2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2553788,
+      "vertices": 106344,
+      "triangles": 35448,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be6c062314751c3cb31534be94377eb44c2faaf81d5412d3822b560772602ff2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1772484,
+      "vertices": 16462,
+      "triangles": 35448,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e0b3dfd56d1fd76a096a4a8ee6a7255b9ebaab9de1ce60a9ecd0a3c487761895"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 534020,
+      "vertices": 79635,
+      "triangles": 32195,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2537942810b6188f9f83367217e32ef5e78a7c96cd185d9940b5f5f52807ab6d",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 642752,
+      "vertices": 106344,
+      "triangles": 35448,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57c62ab4c60e896859df8988b805bbaed3d7d321819f9ad8c3aae176269162f0",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_web.glb"
+    }
+  }
+}

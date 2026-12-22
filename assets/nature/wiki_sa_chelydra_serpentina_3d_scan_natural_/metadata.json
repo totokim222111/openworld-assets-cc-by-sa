@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_chelydra_serpentina_3d_scan_natural_",
+  "name": "Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030",
+  "name_ko": "Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of Common snapping turtle, Chelydra serpentina (Linnaeus, 1758), 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44991,
+    "triangles": 89999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5426,
+        0,
+        -0.5351
+      ],
+      "max": [
+        0.5426,
+        1.65,
+        0.5351
+      ],
+      "size": [
+        1.0851,
+        1.65,
+        1.0702
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,777,734 B (89,999 tris) -> WEB 2,216,784 B (89,890 tris, meshopt) / VR 2,216,608 B (89,890 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "925952520df440b1a6f6e7dac71ecd1c4d3cce822e3c02f3b08d7a9cc4f2fbbd",
+  "downloaded_at": "2026-12-22T05:30:17Z",
+  "verified_at": "2026-12-22T05:30:17Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22124,
+      "vertices": 865,
+      "triangles": 1792,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d4e2598d61a4b245627b30ec5fa82f1164920faecc08d8778506363d5e8458c",
+      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480960,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b44a47358f7c773e8673384d9389d13051ac82cf8c7fff1462df0fb78812cbe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480960,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b44a47358f7c773e8673384d9389d13051ac82cf8c7fff1462df0fb78812cbe"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 30777734,
+      "vertices": 44991,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "925952520df440b1a6f6e7dac71ecd1c4d3cce822e3c02f3b08d7a9cc4f2fbbd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2216608,
+      "vertices": 269670,
+      "triangles": 89890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "75ccbb4589b1ff6bcba9305cce1f9e0c96888b9b4320b3097783d1091dbdf0b3",
+      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2216784,
+      "vertices": 269670,
+      "triangles": 89890,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "893f9bb072a0a2e8e70bcc3663a939ae6559568f4843b973f53e60d92bc2f04e",
+      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__web.glb"
+    }
+  }
+}
