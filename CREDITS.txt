@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-22T08:20:38Z
+# Generated: 2026-12-24T08:32:12Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -108,7 +108,7 @@
 
 [wiki_sa_bodyparts3d_skull] BodyParts3D Skull (BodyParts3D Skull (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: Database Center for Life Science (DBCLS)[1].
-  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)
+  License  : CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)
   Source   : https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl
   Credit   : 'BodyParts3D Skull' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
@@ -189,9 +189,3 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
   Source   : https://opengameart.org/content/sci-fi-prop-set
   Credit   : 'Sci-fi prop set' by Osmic (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/sci-fi-prop-set) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
-
-[threejs_nefertiti_bust] Nefertiti Bust Museum Scan (네페르티티 흉상 박물관 실측 스캔)
-  Provider : Three.js / Egyptian Museum Scan Archive | Author: Nora Al-Badri & Jan Nikolai Nelles / Museum Scan
-  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
-  Source   : https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti
-  Credit   : 'Nefertiti Bust Museum Scan' by Nora Al-Badri & Jan Nikolai Nelles / Museum Scan (Three.js / Egyptian Museum Scan Archive, https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.

@@ -1,17 +1,49 @@
 # OpenWorld 3D Assets — CC BY-SA (ShareAlike)
 
-> Part of the **[OpenWorld Asset Library](https://github.com/totokim222111/openworld-asset-library)** — curated, verified, real-world open 3D assets optimized for Three.js, WebXR (Quest 2), Blender, and Game Engines.
+> **[Visual Gallery (pages.dev)](https://openworld-assets.pages.dev/?license=cc_by_sa)** · **[Master Hub](https://github.com/totokim222111/openworld-asset-library)** · **[catalog.json](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/catalog.json)** · **[CREDITS.txt](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/CREDITS.txt)**
 
-## License Scope & Compliance
+## Use This Repository Through Your AI Agent
 
-- **Bucket**: `cc_by_sa`
+You do **not** need to browse or download files manually. Give your AI coding agent (Claude Code, Antigravity, Cursor, Codex, Windsurf, ChatGPT, etc.) the `catalog.json` URL below and treat this repository as a live 3D asset library.
+
+### 1. Copy-Paste Prompt (Korean)
+
+```text
+아래 오픈월드 3D 에셋 카탈로그(JSON)를 읽고 내 프로젝트에 맞는 3D 모델을 찾아 바로 적용해 줘.
+- 카탈로그 URL: https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/catalog.json
+- 조건: [예: 한국 전통 건축 / 5만 폴리곤 이하 / WebXR VR GLB 우선]
+- 작업:
+  1. 조건에 맞는 에셋의 preview_image와 variants.WEB.download_url(또는 variants.VR.download_url)을 확인해 다운로드
+  2. 프로젝트 assets/ 폴더에 배치하고 Three.js / 게임 씬에 연결
+  3. 사용한 에셋의 attribution, license, source_url을 프로젝트 CREDITS.txt에 자동 기록
+```
+
+### 2. Copy-Paste Prompt (English)
+
+```text
+Use this 3D asset catalog as an external asset library for my project:
+- Catalog JSON: https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/catalog.json
+Find assets matching "[your scene / category / triangle budget]", download `variants.WEB.download_url` (or `variants.VR.download_url` for Quest/WebXR), wire them into my scene, and append each used asset's `attribution`, `license`, and `source_url` into our project's `CREDITS.txt`.
+```
+
+### 3. Direct Machine Access (`catalog.json`)
+
+- **Machine-Readable Catalog**: `https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/catalog.json`
+- **Visual Screenshot Gallery**: https://openworld-assets.pages.dev/?license=cc_by_sa
+- **Attribution Rollup**: `https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/CREDITS.txt`
+- Every entry in `catalog.json` exposes `name`, `name_ko`, `category`, `country`, `tags`, `geometry.triangles`, `preview_image`, `turntable_image`, `variants.WEB.download_url`, `variants.VR.download_url`, `license`, `license_url`, `attribution`, and `source_url`.
+
+---
+
+## License Scope & Verification
+
+- **Bucket**: `cc_by_sa` (31 verified assets)
 - **License**: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
-- **Reference**: https://creativecommons.org/licenses/by-sa/4.0/
-- **Important**: SHAREALIKE ISOLATION: Every asset in this repository is licensed under CC BY-SA. Any derivative work distributed from these assets must keep the same ShareAlike license and credit original authors.
-- **Ready-to-Use Credits**: See [CREDITS.txt](CREDITS.txt) and machine-readable [catalog.json](catalog.json).
-- **Published Assets**: **32** verified 3D assets with studio previews, 4-angle turntables, Web/VR GLB tiers, and collision meshes.
+- **Official License URL**: https://creativecommons.org/licenses/by-sa/4.0/
+- **Compliance Rule**: SHAREALIKE ISOLATION: Every asset in this repository is licensed under CC BY-SA. Any derivative work distributed from these assets must keep the same ShareAlike license and credit original authors.
+- **Audit Guarantee**: Every asset is audited against its original upstream license before publishing. Non-commercial (`CC BY-NC`), proprietary EULAs, and unclear-license models are excluded from public repositories.
 
-## Asset Gallery
+## Asset Gallery (31 Assets)
 
 | Preview | Asset | Category | Specs | Downloads | Source & License |
 | :---: | :--- | :--- | :--- | :--- | :--- |
@@ -46,7 +78,6 @@
 | <img src="assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/preview.png" width="160" alt="Skull 3D SR File Nevit Dilmen" /> | **Skull 3D SR File Nevit Dilmen**<br>Skull 3D SR File Nevit Dilmen (Wikimedia CC BY-SA 자연사·고고학 표본)<br>`wiki_sa_skull_3d_sr_file_nevit_dilmen` | `nature` | 90,000 tris<br>0px · INTL | [WEB GLB (2.20 MB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_web.glb) · [VR GLB (2.20 MB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_vr.glb) | [Wikimedia Commons 3D Archive](https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl)<br>[LICENSE.md](assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/LICENSE.md) |
 | <img src="assets/nature/wiki_sa_thingiverse_minisabertoothskull/preview.png" width="160" alt="Thingiverse - MiniSaberToothSkull" /> | **Thingiverse - MiniSaberToothSkull**<br>Thingiverse - MiniSaberToothSkull (Wikimedia CC BY-SA 자연사·고고학 표본)<br>`wiki_sa_thingiverse_minisabertoothskull` | `nature` | 90,000 tris<br>0px · INTL | [WEB GLB (2.28 MB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_web.glb) · [VR GLB (2.28 MB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_vr.glb) | [Wikimedia Commons 3D Archive](https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl)<br>[LICENSE.md](assets/nature/wiki_sa_thingiverse_minisabertoothskull/LICENSE.md) |
 | <img src="assets/industrial/oga_ccbysa_sci_fi_prop_set/preview.png" width="160" alt="Sci-fi prop set" /> | **Sci-fi prop set**<br>Sci-fi prop set (OpenGameArt CC BY-SA)<br>`oga_ccbysa_sci_fi_prop_set` | `industrial` | 8,412 tris<br>0px · INTL | [WEB GLB (75.0 KB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_web.glb) · [VR GLB (74.8 KB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/industrial/oga_ccbysa_sci_fi_prop_set/oga_ccbysa_sci_fi_prop_set_vr.glb) | [OpenGameArt.org (CC BY-SA Contributors)](https://opengameart.org/content/sci-fi-prop-set)<br>[LICENSE.md](assets/industrial/oga_ccbysa_sci_fi_prop_set/LICENSE.md) |
-| <img src="assets/heritage/threejs_nefertiti_bust/preview.png" width="160" alt="Nefertiti Bust Museum Scan" /> | **Nefertiti Bust Museum Scan**<br>네페르티티 흉상 박물관 실측 스캔<br>`threejs_nefertiti_bust` | `heritage` | 19,482 tris<br>2048px · EG | [WEB GLB (509.4 KB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_web.glb) · [VR GLB (324.5 KB)](https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/threejs_nefertiti_bust/threejs_nefertiti_bust_vr.glb) | [Three.js / Egyptian Museum Scan Archive](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti)<br>[LICENSE.md](assets/heritage/threejs_nefertiti_bust/LICENSE.md) |
 
 ---
-*Auto-generated by OpenWorld Asset Library Pipeline on 2026-12-22 08:20 UTC.*
+*Auto-generated by OpenWorld Asset Library Pipeline on 2026-12-24 08:32 UTC.*

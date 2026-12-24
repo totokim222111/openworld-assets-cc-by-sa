@@ -14,7 +14,7 @@
   "author": "Database Center for Life Science (DBCLS)[1].",
   "source_url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl",
   "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/BodyParts3D_Skull.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "license": "CC BY-SA 4.0",
+  "license": "CC BY-SA 2.1 JP",
   "license_bucket": "cc_by_sa",
   "license_grade": "YELLOW",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
@@ -67,7 +67,7 @@
   "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,562,484 B (90,000 tris) -> WEB 2,269,752 B (90,000 tris, meshopt) / VR 2,269,576 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "ed6cfcc6c4f5ad820ae0e7dd667a26be61713f218bc37c35206b3fc5156d633f",
   "downloaded_at": "2026-12-22T05:29:56Z",
-  "verified_at": "2026-12-22T05:29:56Z",
+  "verified_at": "2026-12-24T07:56:43Z",
   "tags": [
     "wikimedia",
     "cc-by-sa",
