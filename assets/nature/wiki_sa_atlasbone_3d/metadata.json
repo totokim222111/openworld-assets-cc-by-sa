@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5ea31e5a1aee4472b8f6080c89765103bb8a614a5e81c0e2461457a3db3df5a1",
-      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_collision.glb"
+      "checksum": "5ea31e5a1aee4472b8f6080c89765103bb8a614a5e81c0e2461457a3db3df5a1"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9b5c7631b12fbf671f4aea398097d176398ddce5f6003dff2c0be0eba7a74437",
-      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_vr.glb"
+      "checksum": "9b5c7631b12fbf671f4aea398097d176398ddce5f6003dff2c0be0eba7a74437"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "933a704b164d42b8cb8e141c828329c50b31c14808b236f7da9276669652ecf1",
-      "repo_file": "assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_atlasbone_3d/wiki_sa_atlasbone_3d_web.glb"
+      "checksum": "933a704b164d42b8cb8e141c828329c50b31c14808b236f7da9276669652ecf1"
     }
   }
 }

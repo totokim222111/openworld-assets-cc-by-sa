@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "36d137b8d82ce94cf10d69ac3521df5b567c0476b8445cf782decf36f32d1d93",
-      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_collision.glb"
+      "checksum": "36d137b8d82ce94cf10d69ac3521df5b567c0476b8445cf782decf36f32d1d93"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2ef628c7f221ee4527904fc696816c45abe332ff615c48cfd3a8ff9e13ef557c",
-      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_vr.glb"
+      "checksum": "2ef628c7f221ee4527904fc696816c45abe332ff615c48cfd3a8ff9e13ef557c"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "38ee617f65d94a97bb5b11b59e40ced6a13d841eb5a0be62551309b6ba8cb3f2",
-      "repo_file": "assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_alc_zar_de_segovia/wiki_sa_alc_zar_de_segovia_web.glb"
+      "checksum": "38ee617f65d94a97bb5b11b59e40ced6a13d841eb5a0be62551309b6ba8cb3f2"
     }
   }
 }

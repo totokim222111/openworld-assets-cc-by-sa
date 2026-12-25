@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ec1d21003a16814feca61a7a9a960ab7d8042ab88cf4304f45f86d7b2ea4f802",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb"
+      "checksum": "ec1d21003a16814feca61a7a9a960ab7d8042ab88cf4304f45f86d7b2ea4f802"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "11a4c9cb78c3c6a04bc200836bdcfb5b522c5e78bfa52eb1e96549657a4d8292",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb"
+      "checksum": "11a4c9cb78c3c6a04bc200836bdcfb5b522c5e78bfa52eb1e96549657a4d8292"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ad03ec5f612fc55af7df76eb601465fea956f15bf57475ec60912fd00d8773d0",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb"
+      "checksum": "ad03ec5f612fc55af7df76eb601465fea956f15bf57475ec60912fd00d8773d0"
     }
   }
 }

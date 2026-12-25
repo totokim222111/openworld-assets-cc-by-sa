@@ -1,0 +1,147 @@
+{
+  "asset_id": "oga_ccbysa_thb_5j_thunderbird",
+  "name": "THB-5J Thunderbird",
+  "name_ko": "THB-5J Thunderbird (OpenGameArt CC BY-SA)",
+  "description": "Community open-source 3D asset by Skorpio on OpenGameArt.org under CC BY-SA 3.0 (ShareAlike).",
+  "description_ko": "OpenGameArt 공개 CC BY-SA 동일조건변경허락 3D 에셋 (THB-5J Thunderbird, 제작: Skorpio).",
+  "category": "prop",
+  "subcategory": "opengameart_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC BY-SA Contributors)",
+  "author": "Skorpio",
+  "source_url": "https://opengameart.org/content/thb-5j-thunderbird",
+  "original_download_url": "https://opengameart.org/sites/default/files/Mech5_final3.zip",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "copyright_notice": "'THB-5J Thunderbird' by Skorpio (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/thb-5j-thunderbird) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'THB-5J Thunderbird' by Skorpio (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/thb-5j-thunderbird) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 3390,
+    "triangles": 3942,
+    "materials": 1,
+    "texture_resolution": 2,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.3959,
+        0,
+        -3.9218
+      ],
+      "max": [
+        4.3959,
+        11.5287,
+        3.9218
+      ],
+      "size": [
+        8.7919,
+        11.5287,
+        7.8436
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 88.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,836,322 B (3,942 tris) -> WEB 77,292 B (3,942 tris, meshopt) / VR 80,328 B (3,942 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4aca35e75cedf230f03ab01353e7222248c4f236d4d74927136f5ed74554d38",
+  "downloaded_at": "2026-12-25T19:50:23Z",
+  "verified_at": "2026-12-25T19:50:23Z",
+  "tags": [
+    "opengameart",
+    "cc-by-sa",
+    "sharealike",
+    "game-asset",
+    "prop",
+    "thb_5j_thunderbird"
+  ],
+  "preview_image": "assets/prop/oga_ccbysa_thb_5j_thunderbird/preview.png",
+  "turntable_image": "assets/prop/oga_ccbysa_thb_5j_thunderbird/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6672,
+      "vertices": 266,
+      "triangles": 413,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db28f7c39fb14fc750a7263285d3aec23887ef3d6a94db15b28e820959ed2752"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 285412,
+      "vertices": 11826,
+      "triangles": 3942,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98439175f099c8553e1cfc3407618e05dac92a8c97ae116d8091645ef66bf97f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 285412,
+      "vertices": 11826,
+      "triangles": 3942,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98439175f099c8553e1cfc3407618e05dac92a8c97ae116d8091645ef66bf97f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7836322,
+      "vertices": 3390,
+      "triangles": 3942,
+      "draw_calls": 2,
+      "texture_max_res": 2,
+      "compression": "original",
+      "checksum": "e4aca35e75cedf230f03ab01353e7222248c4f236d4d74927136f5ed74554d38"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80328,
+      "vertices": 11826,
+      "triangles": 3942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0ffbae254543475ca015129bb88e75f0e12d3e816a3062fde821e86b5da86abf",
+      "repo_file": "assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 77292,
+      "vertices": 11826,
+      "triangles": 3942,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "07373b6f29bf7256c09502bd0712acd15b9c68ee3d1f3a447656ed349dcf13cb",
+      "repo_file": "assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_web.glb"
+    }
+  }
+}

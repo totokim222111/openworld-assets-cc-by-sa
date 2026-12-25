@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_fish_plate",
+  "name": "3D Model Fish Plate",
+  "name_ko": "3D Model Fish Plate (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model of a Greek fish plate, a certain type of plate characterized by decoration of seafood items, including various fish and other marine creatures.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Fish Plate).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Fish_Plate.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/3D_Model_Fish_Plate.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Fish Plate' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Fish_Plate.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Fish Plate' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Fish_Plate.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 10933,
+    "triangles": 21862,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.3038
+      ],
+      "max": [
+        0.825,
+        1.65,
+        0.3038
+      ],
+      "size": [
+        1.65,
+        1.65,
+        0.6075
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,093,184 B (21,862 tris) -> WEB 530,144 B (21,862 tris, meshopt) / VR 552,164 B (21,862 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "05986c6dc98f4828fb6679aeae8aebc3418ddedd36461b41322906b413a9322c",
+  "downloaded_at": "2026-12-25T19:23:49Z",
+  "verified_at": "2026-12-25T19:23:49Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_fish_plate/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_fish_plate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19232,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f352046c812573e126d5f0cb5cc03b73d7549d91ae5d4b672f4044a513a5cac7"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1575316,
+      "vertices": 65586,
+      "triangles": 21862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4faa1d4ad41722fe535baa698c67aa8240a636973b064f45c38f84e64f3d713f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1575316,
+      "vertices": 65586,
+      "triangles": 21862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4faa1d4ad41722fe535baa698c67aa8240a636973b064f45c38f84e64f3d713f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1093184,
+      "vertices": 10933,
+      "triangles": 21862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "05986c6dc98f4828fb6679aeae8aebc3418ddedd36461b41322906b413a9322c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 552164,
+      "vertices": 65586,
+      "triangles": 21862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1bbb81a4a84f4c88210e36fac9e9fa2aff0993157dcb175a16af02412dd013e9",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 530144,
+      "vertices": 65586,
+      "triangles": 21862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1eaa485a6c3112694bbb13774b6c3dd8203d46cbec348777a3ff1521ea2a9b60",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_web.glb"
+    }
+  }
+}

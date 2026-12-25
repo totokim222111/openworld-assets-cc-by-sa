@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_pelike",
+  "name": "3D Model Pelike",
+  "name_ko": "3D Model Pelike (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a Greek pelike, a storage container used for storing e.g. wine or oil",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Pelike).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Pelike.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/3D_Model_Pelike.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Pelike' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pelike.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Pelike' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pelike.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 13899,
+    "triangles": 27802,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6239,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6239,
+        1.248,
+        0.825
+      ],
+      "size": [
+        1.2478,
+        1.248,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,390,184 B (27,802 tris) -> WEB 676,700 B (27,802 tris, meshopt) / VR 704,664 B (27,802 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bcac7308cbbfe5ec5ef76da1001e8bb2f61e3cb0191902a036108d8610159302",
+  "downloaded_at": "2026-12-25T19:24:31Z",
+  "verified_at": "2026-12-25T19:24:31Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_pelike/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_pelike/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19164,
+      "vertices": 748,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2aebcbe0c7cb0bc5d2a84ce30481ed548208691904b84330432f44b8fb5acd80"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2002980,
+      "vertices": 83406,
+      "triangles": 27802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb62c0c37279b76705cee43024d575452308ab20b02f87d7255421f57a509a12"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2002980,
+      "vertices": 83406,
+      "triangles": 27802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb62c0c37279b76705cee43024d575452308ab20b02f87d7255421f57a509a12"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1390184,
+      "vertices": 13899,
+      "triangles": 27802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bcac7308cbbfe5ec5ef76da1001e8bb2f61e3cb0191902a036108d8610159302"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 704664,
+      "vertices": 83406,
+      "triangles": 27802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd45a7ff4f859b8213ea89e78e94c4b9ec820c30655ee27931f7df5952a3dbb8",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pelike/wiki_sa_3d_model_pelike_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pelike/wiki_sa_3d_model_pelike_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 676700,
+      "vertices": 83406,
+      "triangles": 27802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dbf4c4f60668abcf0b7b722b3e3cde9801839afa5503d191a7d0c3ea7a289031",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pelike/wiki_sa_3d_model_pelike_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pelike/wiki_sa_3d_model_pelike_web.glb"
+    }
+  }
+}

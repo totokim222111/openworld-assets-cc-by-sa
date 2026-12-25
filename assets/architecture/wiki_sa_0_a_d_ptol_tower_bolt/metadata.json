@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e5fd67fa217769650058c94e1696d565baae331685440e8840b0e05dc5789111",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_collision.glb"
+      "checksum": "e5fd67fa217769650058c94e1696d565baae331685440e8840b0e05dc5789111"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8e76ee98d0b82a6ca89f6702f9ef3875fb0ebcfb4f16e0fd3e405b75ccea10be",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_vr.glb"
+      "checksum": "8e76ee98d0b82a6ca89f6702f9ef3875fb0ebcfb4f16e0fd3e405b75ccea10be"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "936605a4df45a5ba34faf27a3c58c91d012fce1869a06bc3f5e3e8a020d692b5",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb"
+      "checksum": "936605a4df45a5ba34faf27a3c58c91d012fce1869a06bc3f5e3e8a020d692b5"
     }
   }
 }

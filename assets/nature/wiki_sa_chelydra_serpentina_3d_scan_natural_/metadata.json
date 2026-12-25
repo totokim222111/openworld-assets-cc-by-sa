@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5d4e2598d61a4b245627b30ec5fa82f1164920faecc08d8778506363d5e8458c",
-      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__collision.glb"
+      "checksum": "5d4e2598d61a4b245627b30ec5fa82f1164920faecc08d8778506363d5e8458c"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "75ccbb4589b1ff6bcba9305cce1f9e0c96888b9b4320b3097783d1091dbdf0b3",
-      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__vr.glb"
+      "checksum": "75ccbb4589b1ff6bcba9305cce1f9e0c96888b9b4320b3097783d1091dbdf0b3"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "893f9bb072a0a2e8e70bcc3663a939ae6559568f4843b973f53e60d92bc2f04e",
-      "repo_file": "assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_chelydra_serpentina_3d_scan_natural_/wiki_sa_chelydra_serpentina_3d_scan_natural__web.glb"
+      "checksum": "893f9bb072a0a2e8e70bcc3663a939ae6559568f4843b973f53e60d92bc2f04e"
     }
   }
 }

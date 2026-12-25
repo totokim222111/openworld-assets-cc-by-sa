@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "bd96e252069357b9f06087780786773bf40f85ae99ee2ec3249f8485557adee1",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb"
+      "checksum": "bd96e252069357b9f06087780786773bf40f85ae99ee2ec3249f8485557adee1"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a7e412d923dae878f5a405a3b3e5a021522e61890076aee75bfbaf5c461728ad",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb"
+      "checksum": "a7e412d923dae878f5a405a3b3e5a021522e61890076aee75bfbaf5c461728ad"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6a93b83bbad6aebc608fcd5b09db185bf7f1083bf8a57dd8da62d5381a8eade0",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb"
+      "checksum": "6a93b83bbad6aebc608fcd5b09db185bf7f1083bf8a57dd8da62d5381a8eade0"
     }
   }
 }

@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_splashscreen_blender_3_5_cozy_kitche",
+  "name": "Splashscreen Blender 3.5 – Cozy Kitchen Topf5",
+  "name_ko": "Splashscreen Blender 3.5 – Cozy Kitchen Topf5 (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model from the “Cozy Kitchen” splash screen for Blender 3.5 Most of the products are ready to eat.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (Splashscreen Blender 3.5 – Cozy Kitchen Topf5).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Blender-File: Nicole Morena\nExtraction + Tweaks (smoothing): PantheraLeo1359531 ",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_3.5_–_Cozy_Kitchen_Topf5.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Splashscreen_Blender_3.5_%E2%80%93_Cozy_Kitchen_Topf5.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Splashscreen Blender 3.5 – Cozy Kitchen Topf5' by Blender-File: Nicole Morena\nExtraction + Tweaks (smoothing): PantheraLeo1359531  (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_3.5_–_Cozy_Kitchen_Topf5.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Splashscreen Blender 3.5 – Cozy Kitchen Topf5' by Blender-File: Nicole Morena\nExtraction + Tweaks (smoothing): PantheraLeo1359531  (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_3.5_–_Cozy_Kitchen_Topf5.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45005,
+    "triangles": 89998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8245,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.8245,
+        1.6498,
+        0.825
+      ],
+      "size": [
+        1.6491,
+        1.6498,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,902,484 B (89,998 tris) -> WEB 1,783,552 B (89,998 tris, meshopt) / VR 1,844,380 B (88,402 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4089d45a56ccc321dd593e6383e29e5ade576ac0290079c3b0fe3a793c8777a0",
+  "downloaded_at": "2026-12-25T19:25:54Z",
+  "verified_at": "2026-12-25T19:25:54Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22644,
+      "vertices": 905,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "22bc5eb933de83dd3a69565cb853b86fb1e6d54b966b6af023787e8b3f2a4720"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f552100bd29c3e4e098ab87247245d0d81f9fbcd2ccf42dded93bfd92e697fca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f552100bd29c3e4e098ab87247245d0d81f9fbcd2ccf42dded93bfd92e697fca"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 12902484,
+      "vertices": 45005,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4089d45a56ccc321dd593e6383e29e5ade576ac0290079c3b0fe3a793c8777a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1844380,
+      "vertices": 261958,
+      "triangles": 88402,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "20a9be8d9f52755018270975cbd9db33975ccbdf3588ff159014a52a31e9244a",
+      "repo_file": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1783552,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7d688970f5ba430c318264045b1f74568f85e70b067b8db86f1efacee5e7c147",
+      "repo_file": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_web.glb"
+    }
+  }
+}

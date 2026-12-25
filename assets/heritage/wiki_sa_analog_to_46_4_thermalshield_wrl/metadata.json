@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_analog_to_46_4_thermalshield_wrl",
+  "name": "Analog TO-46-4 ThermalShield.wrl",
+  "name_ko": "Analog TO-46-4 ThermalShield.wrl (Wikimedia CC BY-SA 역사 무구·갑옷)",
+  "description": "3d model of package",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 무구·갑옷 3D 스캔 (Analog TO-46-4 ThermalShield.wrl).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "jkriege2",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Analog_TO-46-4_ThermalShield.wrl.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Analog_TO-46-4_ThermalShield.wrl.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Analog TO-46-4 ThermalShield.wrl' by jkriege2 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Analog_TO-46-4_ThermalShield.wrl.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Analog TO-46-4 ThermalShield.wrl' by jkriege2 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Analog_TO-46-4_ThermalShield.wrl.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1605,
+    "triangles": 3206,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8202,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.8202,
+        1.6403,
+        0.825
+      ],
+      "size": [
+        1.6403,
+        1.6403,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 160,384 B (3,206 tris) -> WEB 67,056 B (3,206 tris, meshopt) / VR 70,416 B (3,206 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6bd970fe81c841c01236c78ce677286d788118b468390657272cae22fe26c818",
+  "downloaded_at": "2026-12-25T19:26:52Z",
+  "verified_at": "2026-12-25T19:26:52Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "역사 무구·갑옷"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19184,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "662f0c698542d8b6c8e08e92208545cf68c2b538785ba66bad0ee47429bcac20"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 232052,
+      "vertices": 9618,
+      "triangles": 3206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2001611b7f35c8426d7082577954a5d9911e1d5e51e8ba72fad9466f4f30a23c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 232052,
+      "vertices": 9618,
+      "triangles": 3206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2001611b7f35c8426d7082577954a5d9911e1d5e51e8ba72fad9466f4f30a23c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 160384,
+      "vertices": 1605,
+      "triangles": 3206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6bd970fe81c841c01236c78ce677286d788118b468390657272cae22fe26c818"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 70416,
+      "vertices": 9618,
+      "triangles": 3206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "797887abcdf3852928eea5dcea589ca81532901daecebc8b288a5ebf618afb1d",
+      "repo_file": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 67056,
+      "vertices": 9618,
+      "triangles": 3206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "896e54e4d2f27593798b2a8c315c959239b8f9c203e0f0a544204440367001de",
+      "repo_file": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_web.glb"
+    }
+  }
+}

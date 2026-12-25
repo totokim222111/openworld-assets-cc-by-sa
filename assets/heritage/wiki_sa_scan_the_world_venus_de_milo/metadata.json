@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1fea646acbc93bdac49b633f2b783619897590d150f42183c3d44175de587a13",
-      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb"
+      "checksum": "1fea646acbc93bdac49b633f2b783619897590d150f42183c3d44175de587a13"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ace2ba0ba6962c4134f56633f485d3c9b4fe9bc2976c2bf6412ee46716245722",
-      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb"
+      "checksum": "ace2ba0ba6962c4134f56633f485d3c9b4fe9bc2976c2bf6412ee46716245722"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6bb123a38712660c00711b4f512bab7b46e74e007bc47308c9f2f0a2e8ac0296",
-      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb"
+      "checksum": "6bb123a38712660c00711b4f512bab7b46e74e007bc47308c9f2f0a2e8ac0296"
     }
   }
 }

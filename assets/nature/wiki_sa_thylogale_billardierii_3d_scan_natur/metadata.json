@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "966b377393956a9219a923cb5ce36086ad9c586a5947d0072e141ca0cbaaf887",
-      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb"
+      "checksum": "966b377393956a9219a923cb5ce36086ad9c586a5947d0072e141ca0cbaaf887"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e3e1b0518e4d95db2e842444c29cd2b3c13491a104902c3bfbacbb0afcbfa4d0",
-      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb"
+      "checksum": "e3e1b0518e4d95db2e842444c29cd2b3c13491a104902c3bfbacbb0afcbfa4d0"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "054a69045b10712198ab499e5154277a642bdf6a10601925c383f4d6d30c9ee7",
-      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb"
+      "checksum": "054a69045b10712198ab499e5154277a642bdf6a10601925c383f4d6d30c9ee7"
     }
   }
 }

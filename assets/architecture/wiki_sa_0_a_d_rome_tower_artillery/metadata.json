@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "abbf3bb6d38b5d83b63b64820d150cb7456b621678feb75e97eedfd79ab65a00",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_collision.glb"
+      "checksum": "abbf3bb6d38b5d83b63b64820d150cb7456b621678feb75e97eedfd79ab65a00"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "820ffc62cc2d3094e7db4bd5ec8956d7c30e3b37af476e4f5fc6002b388f4434",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_vr.glb"
+      "checksum": "820ffc62cc2d3094e7db4bd5ec8956d7c30e3b37af476e4f5fc6002b388f4434"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7a02cc8f7f9f3a2996dbd6e7b4688aa081578d5c569384ebc95ba63c77940cb2",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_artillery/wiki_sa_0_a_d_rome_tower_artillery_web.glb"
+      "checksum": "7a02cc8f7f9f3a2996dbd6e7b4688aa081578d5c569384ebc95ba63c77940cb2"
     }
   }
 }

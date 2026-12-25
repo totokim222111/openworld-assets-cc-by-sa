@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "ef807d9b54251b1b6c4fff8cd48ae05a8739fc6a8c1c98b38c49ef46327fb6de",
-      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_collision.glb"
+      "checksum": "ef807d9b54251b1b6c4fff8cd48ae05a8739fc6a8c1c98b38c49ef46327fb6de"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c81c7d154b94373ee5d12fb740b117d7e6938800fa5a041af385b0b78e519c59",
-      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_vr.glb"
+      "checksum": "c81c7d154b94373ee5d12fb740b117d7e6938800fa5a041af385b0b78e519c59"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "28c41335ced4cdd86791947b7e190433931e350619784409a89d4aac62493152",
-      "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_web.glb"
+      "checksum": "28c41335ced4cdd86791947b7e190433931e350619784409a89d4aac62493152"
     }
   }
 }

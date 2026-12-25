@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6485bb7bd18119dee6b8740aedcf40a981b796c410adc476c1b2182e7f85fe51",
-      "repo_file": "assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_collision.glb"
+      "checksum": "6485bb7bd18119dee6b8740aedcf40a981b796c410adc476c1b2182e7f85fe51"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ec62249e3f36732ff7d31bc981bd38dd9f99ebdde2c4d0490015feb27bdc1fa0",
-      "repo_file": "assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_vr.glb"
+      "checksum": "ec62249e3f36732ff7d31bc981bd38dd9f99ebdde2c4d0490015feb27bdc1fa0"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "dd63cfe6d95ef7dd98251b7abe07b801f0c072dff62f8b24cce475a23a79b028",
-      "repo_file": "assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_web.glb"
+      "checksum": "dd63cfe6d95ef7dd98251b7abe07b801f0c072dff62f8b24cce475a23a79b028"
     }
   }
 }

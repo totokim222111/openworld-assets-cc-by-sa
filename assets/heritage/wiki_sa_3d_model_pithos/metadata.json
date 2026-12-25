@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_pithos",
+  "name": "3D Model Pithos",
+  "name_ko": "3D Model Pithos (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a pithos, a large storage container used for storing e.g. wine, oil, or grain",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Pithos).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Pithos.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/3D_Model_Pithos.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Pithos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pithos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Pithos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pithos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 13394,
+    "triangles": 26766,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5398,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5398,
+        1.08,
+        0.825
+      ],
+      "size": [
+        1.0795,
+        1.08,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,338,384 B (26,766 tris) -> WEB 656,592 B (26,766 tris, meshopt) / VR 683,520 B (26,766 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "226ddc13a00cd122625d98ae63c2be88a33a53405d86996fcb4003b5cc7fe6a5",
+  "downloaded_at": "2026-12-25T19:24:39Z",
+  "verified_at": "2026-12-25T19:24:39Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_pithos/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_pithos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19164,
+      "vertices": 748,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a7eeb3142eb263e7a25ab1b2759468fa9762b6feefb2cde64661140bff446037"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1928388,
+      "vertices": 80298,
+      "triangles": 26766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5475903ae9b86c49704e3a0842e6c41384a1444028fa59be0b9937b82c8d7e3f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1928388,
+      "vertices": 80298,
+      "triangles": 26766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5475903ae9b86c49704e3a0842e6c41384a1444028fa59be0b9937b82c8d7e3f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1338384,
+      "vertices": 13394,
+      "triangles": 26766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "226ddc13a00cd122625d98ae63c2be88a33a53405d86996fcb4003b5cc7fe6a5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 683520,
+      "vertices": 80298,
+      "triangles": 26766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0523ef65c7af8f989a7317df09f19aeb7461c4da15f6f8e3225b21f3f3795bf",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 656592,
+      "vertices": 80298,
+      "triangles": 26766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0a5cdb2247c1c33feed9749e3f3a433ed65211c714a09a26bc5c633cee537af5",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_web.glb"
+    }
+  }
+}

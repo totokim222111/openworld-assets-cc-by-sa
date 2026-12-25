@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8b94167160ed3dbe6997d987ec0d59cdef4f7aa0bb9b8750ddde2719efa5ab81",
-      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb"
+      "checksum": "8b94167160ed3dbe6997d987ec0d59cdef4f7aa0bb9b8750ddde2719efa5ab81"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6c5959dc240abda74d1e64e382d5420ff8ab0506794e72332fbadd4ca376f58e",
-      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb"
+      "checksum": "6c5959dc240abda74d1e64e382d5420ff8ab0506794e72332fbadd4ca376f58e"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "928aeb65980db018c1bc526c8dd0bd8224545e87928df5fa3840aaceb05ee39f",
-      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb"
+      "checksum": "928aeb65980db018c1bc526c8dd0bd8224545e87928df5fa3840aaceb05ee39f"
     }
   }
 }

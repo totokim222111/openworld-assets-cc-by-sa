@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1d3da424e137ea5d1cdd4cd88f3753294a2a7ed0c5fb86d96a8633d7d62391c2",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__collision.glb"
+      "checksum": "1d3da424e137ea5d1cdd4cd88f3753294a2a7ed0c5fb86d96a8633d7d62391c2"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "37d5251ed9e3dbae5be73ef181b7738f073c6e8b6678b242d207bb832d9c9a69",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__vr.glb"
+      "checksum": "37d5251ed9e3dbae5be73ef181b7738f073c6e8b6678b242d207bb832d9c9a69"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4c136ab20b1e44a2faa71d4f7f24f185684978d8ad9933ea8fe50539b93a5f6d",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_dorsalis_skull_3d_scan_/wiki_sa_notamacropus_dorsalis_skull_3d_scan__web.glb"
+      "checksum": "4c136ab20b1e44a2faa71d4f7f24f185684978d8ad9933ea8fe50539b93a5f6d"
     }
   }
 }

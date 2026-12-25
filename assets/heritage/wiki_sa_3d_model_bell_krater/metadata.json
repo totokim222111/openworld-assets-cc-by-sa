@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_bell_krater",
+  "name": "3D Model Bell Krater",
+  "name_ko": "3D Model Bell Krater (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model (printer friendly) of a bell krater, a vessel used for diluting wine with water in Ancient Greece (e.g. during a symposium). It looks like an inverted bell with handles facing up.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Bell Krater).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Bell_Krater.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/3D_Model_Bell_Krater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Bell Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Bell_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Bell Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Bell_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 13974,
+    "triangles": 27952,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7986
+      ],
+      "max": [
+        0.825,
+        1.625,
+        0.7986
+      ],
+      "size": [
+        1.65,
+        1.625,
+        1.5971
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,397,684 B (27,952 tris) -> WEB 688,692 B (27,952 tris, meshopt) / VR 716,804 B (27,952 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c5b8757f753a9b7fef8774ad091e77165beb7b115bd166e52a18484753830ba6",
+  "downloaded_at": "2026-12-25T19:23:43Z",
+  "verified_at": "2026-12-25T19:23:43Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_bell_krater/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_bell_krater/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19184,
+      "vertices": 748,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7208b24ccaec05f9dd3e5df83aa1aed47f995a660e66bbee408c10ee8b1a5fb1"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2013800,
+      "vertices": 83856,
+      "triangles": 27952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e8bf005421eaec144896851d882e8d1bf650a77932881417936734068ffc55a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2013800,
+      "vertices": 83856,
+      "triangles": 27952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e8bf005421eaec144896851d882e8d1bf650a77932881417936734068ffc55a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1397684,
+      "vertices": 13974,
+      "triangles": 27952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c5b8757f753a9b7fef8774ad091e77165beb7b115bd166e52a18484753830ba6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 716804,
+      "vertices": 83856,
+      "triangles": 27952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e47edf4a0be1516c411ee16d47af2ad187b37c0c1fdfc94f4a26a86cd70ef46",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 688692,
+      "vertices": 83856,
+      "triangles": 27952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f0ba013ba8200b93d3cab496e79262006aed5971955c6618c25d78c9dd56ba20",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_web.glb"
+    }
+  }
+}

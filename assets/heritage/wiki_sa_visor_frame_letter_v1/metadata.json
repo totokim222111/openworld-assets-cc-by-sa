@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_visor_frame_letter_v1",
+  "name": "Visor Frame Letter v1",
+  "name_ko": "Visor Frame Letter v1 (Wikimedia CC BY-SA 역사 무구·갑옷)",
+  "description": "Since the medical community currently (2020-03-20) has a urgent need for protective visors and other PPE for our heroes that spends their days battling COVID-19, myself and my co-workers at 3DVerkstan have spent a lot of time during the past few days designing a printable visor. This in a WORK IN PROGRESS, and might ge",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 무구·갑옷 3D 스캔 (Visor Frame Letter v1).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "erikcederb, 3DVerkstan",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Visor_Frame_Letter_v1.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Visor_Frame_Letter_v1.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'Visor Frame Letter v1' by erikcederb, 3DVerkstan (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Visor_Frame_Letter_v1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Visor Frame Letter v1' by erikcederb, 3DVerkstan (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Visor_Frame_Letter_v1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2270,
+    "triangles": 4536,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6956,
+        0,
+        -0.022
+      ],
+      "max": [
+        0.6956,
+        1.65,
+        0.022
+      ],
+      "size": [
+        1.3913,
+        1.65,
+        0.044
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 226,884 B (4,536 tris) -> WEB 70,960 B (4,536 tris, meshopt) / VR 75,652 B (4,536 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ea13433fddf32da8572ae3b18d57af506db4e68b1e52e596697b1720115ad68a",
+  "downloaded_at": "2026-12-25T19:27:00Z",
+  "verified_at": "2026-12-25T19:27:00Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "역사 무구·갑옷"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_visor_frame_letter_v1/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_visor_frame_letter_v1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19196,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ddf15e5faba0ed4b04477d213c99f221ab2cc1b2623ef6dd1a2eb9a90780ac73"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 327804,
+      "vertices": 13608,
+      "triangles": 4536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c59e72b5d50ce0eb28dfea8da72dd8f8c63de27b90c06fa28997f731aab5b2d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 327804,
+      "vertices": 13608,
+      "triangles": 4536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c59e72b5d50ce0eb28dfea8da72dd8f8c63de27b90c06fa28997f731aab5b2d9"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 226884,
+      "vertices": 2270,
+      "triangles": 4536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ea13433fddf32da8572ae3b18d57af506db4e68b1e52e596697b1720115ad68a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 75652,
+      "vertices": 13608,
+      "triangles": 4536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9427e47fa69f56250ee628cc78fe90b04640cfc4078f9f427f1f19dbe38577f0",
+      "repo_file": "assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 70960,
+      "vertices": 13608,
+      "triangles": 4536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f68c4afbb6af33568e386d90b00f5e2e7be8530f2f81b132629aa9ca587d927f",
+      "repo_file": "assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_web.glb"
+    }
+  }
+}

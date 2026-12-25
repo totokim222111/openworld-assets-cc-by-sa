@@ -87,9 +87,7 @@
       "draw_calls": 82,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "da499f82c73bb3436d55519eef7ca160028fa769d36d014f2538878065a90d0c",
-      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_collision.glb"
+      "checksum": "da499f82c73bb3436d55519eef7ca160028fa769d36d014f2538878065a90d0c"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,9 +127,7 @@
       "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5ad30f73fef4446f915aabe63a8f3f7139918467daf2147bcd4384edaee98eb7",
-      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_vr.glb"
+      "checksum": "5ad30f73fef4446f915aabe63a8f3f7139918467daf2147bcd4384edaee98eb7"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +137,7 @@
       "draw_calls": 84,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fa449e79473688dab1fbbd10d448499fff4f54811bba04ef4d21dc762b737b83",
-      "repo_file": "assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_mining_unit/oga_ccbysa_mining_unit_web.glb"
+      "checksum": "fa449e79473688dab1fbbd10d448499fff4f54811bba04ef4d21dc762b737b83"
     }
   }
 }

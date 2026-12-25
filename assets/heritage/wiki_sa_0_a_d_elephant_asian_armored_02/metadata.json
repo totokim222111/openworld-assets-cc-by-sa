@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_0_a_d_elephant_asian_armored_02",
+  "name": "0 A.D. elephant asian armored 02",
+  "name_ko": "0 A.D. elephant asian armored 02 (Wikimedia CC BY-SA 역사 무구·갑옷)",
+  "description": "A skeletal mesh from the computer game 0 A.D. by Wildfire Games. Most of the skeletal meshes from the game are animals. Usually, they are rigged (original Collada files), but this STL file is not.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 무구·갑옷 3D 스캔 (0 A.D. elephant asian armored 02).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_02.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/0_A.D._elephant_asian_armored_02.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. elephant asian armored 02' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_02.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. elephant asian armored 02' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_02.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 981,
+    "triangles": 3444,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3685,
+        0,
+        -0.6615
+      ],
+      "max": [
+        0.3685,
+        1.65,
+        0.6615
+      ],
+      "size": [
+        0.737,
+        1.65,
+        1.323
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 172,284 B (3,444 tris) -> WEB 96,740 B (3,444 tris, meshopt) / VR 100,388 B (3,444 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "237c0f37bcc0bf8f65b41c0f38059a369ea83a7043a96929c9b529b18e764c13",
+  "downloaded_at": "2026-12-25T19:26:31Z",
+  "verified_at": "2026-12-25T19:26:31Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "역사 무구·갑옷"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15612,
+      "vertices": 455,
+      "triangles": 1445,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0624579d25ee7948b8c2d9a32aee290c9ccc1d097c39680e3187d0925b8d017"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 249512,
+      "vertices": 10332,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "567480daec0fec58e369ac5eae3acbabaee7916101fa35044cfecaab62e31c79"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 249512,
+      "vertices": 10332,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "567480daec0fec58e369ac5eae3acbabaee7916101fa35044cfecaab62e31c79"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 172284,
+      "vertices": 981,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "237c0f37bcc0bf8f65b41c0f38059a369ea83a7043a96929c9b529b18e764c13"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 100388,
+      "vertices": 10332,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1b80034006901f51d40fbe39a1132914335e855c58a63f1b1ae6abe3bd339162",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96740,
+      "vertices": 10332,
+      "triangles": 3444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "479cf08fb21e38af5c5f918e67d889de8ebaff80bfbfb038e2e5ee102368fad5",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_web.glb"
+    }
+  }
+}

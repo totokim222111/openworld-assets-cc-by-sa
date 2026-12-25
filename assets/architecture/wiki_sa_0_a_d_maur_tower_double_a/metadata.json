@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b319641b57d66c86a216f5c9641178dbbe4c5580d6edfc0053962fa6b04c03d0",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_collision.glb"
+      "checksum": "b319641b57d66c86a216f5c9641178dbbe4c5580d6edfc0053962fa6b04c03d0"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9255bd7c9f919d18681bcde1966be083072dd1d879f738938b3246a406c0f6af",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_vr.glb"
+      "checksum": "9255bd7c9f919d18681bcde1966be083072dd1d879f738938b3246a406c0f6af"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2fb559bddc204d9e53a7c902726821a91b51d75eb9f7832e797584b763c714b0",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_web.glb"
+      "checksum": "2fb559bddc204d9e53a7c902726821a91b51d75eb9f7832e797584b763c714b0"
     }
   }
 }

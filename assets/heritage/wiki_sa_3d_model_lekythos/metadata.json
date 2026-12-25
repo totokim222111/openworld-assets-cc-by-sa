@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_lekythos",
+  "name": "3D Model Lekythos",
+  "name_ko": "3D Model Lekythos (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model (printer friendly) of a Lekythos,  a type of ancient Greek vessel used for storing oil olive oil.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Lekythos).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Lekythos.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/3D_Model_Lekythos.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Lekythos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Lekythos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Lekythos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Lekythos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 12049,
+    "triangles": 24093,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3025,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3025,
+        0.605,
+        0.825
+      ],
+      "size": [
+        0.605,
+        0.605,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,204,734 B (24,093 tris) -> WEB 571,676 B (24,093 tris, meshopt) / VR 595,932 B (24,093 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b628eca401ac266d51176194ea13525816e891a8b557c344a92ea5acb772c2e3",
+  "downloaded_at": "2026-12-25T19:24:06Z",
+  "verified_at": "2026-12-25T19:24:06Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_lekythos/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_lekythos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19184,
+      "vertices": 749,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a10e3169796fd710f23263703136444368ed761444590acf93548bb5722d8e69"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1735940,
+      "vertices": 72279,
+      "triangles": 24093,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "700a0d7dec32d010a7671f4fff3f1f5ecbd336a28b731afa309307b892064645"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1735940,
+      "vertices": 72279,
+      "triangles": 24093,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "700a0d7dec32d010a7671f4fff3f1f5ecbd336a28b731afa309307b892064645"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1204734,
+      "vertices": 12049,
+      "triangles": 24093,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b628eca401ac266d51176194ea13525816e891a8b557c344a92ea5acb772c2e3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 595932,
+      "vertices": 72279,
+      "triangles": 24093,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9c17ba02fea4e57877b8124678c08d859bad285c777c6b63b4beee936809301d",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 571676,
+      "vertices": 72279,
+      "triangles": 24093,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "62ddd6ba2c43b63fc4c963df845e210ad3b49ffe0119a6e2cbeab08bab214171",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_web.glb"
+    }
+  }
+}

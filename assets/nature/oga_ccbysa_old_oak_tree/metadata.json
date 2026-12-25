@@ -87,9 +87,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b4b259504983145a87a9311a6736933da92fbff20610f42fdc8a81e624fc43b0",
-      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_collision.glb"
+      "checksum": "b4b259504983145a87a9311a6736933da92fbff20610f42fdc8a81e624fc43b0"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,9 +127,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7345b1774d9b47c3d67247564276adb4a96ba062582985a8e026e01536d2bd39",
-      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_vr.glb"
+      "checksum": "7345b1774d9b47c3d67247564276adb4a96ba062582985a8e026e01536d2bd39"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +137,7 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5f2ac96983889f8b9e6d4e2fafc725e5a268570bb827361416264da4c9893bbb",
-      "repo_file": "assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/oga_ccbysa_old_oak_tree/oga_ccbysa_old_oak_tree_web.glb"
+      "checksum": "5f2ac96983889f8b9e6d4e2fafc725e5a268570bb827361416264da4c9893bbb"
     }
   }
 }

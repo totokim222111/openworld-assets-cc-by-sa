@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2283165409b21bdf100373f827a8f6f354c036b4ee10be26e6ab50381b6be9e7",
-      "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_collision.glb"
+      "checksum": "2283165409b21bdf100373f827a8f6f354c036b4ee10be26e6ab50381b6be9e7"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "125cc6241710a1cc61621d8c542a685b41e5b2e605b8b53c3ce685903171f14b",
-      "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_vr.glb"
+      "checksum": "125cc6241710a1cc61621d8c542a685b41e5b2e605b8b53c3ce685903171f14b"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d2658409cf102a774fbcfda618fdde1cdc436bd7b37eb400dd5729bdf742a1d6",
-      "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_web.glb"
+      "checksum": "d2658409cf102a774fbcfda618fdde1cdc436bd7b37eb400dd5729bdf742a1d6"
     }
   }
 }

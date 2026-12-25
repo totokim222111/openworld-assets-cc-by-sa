@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c2f2fec816a0bb33932a706a264eba0ed670ca8ad7a7681cf16f5030d6015cec",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_collision.glb"
+      "checksum": "c2f2fec816a0bb33932a706a264eba0ed670ca8ad7a7681cf16f5030d6015cec"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "aab986306274b48b0c3512b45ed5d1aa590c2e422b7f75e16672dbda92516e07",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_vr.glb"
+      "checksum": "aab986306274b48b0c3512b45ed5d1aa590c2e422b7f75e16672dbda92516e07"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "79ac97c6ef94f69f405032fc1f19d2ea85cac83542a984a499175491702ae04e",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_web.glb"
+      "checksum": "79ac97c6ef94f69f405032fc1f19d2ea85cac83542a984a499175491702ae04e"
     }
   }
 }

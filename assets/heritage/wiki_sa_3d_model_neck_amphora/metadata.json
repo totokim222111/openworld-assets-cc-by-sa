@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_neck_amphora",
+  "name": "3D Model Neck Amphora",
+  "name_ko": "3D Model Neck Amphora (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a neck amphora, a type of amphora the handles are attached to the neck, which is separated from the belly, used for the storage and transport of e.g. wine or oil.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Neck Amphora).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Neck_Amphora.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/3D_Model_Neck_Amphora.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Neck Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Neck_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Neck Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Neck_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 17923,
+    "triangles": 35850,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5445,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5445,
+        1.0893,
+        0.825
+      ],
+      "size": [
+        1.0891,
+        1.0893,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,792,584 B (35,850 tris) -> WEB 794,452 B (35,850 tris, meshopt) / VR 828,748 B (35,836 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "66311a0ff7230f6251660ef269d37b50132ecbe59f5190ab5d171ea2a0dfff6a",
+  "downloaded_at": "2026-12-25T19:24:15Z",
+  "verified_at": "2026-12-25T19:24:15Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_neck_amphora/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_neck_amphora/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19168,
+      "vertices": 749,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c328042904710e0244f6c69f165e991a775a9f61506a63bd650198fa93aa9d8"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2582464,
+      "vertices": 107550,
+      "triangles": 35850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88ab28954446dac9ff43071dc266330c0c1bd06274ff3f36f3274a6e6b7676b8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2582464,
+      "vertices": 107550,
+      "triangles": 35850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88ab28954446dac9ff43071dc266330c0c1bd06274ff3f36f3274a6e6b7676b8"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1792584,
+      "vertices": 17923,
+      "triangles": 35850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "66311a0ff7230f6251660ef269d37b50132ecbe59f5190ab5d171ea2a0dfff6a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 828748,
+      "vertices": 107159,
+      "triangles": 35836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eaeffcc5f4c7197a7bdc7c3703d548960a098231d74ec1a1b3bba87381805fff",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 794452,
+      "vertices": 107550,
+      "triangles": 35850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0cdf7d083f70af1a5b11332c1b6fdaaf0c2dd4da103975fedd819c155e4e415e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_web.glb"
+    }
+  }
+}

@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "68efd074d990c1c9b22c4d4bc755fbaf88faeb27381b60409fc8fbfea50310fa",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb"
+      "checksum": "68efd074d990c1c9b22c4d4bc755fbaf88faeb27381b60409fc8fbfea50310fa"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ee59e341a6611ed7a102db98b5401e05f8620c1bad66a9c7c0d166f9c8c8eb5a",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb"
+      "checksum": "ee59e341a6611ed7a102db98b5401e05f8620c1bad66a9c7c0d166f9c8c8eb5a"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "14460c6100ecb035e4f7f847392d2a5e012a1c97191ebb35dafe2993f9755f05",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb"
+      "checksum": "14460c6100ecb035e4f7f847392d2a5e012a1c97191ebb35dafe2993f9755f05"
     }
   }
 }

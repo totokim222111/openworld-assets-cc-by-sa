@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "835ba744c624f212f316c8fae155e0da0b0157d5bc7dcc99484d95b55d163509",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb"
+      "checksum": "835ba744c624f212f316c8fae155e0da0b0157d5bc7dcc99484d95b55d163509"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2b8a3d844070ae7a0e7ac86a2f395efac345370c88aa646aaf516d9c63a89540",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb"
+      "checksum": "2b8a3d844070ae7a0e7ac86a2f395efac345370c88aa646aaf516d9c63a89540"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "69dfada725f394963981b82c043c84812855c93f5c322a9116fc10da6afdf22a",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb"
+      "checksum": "69dfada725f394963981b82c043c84812855c93f5c322a9116fc10da6afdf22a"
     }
   }
 }

@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_hydria",
+  "name": "3D Model Hydria",
+  "name_ko": "3D Model Hydria (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a Greek hydria, a vessel originally used for carrying water.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Hydria).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Hydria.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/3D_Model_Hydria.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Hydria' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Hydria.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Hydria' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Hydria.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 14876,
+    "triangles": 29760,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6499,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6499,
+        1.0524,
+        0.825
+      ],
+      "size": [
+        1.2998,
+        1.0524,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,488,084 B (29,760 tris) -> WEB 723,632 B (29,760 tris, meshopt) / VR 753,556 B (29,760 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b1419ecf5292133539702b4dbf07fefd0231717eaf521319a90d4bb66904625a",
+  "downloaded_at": "2026-12-25T19:23:53Z",
+  "verified_at": "2026-12-25T19:23:53Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_hydria/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_hydria/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19140,
+      "vertices": 746,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "119aca1d00500b8eca39106df96ff218aa7d6daa95d06c3a7d991b08aac9feb3"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2143952,
+      "vertices": 89280,
+      "triangles": 29760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "08f54b686c983cc20b22e7dd7899912e1eaedc8888911aade7d114a76ab8a134"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2143952,
+      "vertices": 89280,
+      "triangles": 29760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "08f54b686c983cc20b22e7dd7899912e1eaedc8888911aade7d114a76ab8a134"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1488084,
+      "vertices": 14876,
+      "triangles": 29760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b1419ecf5292133539702b4dbf07fefd0231717eaf521319a90d4bb66904625a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 753556,
+      "vertices": 89280,
+      "triangles": 29760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6d97ff32943f8a7b67eb196b0300bdf11451441a53085e3ea4e27b2fbbdae86",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 723632,
+      "vertices": 89280,
+      "triangles": 29760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c82b1776dc60fed588aa35d9cc08516c63384b6ba476ee0961ecd5a04cde4800",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_web.glb"
+    }
+  }
+}

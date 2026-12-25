@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "149f330c0afe275a23d6ff047699b2896a979f0e60380455287b82ddac7a3926",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_collision.glb"
+      "checksum": "149f330c0afe275a23d6ff047699b2896a979f0e60380455287b82ddac7a3926"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5766bbc4a2146ea53ceeb3f60bb4e2e2ed5a3309a9127830b7b3340e2fc91e6a",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_vr.glb"
+      "checksum": "5766bbc4a2146ea53ceeb3f60bb4e2e2ed5a3309a9127830b7b3340e2fc91e6a"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a694a58015b2277d52c98bc64c3963e8545dc9c10ffbfcd75f44132cc5203749",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_web.glb"
+      "checksum": "a694a58015b2277d52c98bc64c3963e8545dc9c10ffbfcd75f44132cc5203749"
     }
   }
 }

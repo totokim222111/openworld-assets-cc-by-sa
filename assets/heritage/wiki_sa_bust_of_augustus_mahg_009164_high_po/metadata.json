@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "fc0caa197d188e5b59aa60e1c0b0724ec7ee31ca8757433f30acca4492ceec79",
-      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb"
+      "checksum": "fc0caa197d188e5b59aa60e1c0b0724ec7ee31ca8757433f30acca4492ceec79"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8fe8ea7e74c682a1cdac750364de8436605b0f8f6fb67a4cd67d823c3b385a4c",
-      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb"
+      "checksum": "8fe8ea7e74c682a1cdac750364de8436605b0f8f6fb67a4cd67d823c3b385a4c"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ea386a2ddb9b614980626b6dabbff1e02088550de3275ff89257e2bd7f7202a3",
-      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb"
+      "checksum": "ea386a2ddb9b614980626b6dabbff1e02088550de3275ff89257e2bd7f7202a3"
     }
   }
 }

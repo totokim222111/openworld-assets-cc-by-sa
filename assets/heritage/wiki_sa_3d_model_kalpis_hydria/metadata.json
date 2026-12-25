@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_kalpis_hydria",
+  "name": "3D Model Kalpis (Hydria)",
+  "name_ko": "3D Model Kalpis (Hydria) (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "A (printer friendly) 3D model of a Greek kalpis, a shorter variant of an hydria commonly used for carrying and storing water.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Kalpis (Hydria)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Harald Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Kalpis_(Hydria).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/3D_Model_Kalpis_%28Hydria%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Kalpis (Hydria)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kalpis_(Hydria).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Kalpis (Hydria)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kalpis_(Hydria).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 14290,
+    "triangles": 28588,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8245,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.8245,
+        1.3211,
+        0.825
+      ],
+      "size": [
+        1.649,
+        1.3211,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,429,484 B (28,588 tris) -> WEB 701,192 B (28,588 tris, meshopt) / VR 729,940 B (28,588 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d45879c73eaf789d000f8757ec896cda56d74b6dd1aac82a70dde3ae63039e2c",
+  "downloaded_at": "2026-12-25T19:23:58Z",
+  "verified_at": "2026-12-25T19:23:58Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19168,
+      "vertices": 746,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29ed3aeff9d83810e7e3cce25fa632da9648dcee30e5c6ff3228c9e49fd796de"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2059596,
+      "vertices": 85764,
+      "triangles": 28588,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb01df515d068d27bba92f2af8c64497ffd9b7412abf2a19e235adb65aaddc6b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2059596,
+      "vertices": 85764,
+      "triangles": 28588,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb01df515d068d27bba92f2af8c64497ffd9b7412abf2a19e235adb65aaddc6b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1429484,
+      "vertices": 14290,
+      "triangles": 28588,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d45879c73eaf789d000f8757ec896cda56d74b6dd1aac82a70dde3ae63039e2c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 729940,
+      "vertices": 85764,
+      "triangles": 28588,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fe559b3ed7c38142bb554d48149f43bc57b9e40ac02e7bfc00d5caac5dc1b8d3",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 701192,
+      "vertices": 85764,
+      "triangles": 28588,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d85a4364746253a77cd0ff9483b0924241a26f14b1ffc22584043fd72c2824a4",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_web.glb"
+    }
+  }
+}

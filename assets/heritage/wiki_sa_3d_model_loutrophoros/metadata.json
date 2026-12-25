@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_loutrophoros",
+  "name": "3D Model Loutrophoros",
+  "name_ko": "3D Model Loutrophoros (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a loutrophoros, a vessel used to carry water for a bride's pre-nuptial ritual bath, and in funeral rituals.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Loutrophoros).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "H. Noedl",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Loutrophoros.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/3D_Model_Loutrophoros.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Loutrophoros' by H. Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Loutrophoros.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Loutrophoros' by H. Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Loutrophoros.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 16661,
+    "triangles": 33334,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3304,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3304,
+        0.5966,
+        0.825
+      ],
+      "size": [
+        0.6608,
+        0.5966,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,666,784 B (33,334 tris) -> WEB 787,056 B (33,334 tris, meshopt) / VR 820,552 B (33,334 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "00cc402e86e3d06145bc878bf31f99ac165b8e3cb836a8b79f7b7cca4b3276cf",
+  "downloaded_at": "2026-12-25T19:24:11Z",
+  "verified_at": "2026-12-25T19:24:11Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_loutrophoros/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_loutrophoros/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19140,
+      "vertices": 744,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "259255471ef2ac625c2f24ac6122fdfcd6856c1df72a0f21c7b285c3d8d2c087"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2401308,
+      "vertices": 100002,
+      "triangles": 33334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "582af2eb6ed9f4b94f0dbcacf2a78db263dbdf803ca510651b4e87b78fbf556b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2401308,
+      "vertices": 100002,
+      "triangles": 33334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "582af2eb6ed9f4b94f0dbcacf2a78db263dbdf803ca510651b4e87b78fbf556b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1666784,
+      "vertices": 16661,
+      "triangles": 33334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "00cc402e86e3d06145bc878bf31f99ac165b8e3cb836a8b79f7b7cca4b3276cf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 820552,
+      "vertices": 100002,
+      "triangles": 33334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f49986d28fdcd1ecdfd68d480b0a934f1d39b6dfa2ab58a04f3ab08ff48e050e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 787056,
+      "vertices": 100002,
+      "triangles": 33334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "59fd528072fadbc9f0971b5511eb3639529b1367efa348ec69b52700dbdad58e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_web.glb"
+    }
+  }
+}

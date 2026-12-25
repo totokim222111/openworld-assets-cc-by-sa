@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_of_a_greek_olpe_oinochoe",
+  "name": "3D Model of a Greek Olpe (Oinochoe)",
+  "name_ko": "3D Model of a Greek Olpe (Oinochoe) (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model of a Greek Olpe, a version of an oenochoe, used for wine and oil",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model of a Greek Olpe (Oinochoe)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Harald Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_of_a_Greek_Olpe_(Oinochoe).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/3D_Model_of_a_Greek_Olpe_%28Oinochoe%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model of a Greek Olpe (Oinochoe)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_of_a_Greek_Olpe_(Oinochoe).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model of a Greek Olpe (Oinochoe)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_of_a_Greek_Olpe_(Oinochoe).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 10419,
+    "triangles": 20838,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4699,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4699,
+        0.8222,
+        0.825
+      ],
+      "size": [
+        0.9398,
+        0.8222,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,041,984 B (20,838 tris) -> WEB 506,080 B (20,838 tris, meshopt) / VR 527,084 B (20,838 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "93fcf2492b82ae4b6a60d23f9c403ad0e7369f8b36018e48c8057ecf93db0221",
+  "downloaded_at": "2026-12-25T19:24:47Z",
+  "verified_at": "2026-12-25T19:24:47Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19260,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2787d4e1fccd46b62c3cac0307b11db1190f3d1fdda9cfb27ea1a9ab4d128e91"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1501640,
+      "vertices": 62514,
+      "triangles": 20838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "505dc1da94eb2168fd22f645cff3c500ef269a001cafcf564b20a4ef3f2756b2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1501640,
+      "vertices": 62514,
+      "triangles": 20838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "505dc1da94eb2168fd22f645cff3c500ef269a001cafcf564b20a4ef3f2756b2"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1041984,
+      "vertices": 10419,
+      "triangles": 20838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "93fcf2492b82ae4b6a60d23f9c403ad0e7369f8b36018e48c8057ecf93db0221"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 527084,
+      "vertices": 62514,
+      "triangles": 20838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e79a7d0eadfaa009d20dfde34849a23a0b8fb1f8093c6f95f87e1caa7e3a9be8",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 506080,
+      "vertices": 62514,
+      "triangles": 20838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3f43e542435e2050cf586b1aa99025b4c6f973a80966107a31c1846ab42fb3aa",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_web.glb"
+    }
+  }
+}

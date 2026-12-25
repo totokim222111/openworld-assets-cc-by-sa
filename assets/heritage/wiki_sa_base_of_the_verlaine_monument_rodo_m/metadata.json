@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "776e176ea548f410ffefdbb81ec001343cde2096f80a68919fe0eca0e97f49ee",
-      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb"
+      "checksum": "776e176ea548f410ffefdbb81ec001343cde2096f80a68919fe0eca0e97f49ee"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b7162d2d3195699bb59de5ebd989bedda19fab5fa0f44290b7e483940acf82a4",
-      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb"
+      "checksum": "b7162d2d3195699bb59de5ebd989bedda19fab5fa0f44290b7e483940acf82a4"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "681e9480c3f606a9051b815ab8c02f23e907404351f69eeb8cbba20ae8484cc7",
-      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb"
+      "checksum": "681e9480c3f606a9051b815ab8c02f23e907404351f69eeb8cbba20ae8484cc7"
     }
   }
 }

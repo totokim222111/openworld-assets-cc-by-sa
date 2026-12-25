@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "854d859f60e6735597d5f10a4ff17d1f446725518f94dc0be05982a3a8e2f239",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_collision.glb"
+      "checksum": "854d859f60e6735597d5f10a4ff17d1f446725518f94dc0be05982a3a8e2f239"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d05b8eed7546081a66a24581cbe71540b8d2db719629af7dc7b34db109a7e8c9",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_vr.glb"
+      "checksum": "d05b8eed7546081a66a24581cbe71540b8d2db719629af7dc7b34db109a7e8c9"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "961d8efb2d49763243f7ee3a2104f1eac109e2bc42d169822e0ab63d5742d284",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_web.glb"
+      "checksum": "961d8efb2d49763243f7ee3a2104f1eac109e2bc42d169822e0ab63d5742d284"
     }
   }
 }

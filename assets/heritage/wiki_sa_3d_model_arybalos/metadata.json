@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_arybalos",
+  "name": "3D Model Arybalos",
+  "name_ko": "3D Model Arybalos (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model of an Aryballos, a small spherical or globular flask with a narrow neck used to store perfume or oil.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Arybalos).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Arybalos.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/3D_Model_Arybalos.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Arybalos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Arybalos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Arybalos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Arybalos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 13957,
+    "triangles": 27914,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7874,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.7874,
+        1.5749,
+        0.825
+      ],
+      "size": [
+        1.5749,
+        1.5749,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,395,784 B (27,914 tris) -> WEB 688,588 B (27,914 tris, meshopt) / VR 716,664 B (27,914 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "84b543fbdddb0ae8a5e266c896114324d411349bd19cdafc1f8902325a52a157",
+  "downloaded_at": "2026-12-25T19:23:39Z",
+  "verified_at": "2026-12-25T19:23:39Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_arybalos/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_arybalos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19192,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "493b4195f2fb4cfa9b46da1df18e1a44d5e8878f71d01aa2aa9c1cdb002d6214"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2011048,
+      "vertices": 83742,
+      "triangles": 27914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1751f8c86e2cb3577d0dd49d06ebe6582d182d9c273e389c5d84eb22c1b9bd9d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2011048,
+      "vertices": 83742,
+      "triangles": 27914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1751f8c86e2cb3577d0dd49d06ebe6582d182d9c273e389c5d84eb22c1b9bd9d"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1395784,
+      "vertices": 13957,
+      "triangles": 27914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "84b543fbdddb0ae8a5e266c896114324d411349bd19cdafc1f8902325a52a157"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 716664,
+      "vertices": 83742,
+      "triangles": 27914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6925b59f51c467da78b26e70114fd71cc70b0a591c2acdc0b02edb114ce7b342",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 688588,
+      "vertices": 83742,
+      "triangles": 27914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48cdfa465f4f18554ab3741757c3dc8fde7cd794c8c13ed9959bf28fc11b063d",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_web.glb"
+    }
+  }
+}

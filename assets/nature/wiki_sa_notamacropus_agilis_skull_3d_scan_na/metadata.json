@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "78a1e61a7928527ce75279498c6918cc154e9dffd61f9727b753571e36bd82e6",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_collision.glb"
+      "checksum": "78a1e61a7928527ce75279498c6918cc154e9dffd61f9727b753571e36bd82e6"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a5790186a79ff2f671d16b726210bd51fb4cf1a89d7135c59467a13b27e4272f",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_vr.glb"
+      "checksum": "a5790186a79ff2f671d16b726210bd51fb4cf1a89d7135c59467a13b27e4272f"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1f9c8f973505b0a81a86564f2c7a5f4d82f82ee8a5310443dcd463320d40c399",
-      "repo_file": "assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_notamacropus_agilis_skull_3d_scan_na/wiki_sa_notamacropus_agilis_skull_3d_scan_na_web.glb"
+      "checksum": "1f9c8f973505b0a81a86564f2c7a5f4d82f82ee8a5310443dcd463320d40c399"
     }
   }
 }

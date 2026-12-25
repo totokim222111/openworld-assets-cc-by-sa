@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_belly_amphora",
+  "name": "3D Model Belly Amphora",
+  "name_ko": "3D Model Belly Amphora (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model (printer friendly) of a belly amphora, a type of amphora which does not have a distinguished neck, used for the storage and transport of e.g. wine or oil.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Belly Amphora).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Belly_Amphora.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/3D_Model_Belly_Amphora.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Belly Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Belly_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Belly Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Belly_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 15586,
+    "triangles": 31176,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5661,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5661,
+        1.1319,
+        0.825
+      ],
+      "size": [
+        1.1321,
+        1.1319,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,558,884 B (31,176 tris) -> WEB 764,572 B (31,176 tris, meshopt) / VR 795,908 B (31,176 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "06e3d96a06577fba739c17f89340f40cc9e47a59306c3eeba201772ac77d01df",
+  "downloaded_at": "2026-12-25T19:23:46Z",
+  "verified_at": "2026-12-25T19:23:46Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_belly_amphora/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_belly_amphora/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19192,
+      "vertices": 748,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a281d315ac9936adc95d588514c21db83a39c44b78b3671e2b99516f9678dee9"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2245936,
+      "vertices": 93528,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9b66e4a5098402adf0d8100d0b9f6c756e9163171bc1f39d71578456244b3b8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2245936,
+      "vertices": 93528,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9b66e4a5098402adf0d8100d0b9f6c756e9163171bc1f39d71578456244b3b8d"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1558884,
+      "vertices": 15586,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "06e3d96a06577fba739c17f89340f40cc9e47a59306c3eeba201772ac77d01df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 795908,
+      "vertices": 93528,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bd7d8dcb9b65f111b5fa89bdb732fbcea82930bba4af14284d184afd8fbea43e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 764572,
+      "vertices": 93528,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "960a8276c372391fff5a38c6b0419c6988b83d6d1fe4e21178ed46f374fb87cf",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_web.glb"
+    }
+  }
+}

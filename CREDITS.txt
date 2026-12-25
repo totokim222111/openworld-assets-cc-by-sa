@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-25T11:38:42Z
+# Generated: 2026-12-25T23:40:42Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -40,6 +40,12 @@
   Source   : https://opengameart.org/content/old-oak-tree
   Credit   : 'Old oak tree' by Julius (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/old-oak-tree) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[oga_ccbysa_thb_5j_thunderbird] THB-5J Thunderbird (THB-5J Thunderbird (OpenGameArt CC BY-SA))
+  Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: Skorpio
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source   : https://opengameart.org/content/thb-5j-thunderbird
+  Credit   : 'THB-5J Thunderbird' by Skorpio (OpenGameArt.org (CC BY-SA Contributors), https://opengameart.org/content/thb-5j-thunderbird) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [oga_ccbysa_mining_unit] Mining Unit (Mining Unit (OpenGameArt CC BY-SA))
   Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: IllusionOfMana
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
@@ -63,6 +69,30 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl
   Credit   : '0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_elephant_asian_armored_01] 0 A.D. elephant asian armored 01 (0 A.D. elephant asian armored 01 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_01.stl
+  Credit   : '0 A.D. elephant asian armored 01' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_01.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_elephant_asian_armored_02] 0 A.D. elephant asian armored 02 (0 A.D. elephant asian armored 02 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_02.stl
+  Credit   : '0 A.D. elephant asian armored 02' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_02.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_elephant_asian_armored_03] 0 A.D. elephant asian armored 03 (0 A.D. elephant asian armored 03 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_03.stl
+  Credit   : '0 A.D. elephant asian armored 03' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_03.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_elephant_asian_armored_04] 0 A.D. elephant asian armored 04 (0 A.D. elephant asian armored 04 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_04.stl
+  Credit   : '0 A.D. elephant asian armored 04' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._elephant_asian_armored_04.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_han_ship_tower] 0 A.D. Han ship tower (0 A.D. Han ship tower (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -280,11 +310,113 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl
   Credit   : '0 A.D. spart tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_3d_model_alabastron] 3D Model Alabastron (3D Model Alabastron (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Alabastron.stl
+  Credit   : '3D Model Alabastron' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Alabastron.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_arybalos] 3D Model Arybalos (3D Model Arybalos (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Arybalos.stl
+  Credit   : '3D Model Arybalos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Arybalos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_bell_krater] 3D Model Bell Krater (3D Model Bell Krater (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Bell_Krater.stl
+  Credit   : '3D Model Bell Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Bell_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_belly_amphora] 3D Model Belly Amphora (3D Model Belly Amphora (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Belly_Amphora.stl
+  Credit   : '3D Model Belly Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Belly_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
 [wiki_sa_3d_model_column_krater] 3D Model Column Krater (3D Model Column Krater (Wikimedia CC BY-SA 문화유산 기념물))
   Provider : Wikimedia Commons 3D Archive | Author: Noedlh
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl
   Credit   : '3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_fish_plate] 3D Model Fish Plate (3D Model Fish Plate (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Fish_Plate.stl
+  Credit   : '3D Model Fish Plate' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Fish_Plate.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_hydria] 3D Model Hydria (3D Model Hydria (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Hydria.stl
+  Credit   : '3D Model Hydria' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Hydria.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_kalpis_hydria] 3D Model Kalpis (Hydria) (3D Model Kalpis (Hydria) (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Harald Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Kalpis_(Hydria).stl
+  Credit   : '3D Model Kalpis (Hydria)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kalpis_(Hydria).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_kantharos] 3D Model Kantharos (3D Model Kantharos (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Harald Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Kantharos.stl
+  Credit   : '3D Model Kantharos' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kantharos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_lekythos] 3D Model Lekythos (3D Model Lekythos (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Lekythos.stl
+  Credit   : '3D Model Lekythos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Lekythos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_loutrophoros] 3D Model Loutrophoros (3D Model Loutrophoros (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: H. Noedl
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Loutrophoros.stl
+  Credit   : '3D Model Loutrophoros' by H. Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Loutrophoros.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_neck_amphora] 3D Model Neck Amphora (3D Model Neck Amphora (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Neck_Amphora.stl
+  Credit   : '3D Model Neck Amphora' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Neck_Amphora.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_oenochoe] 3D Model Oenochoe (3D Model Oenochoe (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Oenochoe.stl
+  Credit   : '3D Model Oenochoe' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Oenochoe.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_of_a_greek_olpe_oinochoe] 3D Model of a Greek Olpe (Oinochoe) (3D Model of a Greek Olpe (Oinochoe) (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Harald Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_of_a_Greek_Olpe_(Oinochoe).stl
+  Credit   : '3D Model of a Greek Olpe (Oinochoe)' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_of_a_Greek_Olpe_(Oinochoe).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_pelike] 3D Model Pelike (3D Model Pelike (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Pelike.stl
+  Credit   : '3D Model Pelike' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pelike.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_phiale] 3D Model Phiale (3D Model Phiale (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Phiale.stl
+  Credit   : '3D Model Phiale' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Phiale.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_pithos] 3D Model Pithos (3D Model Pithos (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Pithos.stl
+  Credit   : '3D Model Pithos' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Pithos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3d_model_volute_krater] 3D Model Volute Krater (3D Model Volute Krater (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Volute_Krater.stl
+  Credit   : '3D Model Volute Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Volute_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_3dpx_003169_baby_cranium_nevitdilmen] 3DPX-003169 Baby cranium NevitDilmen (3DPX-003169 Baby cranium NevitDilmen (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: Nevit Dilmen (talk)
@@ -309,6 +441,12 @@
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl
   Credit   : 'Alcázar de Segovia' by Alcázar de Segovia (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Alcázar_de_Segovia.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_analog_to_46_4_thermalshield_wrl] Analog TO-46-4 ThermalShield.wrl (Analog TO-46-4 ThermalShield.wrl (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: jkriege2
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Analog_TO-46-4_ThermalShield.wrl.stl
+  Credit   : 'Analog TO-46-4 ThermalShield.wrl' by jkriege2 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Analog_TO-46-4_ThermalShield.wrl.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_atlasbone_3d] AtlasBone 3D (AtlasBone 3D (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: Jlabanimation
@@ -357,6 +495,12 @@
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl
   Credit   : 'Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Caluromys_derbianus_3d_scan_Natural_History_Museum_University_of_Pisa_C_104.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_calyx_krater_cratere_en_calice_kelch] Calyx Krater, Cratere en Calice, Kelchkrater (Calyx Krater, Cratere en Calice, Kelchkrater (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Harald Noedl
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Calyx_Krater,_Cratere_en_Calice,_Kelchkrater.stl
+  Credit   : 'Calyx Krater, Cratere en Calice, Kelchkrater' by Harald Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Calyx_Krater,_Cratere_en_Calice,_Kelchkrater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_chelydra_serpentina_3d_scan_natural_] Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030 (Chelydra serpentina 3d scan Natural History Museum University of Pisa B 2030 (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
@@ -454,6 +598,20 @@
   Source   : https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl
   Credit   : 'Skull 3D SR File Nevit Dilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_splashscreen_blender_3_5_cozy_kitche] Splashscreen Blender 3.5 – Cozy Kitchen Topf5 (Splashscreen Blender 3.5 – Cozy Kitchen Topf5 (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Blender-File: Nicole Morena
+Extraction + Tweaks (smoothing): PantheraLeo1359531 
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_3.5_–_Cozy_Kitchen_Topf5.stl
+  Credit   : 'Splashscreen Blender 3.5 – Cozy Kitchen Topf5' by Blender-File: Nicole Morena
+Extraction + Tweaks (smoothing): PantheraLeo1359531  (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_3.5_–_Cozy_Kitchen_Topf5.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_tamandare_vessel] Tamandare Vessel (Tamandare Vessel (Wikimedia CC BY-SA 고대 도기·유물))
+  Provider : Wikimedia Commons 3D Archive | Author: Guilherme Razgriz
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Tamandare_Vessel.stl
+  Credit   : 'Tamandare Vessel' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Tamandare_Vessel.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
 [wiki_sa_thingiverse_minisabertoothbase] Thingiverse - MiniSaberToothBase (Thingiverse - MiniSaberToothBase (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: MakerBot (https://www.thingiverse.com/MakerBot)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -477,6 +635,18 @@
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl
   Credit   : 'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_visor_frame_letter_v1] Visor Frame Letter v1 (Visor Frame Letter v1 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: erikcederb, 3DVerkstan
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Visor_Frame_Letter_v1.stl
+  Credit   : 'Visor Frame Letter v1' by erikcederb, 3DVerkstan (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Visor_Frame_Letter_v1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_visor_frame_v10] Visor frame v10 (Visor frame v10 (Wikimedia CC BY-SA 역사 무구·갑옷))
+  Provider : Wikimedia Commons 3D Archive | Author: erikcederb, 3DVerkstan
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Visor_frame_v10.stl
+  Credit   : 'Visor frame v10' by erikcederb, 3DVerkstan (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Visor_frame_v10.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_zephyrgutenbermonumentstl] ZEPHYRGutenberMonumentSTL (ZEPHYRGutenberMonumentSTL (Wikimedia CC BY-SA 문화유산 기념물))
   Provider : Wikimedia Commons 3D Archive | Author: VittorioLauro

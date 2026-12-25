@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_tamandare_vessel",
+  "name": "Tamandare Vessel",
+  "name_ko": "Tamandare Vessel (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "The Tamandaré class is the pinacle of the new scort vessels that Brazilian navy may put to defend the coast and ocean borders of Brazil",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (Tamandare Vessel).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Guilherme Razgriz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tamandare_Vessel.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Tamandare_Vessel.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Tamandare Vessel' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Tamandare_Vessel.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Tamandare Vessel' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Tamandare_Vessel.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 23537,
+    "triangles": 48386,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1317,
+        0,
+        -0.184
+      ],
+      "max": [
+        0.1317,
+        1.65,
+        0.184
+      ],
+      "size": [
+        0.2633,
+        1.65,
+        0.368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,419,384 B (48,386 tris) -> WEB 639,800 B (48,386 tris, meshopt) / VR 552,024 B (42,471 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6a36cf522c57380c4f17492d0ff8f0a36957542c5a2916a836188c27fd6221bf",
+  "downloaded_at": "2026-12-25T19:26:10Z",
+  "verified_at": "2026-12-25T19:26:10Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_tamandare_vessel/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_tamandare_vessel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20668,
+      "vertices": 854,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9bb1f8354cdf513f095c47c9adafd0ee080038bcec1deea96239a4705cc0c1f6"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3485292,
+      "vertices": 145158,
+      "triangles": 48386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6e46737f6fcd37c5ea0fdafe20403c5568b4c1ee8a1d51b515afb07f02f34fa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3485292,
+      "vertices": 145158,
+      "triangles": 48386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6e46737f6fcd37c5ea0fdafe20403c5568b4c1ee8a1d51b515afb07f02f34fa"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2419384,
+      "vertices": 23537,
+      "triangles": 48386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6a36cf522c57380c4f17492d0ff8f0a36957542c5a2916a836188c27fd6221bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 552024,
+      "vertices": 106269,
+      "triangles": 42471,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0a708c66c3a2848ad064f447010fcd5cb53137dee17896599d8ed371e825566",
+      "repo_file": "assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 639800,
+      "vertices": 145158,
+      "triangles": 48386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b134e003e6291cc399137ba984e4b3eb929c42e5ba101aa1c76d9560521fab47",
+      "repo_file": "assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_web.glb"
+    }
+  }
+}

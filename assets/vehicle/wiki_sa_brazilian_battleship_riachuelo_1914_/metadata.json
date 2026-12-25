@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5c3aef479a357251ddae9ec9365aa2b127183edc2beb3a0c256491ab60a8e902",
-      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb"
+      "checksum": "5c3aef479a357251ddae9ec9365aa2b127183edc2beb3a0c256491ab60a8e902"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "75b04e4b247a2b6128bddf70e7bed1beef8010d259f4f9662f863fa3c015fe16",
-      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb"
+      "checksum": "75b04e4b247a2b6128bddf70e7bed1beef8010d259f4f9662f863fa3c015fe16"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a7aa167df937b8c2a916b56df9d1a74374a3235d91abd51d31e4248e14f41968",
-      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb"
+      "checksum": "a7aa167df937b8c2a916b56df9d1a74374a3235d91abd51d31e4248e14f41968"
     }
   }
 }

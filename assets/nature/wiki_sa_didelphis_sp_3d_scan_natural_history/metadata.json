@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f3f15be00f67478856c1b065843f93ce171661a21081c34fae49fa48fd9f10fd",
-      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_collision.glb"
+      "checksum": "f3f15be00f67478856c1b065843f93ce171661a21081c34fae49fa48fd9f10fd"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6dd2bb3b1ff8a32ec5fc81ff1232f4fafa3f0433fa050adf70dabe679e881e1d",
-      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_vr.glb"
+      "checksum": "6dd2bb3b1ff8a32ec5fc81ff1232f4fafa3f0433fa050adf70dabe679e881e1d"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "86efff12957fd5da21fa523930c7f196ca30d7ed0662ec89954125fb624aedc5",
-      "repo_file": "assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_didelphis_sp_3d_scan_natural_history/wiki_sa_didelphis_sp_3d_scan_natural_history_web.glb"
+      "checksum": "86efff12957fd5da21fa523930c7f196ca30d7ed0662ec89954125fb624aedc5"
     }
   }
 }

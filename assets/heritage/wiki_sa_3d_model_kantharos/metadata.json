@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_kantharos",
+  "name": "3D Model Kantharos",
+  "name_ko": "3D Model Kantharos (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model of a kantharos, an ancient Greek cup used for drinking.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Kantharos).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Harald Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Kantharos.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/3D_Model_Kantharos.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Kantharos' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kantharos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Kantharos' by Harald Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Kantharos.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 11354,
+    "triangles": 22712,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.622,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.622,
+        0.8243,
+        0.825
+      ],
+      "size": [
+        1.244,
+        0.8243,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,135,684 B (22,712 tris) -> WEB 540,852 B (22,712 tris, meshopt) / VR 563,724 B (22,712 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "74ae3b99e78cb830f8f54d584b4de2cb422b415f826baa8fef7149469448fbc5",
+  "downloaded_at": "2026-12-25T19:24:01Z",
+  "verified_at": "2026-12-25T19:24:01Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_kantharos/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_kantharos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19156,
+      "vertices": 748,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a865d4feb110d711a6dab38b7df6d181a3a43263f06f5055d237e2cbf3569bf"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1636512,
+      "vertices": 68136,
+      "triangles": 22712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "12b5e85128d5524d7d36c8d6df1ac58e0bab14d85cb6a708cbab2955c3fc608f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1636512,
+      "vertices": 68136,
+      "triangles": 22712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "12b5e85128d5524d7d36c8d6df1ac58e0bab14d85cb6a708cbab2955c3fc608f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1135684,
+      "vertices": 11354,
+      "triangles": 22712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "74ae3b99e78cb830f8f54d584b4de2cb422b415f826baa8fef7149469448fbc5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 563724,
+      "vertices": 68136,
+      "triangles": 22712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "93860296b0227f53b6ae77d29da27c867447f6daee4b56b308a1c2284f9525d6",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 540852,
+      "vertices": 68136,
+      "triangles": 22712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "52bc18a0c57e212dbaf9df968d2e36519962419d165d1683d17d5c64704fe709",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_web.glb"
+    }
+  }
+}

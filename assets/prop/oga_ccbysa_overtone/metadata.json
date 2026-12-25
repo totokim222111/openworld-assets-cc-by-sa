@@ -87,9 +87,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e8b7120810909d205febb7761062f5580031457d76651408e13393550a7ab352",
-      "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_collision.glb"
+      "checksum": "e8b7120810909d205febb7761062f5580031457d76651408e13393550a7ab352"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,9 +127,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9ddc27cb2bf08e5891a2716eeecf17e3912f1945a3352b57a15ed87980dbee1c",
-      "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_vr.glb"
+      "checksum": "9ddc27cb2bf08e5891a2716eeecf17e3912f1945a3352b57a15ed87980dbee1c"
     },
     "WEB": {
       "format": "GLB",
@@ -141,9 +137,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "cc61aabcb2fbfadb20513fde055f0c26dee78ca755416064455c8cea5415029b",
-      "repo_file": "assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_overtone/oga_ccbysa_overtone_web.glb"
+      "checksum": "cc61aabcb2fbfadb20513fde055f0c26dee78ca755416064455c8cea5415029b"
     }
   }
 }

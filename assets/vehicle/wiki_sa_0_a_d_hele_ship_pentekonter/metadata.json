@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "46626c3a5dd0895e09905d63969327d00b7c34ab516d73ac32523420ac5df387",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_collision.glb"
+      "checksum": "46626c3a5dd0895e09905d63969327d00b7c34ab516d73ac32523420ac5df387"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7181a06a4c11ab8e9fef9c5b956711fdf7b1bf307d4138cd717f022df5bf6b3b",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_vr.glb"
+      "checksum": "7181a06a4c11ab8e9fef9c5b956711fdf7b1bf307d4138cd717f022df5bf6b3b"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ad5ac72a6ee5959e02c48dc5a903377de0ba6ce769c77314c7b58638e41fecf3",
-      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_web.glb"
+      "checksum": "ad5ac72a6ee5959e02c48dc5a903377de0ba6ce769c77314c7b58638e41fecf3"
     }
   }
 }

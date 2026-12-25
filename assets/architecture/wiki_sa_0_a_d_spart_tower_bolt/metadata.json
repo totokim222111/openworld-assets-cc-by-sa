@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d8cdfc210610d1b0669a3cb649f9d063493fb858fad0ff83256f9d1e9183a9a4",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_collision.glb"
+      "checksum": "d8cdfc210610d1b0669a3cb649f9d063493fb858fad0ff83256f9d1e9183a9a4"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "835300d263db21124501bc10b82e513acf1fadc2b320225b2b5c2f467f58d4b7",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_vr.glb"
+      "checksum": "835300d263db21124501bc10b82e513acf1fadc2b320225b2b5c2f467f58d4b7"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e331bba4e82231e07aaf3892bd512df043c838e0a563055fad47d097cb831190",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_web.glb"
+      "checksum": "e331bba4e82231e07aaf3892bd512df043c838e0a563055fad47d097cb831190"
     }
   }
 }

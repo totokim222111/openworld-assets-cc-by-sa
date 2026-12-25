@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b8fa4ab7270dab511a7e36496e324c7afaa0b0c6ae447ecfa183dba173e5279b",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_collision.glb"
+      "checksum": "b8fa4ab7270dab511a7e36496e324c7afaa0b0c6ae447ecfa183dba173e5279b"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9bf9faf28a05f1c36be4b89351c232ee6ab80da2fc3fd59eb4276fec9a2ca323",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_vr.glb"
+      "checksum": "9bf9faf28a05f1c36be4b89351c232ee6ab80da2fc3fd59eb4276fec9a2ca323"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1d67b12069c428feae5a05a582447836bb2d91aaad672e707be9ed7ed3f7cf5f",
-      "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_bolt/wiki_sa_0_a_d_kart_tower_bolt_web.glb"
+      "checksum": "1d67b12069c428feae5a05a582447836bb2d91aaad672e707be9ed7ed3f7cf5f"
     }
   }
 }

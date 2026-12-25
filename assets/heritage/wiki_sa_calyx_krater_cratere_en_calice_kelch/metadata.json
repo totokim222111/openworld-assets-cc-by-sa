@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_calyx_krater_cratere_en_calice_kelch",
+  "name": "Calyx Krater, Cratere en Calice, Kelchkrater",
+  "name_ko": "Calyx Krater, Cratere en Calice, Kelchkrater (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "A calyx krater was large vase used for the dilution of wine with water in Ancient Greece (e.g. during a symposium). It's lower body is shaped like a calyx with two robust upturned handles.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (Calyx Krater, Cratere en Calice, Kelchkrater).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Harald Noedl",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Calyx_Krater,_Cratere_en_Calice,_Kelchkrater.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Calyx_Krater%2C_Cratere_en_Calice%2C_Kelchkrater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Calyx Krater, Cratere en Calice, Kelchkrater' by Harald Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Calyx_Krater,_Cratere_en_Calice,_Kelchkrater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Calyx Krater, Cratere en Calice, Kelchkrater' by Harald Noedl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Calyx_Krater,_Cratere_en_Calice,_Kelchkrater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 12335,
+    "triangles": 24670,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7399,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.7399,
+        1.4804,
+        0.825
+      ],
+      "size": [
+        1.4798,
+        1.4804,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,233,584 B (24,670 tris) -> WEB 605,220 B (24,670 tris, meshopt) / VR 630,056 B (24,670 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a0188e57b0a4cf2084e4994da3b63b6b07475a266583cfa0596accd6066d5af0",
+  "downloaded_at": "2026-12-25T19:24:52Z",
+  "verified_at": "2026-12-25T19:24:52Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19268,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e26117a859e1f45822e184516844f931a46f980cd19d4b2e918cfdca62968387"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1777556,
+      "vertices": 74010,
+      "triangles": 24670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b3676b3fdcfc1d96be358362341ad4945c1f4a89e55057f5fe51aa5032cc635"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1777556,
+      "vertices": 74010,
+      "triangles": 24670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b3676b3fdcfc1d96be358362341ad4945c1f4a89e55057f5fe51aa5032cc635"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1233584,
+      "vertices": 12335,
+      "triangles": 24670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a0188e57b0a4cf2084e4994da3b63b6b07475a266583cfa0596accd6066d5af0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 630056,
+      "vertices": 74010,
+      "triangles": 24670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bce2e16472a2cd29d8862e3368de8f62ef3e46e09db1e57cbff7ac21816d2411",
+      "repo_file": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 605220,
+      "vertices": 74010,
+      "triangles": 24670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "09af54918c332f971b52ae69fd50707030833747976f6cbfb8ca8dc697aa3dbe",
+      "repo_file": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_web.glb"
+    }
+  }
+}

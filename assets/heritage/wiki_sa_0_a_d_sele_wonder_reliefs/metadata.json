@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "baecf7271a3a9d065b53cd8a98dcb2f1af629b0f759e844da7527f1e52d9638f",
-      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb"
+      "checksum": "baecf7271a3a9d065b53cd8a98dcb2f1af629b0f759e844da7527f1e52d9638f"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f32ea260ab490434dfeade39fb569965f0bfaf41d3217937c4bc085ab7cd6141",
-      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb"
+      "checksum": "f32ea260ab490434dfeade39fb569965f0bfaf41d3217937c4bc085ab7cd6141"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6a13d0184143f0e0f243766b715b56e18e412f9427fe6d22b57813b9230da6f2",
-      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb"
+      "checksum": "6a13d0184143f0e0f243766b715b56e18e412f9427fe6d22b57813b9230da6f2"
     }
   }
 }

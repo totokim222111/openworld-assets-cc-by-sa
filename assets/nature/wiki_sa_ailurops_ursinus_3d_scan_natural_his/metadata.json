@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "997974364e2e4c072f69a41157e7bc1a00dfb872a4f658f9d67bfc93a66076c2",
-      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb"
+      "checksum": "997974364e2e4c072f69a41157e7bc1a00dfb872a4f658f9d67bfc93a66076c2"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6fb9ee83a80c29c5771f3ac9a3238b706ee736c5cd1a3b35a5861ea4627dea05",
-      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb"
+      "checksum": "6fb9ee83a80c29c5771f3ac9a3238b706ee736c5cd1a3b35a5861ea4627dea05"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bab99404e554f0b0be7bdb77d4e81d4075afa84ad7f33ed3cf2ed33cc5e8a92c",
-      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb"
+      "checksum": "bab99404e554f0b0be7bdb77d4e81d4075afa84ad7f33ed3cf2ed33cc5e8a92c"
     }
   }
 }

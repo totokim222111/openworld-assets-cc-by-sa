@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "aa0bdfc58a96ab9abc9d90e13d2652f4976c964768d1567944ba575d997e0bc3",
-      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb"
+      "checksum": "aa0bdfc58a96ab9abc9d90e13d2652f4976c964768d1567944ba575d997e0bc3"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ae21bd6b8f1404389125695fd667dcb513516b01022ff0b8d5784b38ccc1726d",
-      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb"
+      "checksum": "ae21bd6b8f1404389125695fd667dcb513516b01022ff0b8d5784b38ccc1726d"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e2b3e924f6cc957c66192fd11974ee394ad17de6430298a9f4ad48adee0ad27c",
-      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb"
+      "checksum": "e2b3e924f6cc957c66192fd11974ee394ad17de6430298a9f4ad48adee0ad27c"
     }
   }
 }

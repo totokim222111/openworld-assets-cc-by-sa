@@ -88,9 +88,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7315c308840528f9a2d351df62616837ab3b1859c891234fa6679143800e2d0d",
-      "repo_file": "assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_collision.glb"
+      "checksum": "7315c308840528f9a2d351df62616837ab3b1859c891234fa6679143800e2d0d"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -130,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3d8f7f56a4be2337366a135c363b4ea79bb1cf4cf41784e73c85a3e915ba1143",
-      "repo_file": "assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_vr.glb"
+      "checksum": "3d8f7f56a4be2337366a135c363b4ea79bb1cf4cf41784e73c85a3e915ba1143"
     },
     "WEB": {
       "format": "GLB",
@@ -142,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "04852929ea055f732095e48696e2bd32eefa3e276fccc513d46c5d10c22878f4",
-      "repo_file": "assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_daubentonia_madagascariensis_3d_scan/wiki_sa_daubentonia_madagascariensis_3d_scan_web.glb"
+      "checksum": "04852929ea055f732095e48696e2bd32eefa3e276fccc513d46c5d10c22878f4"
     }
   }
 }

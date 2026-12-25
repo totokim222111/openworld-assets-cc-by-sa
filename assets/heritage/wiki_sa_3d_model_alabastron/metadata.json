@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_alabastron",
+  "name": "3D Model Alabastron",
+  "name_ko": "3D Model Alabastron (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D model of an alabastron, a small type of pottery or glass vessel used for holding oil, especially perfume or massage oils.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Alabastron).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Alabastron.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/3D_Model_Alabastron.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Alabastron' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Alabastron.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Alabastron' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Alabastron.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 15361,
+    "triangles": 30718,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2465,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2465,
+        0.4933,
+        0.825
+      ],
+      "size": [
+        0.493,
+        0.4933,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,535,984 B (30,718 tris) -> WEB 740,400 B (30,718 tris, meshopt) / VR 771,280 B (30,718 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "339254fd37ac46a23a30540355244e8163bd17b76f0e6ae5aea360507aeecad0",
+  "downloaded_at": "2026-12-25T19:23:35Z",
+  "verified_at": "2026-12-25T19:23:35Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_alabastron/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_alabastron/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19228,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d8890c07eebad8fe008f82d9aef93afdbfe88bc8cebbf44f2510f68710bdcb6b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2212944,
+      "vertices": 92154,
+      "triangles": 30718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34a06f9cd95235a1e336d926de9d394d065b41d5ee2eaa0c1420989bc5b86cd0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2212944,
+      "vertices": 92154,
+      "triangles": 30718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34a06f9cd95235a1e336d926de9d394d065b41d5ee2eaa0c1420989bc5b86cd0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1535984,
+      "vertices": 15361,
+      "triangles": 30718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "339254fd37ac46a23a30540355244e8163bd17b76f0e6ae5aea360507aeecad0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 771280,
+      "vertices": 92154,
+      "triangles": 30718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ffa74d13dcb7c9c3f42725d82a47e7fc49c9d0199b28e5f23c5a60969d4bcf7d",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 740400,
+      "vertices": 92154,
+      "triangles": 30718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5dda41b8afd2ae1fbcce88f9afd9d9ddc154732da67445f90c84c41b20be6eb",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_web.glb"
+    }
+  }
+}

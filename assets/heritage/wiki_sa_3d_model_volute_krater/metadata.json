@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_volute_krater",
+  "name": "3D Model Volute Krater",
+  "name_ko": "3D Model Volute Krater (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model (printer friendly) of a Volute Krater, a large vessel  with volute-shaped handles used for diluting wine with water in Ancient Greece (e.g. during a symposium).",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Volute Krater).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Volute_Krater.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/3D_Model_Volute_Krater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Volute Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Volute_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Volute Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Volute_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 18172,
+    "triangles": 36364,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5752,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5752,
+        1.0349,
+        0.825
+      ],
+      "size": [
+        1.1504,
+        1.0349,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,818,284 B (36,364 tris) -> WEB 854,356 B (36,364 tris, meshopt) / VR 884,540 B (36,362 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5572fa8b4982ef77c8e72fbf2b18ba932021965f55a2c3469d17b7ccaf4d56da",
+  "downloaded_at": "2026-12-25T19:24:43Z",
+  "verified_at": "2026-12-25T19:24:43Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_volute_krater/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_volute_krater/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19096,
+      "vertices": 740,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "032317119766421426106e6ba6131da8b1a209ec379b3c344978495eeb453398"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2619472,
+      "vertices": 109092,
+      "triangles": 36364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4f32182e424e10fbc0bdc8ab0f151cc394a4e080f9ecbc00caa588ad3344a90"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2619472,
+      "vertices": 109092,
+      "triangles": 36364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4f32182e424e10fbc0bdc8ab0f151cc394a4e080f9ecbc00caa588ad3344a90"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1818284,
+      "vertices": 18172,
+      "triangles": 36364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5572fa8b4982ef77c8e72fbf2b18ba932021965f55a2c3469d17b7ccaf4d56da"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 884540,
+      "vertices": 107645,
+      "triangles": 36362,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e27ab85bd55eaeea87a81f907ffcb9049b6861fec42a5834cd93377dae67ac31",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 854356,
+      "vertices": 109092,
+      "triangles": 36364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dae2261e57d82533d2b6545f2176b81876b4d9b93bbebf5045278f3e04029b2b",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_web.glb"
+    }
+  }
+}

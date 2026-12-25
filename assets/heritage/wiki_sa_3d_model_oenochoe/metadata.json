@@ -1,0 +1,148 @@
+{
+  "asset_id": "wiki_sa_3d_model_oenochoe",
+  "name": "3D Model Oenochoe",
+  "name_ko": "3D Model Oenochoe (Wikimedia CC BY-SA 고대 도기·유물)",
+  "description": "3D Model (printer friendly) of a Greek Oenochoe, which was used for pouring wine (e.g. during a symposium)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대 도기·유물 3D 스캔 (3D Model Oenochoe).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Oenochoe.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/3D_Model_Oenochoe.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Oenochoe' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Oenochoe.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Oenochoe' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Oenochoe.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 54747,
+    "triangles": 109492,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6143,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6143,
+        1.1255,
+        0.825
+      ],
+      "size": [
+        1.2285,
+        1.1255,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,474,684 B (109,492 tris) -> WEB 2,604,292 B (109,492 tris, meshopt) / VR 2,604,116 B (109,492 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e136c8677b0ad22fb1c898a8942798ce1f0765a14c9c6c241876c0eed7ebc6f3",
+  "downloaded_at": "2026-12-25T19:24:23Z",
+  "verified_at": "2026-12-25T19:24:23Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대 도기·유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_oenochoe/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_oenochoe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27724,
+      "vertices": 1094,
+      "triangles": 2188,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6a6f1209336ea748e6de73dbf77ba5487623b0ceb520ba940d3c20ee3de56394"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7884932,
+      "vertices": 328476,
+      "triangles": 109492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ce5f35b252968dbb3d53fd797cfe4ac9acc37cdb8404eab567fefe0c34d156c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7884932,
+      "vertices": 328476,
+      "triangles": 109492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ce5f35b252968dbb3d53fd797cfe4ac9acc37cdb8404eab567fefe0c34d156c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5474684,
+      "vertices": 54747,
+      "triangles": 109492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e136c8677b0ad22fb1c898a8942798ce1f0765a14c9c6c241876c0eed7ebc6f3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2604116,
+      "vertices": 328476,
+      "triangles": 109492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ac7ebad6c0d02771e9624011b43e7f8c399a177963e3ef523f5c1592ac9c249c",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_oenochoe/wiki_sa_3d_model_oenochoe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_oenochoe/wiki_sa_3d_model_oenochoe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2604292,
+      "vertices": 328476,
+      "triangles": 109492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "153a4a112fceb8be98b9dc9afb2dd2eec138cd6c03985e10f71c566cc222e25d",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_oenochoe/wiki_sa_3d_model_oenochoe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_oenochoe/wiki_sa_3d_model_oenochoe_web.glb"
+    }
+  }
+}
