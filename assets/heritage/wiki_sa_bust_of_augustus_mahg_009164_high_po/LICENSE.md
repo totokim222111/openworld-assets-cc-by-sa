@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `wiki_sa_bust_of_augustus_mahg_009164_high_po`
-- **Asset Name**: Bust of Augustus-MAHG 009164-High poly (Bust of Augustus-MAHG 009164-High poly (Wikimedia CC BY-SA 박물관 조각상))
+- **Asset Name**: Marble Bust of Emperor Augustus (MAHG Museum Scan) (아우구스투스 황제 대리석 흉상 (제네바 박물관))
 - **Original Author / Creator**: Rama
 - **Provider / Institution**: Wikimedia Commons 3D Archive
 - **Original Source URL**: https://commons.wikimedia.org/wiki/File:Bust_of_Augustus-MAHG_009164-High_poly.stl

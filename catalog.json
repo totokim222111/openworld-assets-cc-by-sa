@@ -3,7 +3,7 @@
   "license_bucket": "cc_by_sa",
   "license_summary": "CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generated_at": "2026-12-25T06:07:07Z",
+  "generated_at": "2026-12-25T06:25:42Z",
   "total_assets": 56,
   "assets": [
     {
@@ -5549,8 +5549,8 @@
     },
     {
       "asset_id": "wiki_sa_bust_of_augustus_mahg_009164_high_po",
-      "name": "Bust of Augustus-MAHG 009164-High poly",
-      "name_ko": "Bust of Augustus-MAHG 009164-High poly (Wikimedia CC BY-SA 박물관 조각상)",
+      "name": "Marble Bust of Emperor Augustus (MAHG Museum Scan)",
+      "name_ko": "아우구스투스 황제 대리석 흉상 (제네바 박물관)",
       "description": "Wikimedia Commons 3D scan (Bust of Augustus-MAHG 009164-High poly)",
       "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Bust of Augustus-MAHG 009164-High poly).",
       "category": "heritage",
