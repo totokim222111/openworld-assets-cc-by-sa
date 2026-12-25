@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_han_ship_trireme",
+  "name": "0 A.D. Han ship trireme",
+  "name_ko": "0 A.D. Han ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A ship from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. Han ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/0_A.D._Han_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. Han ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. Han ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1158,
+    "triangles": 1438,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2979,
+        0,
+        -0.6039
+      ],
+      "max": [
+        0.2979,
+        1.65,
+        0.6039
+      ],
+      "size": [
+        0.5959,
+        1.65,
+        1.2078
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 71,984 B (1,438 tris) -> WEB 29,384 B (1,438 tris, meshopt) / VR 30,976 B (1,438 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c8225fd08525c310a74cbb739f6df54df1c8e8ce23fcc2764e5ab140dd8037bd",
+  "downloaded_at": "2026-12-25T04:07:20Z",
+  "verified_at": "2026-12-25T04:07:20Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16096,
+      "vertices": 813,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3f0620083d4b5175d0b66a0deb26bd1cb80af190587fca2dbbc15289b187dfe",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 105116,
+      "vertices": 4314,
+      "triangles": 1438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df59bd43b42c1a432a95b7a9ab195ba26763af1567c2f9254be37a61a2259a56"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 105116,
+      "vertices": 4314,
+      "triangles": 1438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df59bd43b42c1a432a95b7a9ab195ba26763af1567c2f9254be37a61a2259a56"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 71984,
+      "vertices": 1158,
+      "triangles": 1438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c8225fd08525c310a74cbb739f6df54df1c8e8ce23fcc2764e5ab140dd8037bd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 30976,
+      "vertices": 4314,
+      "triangles": 1438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "759de59b1a4f38a1c1a1ced4a4379d3df7437243a06e0c4ee1275e1cb0fbe557",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29384,
+      "vertices": 4314,
+      "triangles": 1438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b3b1b240dfe14be351c0743ed7dd67afddaa83fda448663ee4c04eb209ca07c9",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_rome_ship_bireme",
+  "name": "0 A.D. rome ship bireme",
+  "name_ko": "0 A.D. rome ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. rome ship bireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/0_A.D._rome_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. rome ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. rome ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 4615,
+    "triangles": 6701,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1443,
+        0,
+        -0.2299
+      ],
+      "max": [
+        0.1443,
+        1.65,
+        0.2299
+      ],
+      "size": [
+        0.2885,
+        1.65,
+        0.4599
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 335,134 B (6,701 tris) -> WEB 127,864 B (6,701 tris, meshopt) / VR 134,768 B (6,701 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed25ba8a24b944e7187adf42df395835b1f0fd9819ee907028fcbb77c52a225e",
+  "downloaded_at": "2026-12-25T04:10:58Z",
+  "verified_at": "2026-12-25T04:10:58Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13412,
+      "vertices": 593,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec1d21003a16814feca61a7a9a960ab7d8042ab88cf4304f45f86d7b2ea4f802",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 484032,
+      "vertices": 20103,
+      "triangles": 6701,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc06fa552f62fb36da5473361cc5cf9501c328ce1ed412fce6cf014c34a31578"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 484032,
+      "vertices": 20103,
+      "triangles": 6701,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc06fa552f62fb36da5473361cc5cf9501c328ce1ed412fce6cf014c34a31578"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 335134,
+      "vertices": 4615,
+      "triangles": 6701,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ed25ba8a24b944e7187adf42df395835b1f0fd9819ee907028fcbb77c52a225e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 134768,
+      "vertices": 20103,
+      "triangles": 6701,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "11a4c9cb78c3c6a04bc200836bdcfb5b522c5e78bfa52eb1e96549657a4d8292",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 127864,
+      "vertices": 20103,
+      "triangles": 6701,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ad03ec5f612fc55af7df76eb601465fea956f15bf57475ec60912fd00d8773d0",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb"
+    }
+  }
+}

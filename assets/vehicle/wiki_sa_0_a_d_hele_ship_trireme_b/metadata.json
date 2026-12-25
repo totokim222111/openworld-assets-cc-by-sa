@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_hele_ship_trireme_b",
+  "name": "0 A.D. hele ship trireme b",
+  "name_ko": "0 A.D. hele ship trireme b (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship trireme b).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/0_A.D._hele_ship_trireme_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. hele ship trireme b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. hele ship trireme b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2010,
+    "triangles": 2928,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.442,
+        0,
+        -0.4009
+      ],
+      "max": [
+        0.442,
+        1.65,
+        0.4009
+      ],
+      "size": [
+        0.884,
+        1.65,
+        0.8018
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 146,484 B (2,928 tris) -> WEB 67,372 B (2,928 tris, meshopt) / VR 70,460 B (2,928 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "902a984ed79981d18f93d2e51fceb4a57adec58c3ca9b704b7ee7a231ef5ba9c",
+  "downloaded_at": "2026-12-25T04:07:37Z",
+  "verified_at": "2026-12-25T04:07:37Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15812,
+      "vertices": 796,
+      "triangles": 787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "831a4f21a01902ab2a05af74bef96d07f6080b4585f6f121f2a6fc50d3ad454f",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 212396,
+      "vertices": 8784,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69c295e384d917f1b502769df1c0f4e7bbe42cbd4ebe40f4f0465c655fca56fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 212396,
+      "vertices": 8784,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69c295e384d917f1b502769df1c0f4e7bbe42cbd4ebe40f4f0465c655fca56fe"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 146484,
+      "vertices": 2010,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "902a984ed79981d18f93d2e51fceb4a57adec58c3ca9b704b7ee7a231ef5ba9c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 70460,
+      "vertices": 8784,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d69334d5f307f05ff93e25165eecc73cc37214a67d6f50b0fd8634659134e12",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 67372,
+      "vertices": 8784,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8750b747362d4ebb164ae58a97c52a6e422c5379c82278837dec210f1c1e2f63",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_web.glb"
+    }
+  }
+}

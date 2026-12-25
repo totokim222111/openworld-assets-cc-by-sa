@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_icarus_sculpture_yiota_ioannidou",
+  "name": "Icarus sculpture (Yiota Ioannidou)",
+  "name_ko": "Icarus sculpture (Yiota Ioannidou) (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "A 3D model of Icarus sculpture (Yiota Ioannidou)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Icarus sculpture (Yiota Ioannidou)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "citizenmordecai",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Icarus_sculpture_%28Yiota_Ioannidou%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Icarus sculpture (Yiota Ioannidou)' by citizenmordecai (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Icarus sculpture (Yiota Ioannidou)' by citizenmordecai (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44980,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5288,
+        0,
+        -0.6781
+      ],
+      "max": [
+        0.5288,
+        1.65,
+        0.6781
+      ],
+      "size": [
+        1.0576,
+        1.65,
+        1.3562
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,357,884 B (90,000 tris) -> WEB 2,281,956 B (90,000 tris, meshopt) / VR 2,371,776 B (89,972 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "00372f3bcd77cdcd7084b72bb16c8463f27c51e6a4b67dcbb43813023f94308e",
+  "downloaded_at": "2026-12-25T04:06:18Z",
+  "verified_at": "2026-12-25T04:06:18Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22456,
+      "vertices": 890,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32d175a39f77871639e8901396bc97956695969448d438852c44811666afdf31",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0472887e7f480b6cf145a32fd1a2dbd8b711e411160f3abf76a2d131cfd74a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0472887e7f480b6cf145a32fd1a2dbd8b711e411160f3abf76a2d131cfd74a4"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 7357884,
+      "vertices": 44980,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "00372f3bcd77cdcd7084b72bb16c8463f27c51e6a4b67dcbb43813023f94308e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2371776,
+      "vertices": 269907,
+      "triangles": 89972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "12957ccdea4532f72bc0a6f64062651ee01d6327e78b2c1cfc2cb43b9745f17b",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2281956,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "beb10e4224ef754b46c23471676c8f7a62a9cb68a73a93da36f255a23386eb2b",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb"
+    }
+  }
+}

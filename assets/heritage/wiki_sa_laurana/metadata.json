@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_laurana",
+  "name": "Laurana",
+  "name_ko": "Laurana (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "Woman by Francesco Laurana (ca. 1472). 3D scan of a cast from original in Berliner museum.\nIt is a 3D scan of a cast, it portraits the bust of a woman after marble original by Francesco Laurana. The sitter has been tentatively identified as Ippolita Maria Sforza, the wife of King Alfonso II of Naples, but this theory i",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Laurana).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "ALoopingIcon",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Laurana.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Laurana.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Laurana' by ALoopingIcon (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Laurana.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Laurana' by ALoopingIcon (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Laurana.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 50192,
+    "triangles": 99868,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7687,
+        0,
+        -0.4268
+      ],
+      "max": [
+        0.7687,
+        1.65,
+        0.4268
+      ],
+      "size": [
+        1.5374,
+        1.65,
+        0.8536
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,993,484 B (99,868 tris) -> WEB 2,437,628 B (99,846 tris, meshopt) / VR 2,437,452 B (99,846 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "607d09913adf730fc59c815ad4b38047a87b81148a8c16da8a5fec82a8485bce",
+  "downloaded_at": "2026-12-25T04:06:27Z",
+  "verified_at": "2026-12-25T04:06:27Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_laurana/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_laurana/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25884,
+      "vertices": 1038,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa0bdfc58a96ab9abc9d90e13d2652f4976c964768d1567944ba575d997e0bc3",
+      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7191980,
+      "vertices": 299604,
+      "triangles": 99868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "505d160dcb020e7955cdf5871b44d82a2ce572962ab277cb6df78520211ce36d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7191980,
+      "vertices": 299604,
+      "triangles": 99868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "505d160dcb020e7955cdf5871b44d82a2ce572962ab277cb6df78520211ce36d"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 4993484,
+      "vertices": 50192,
+      "triangles": 99868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "607d09913adf730fc59c815ad4b38047a87b81148a8c16da8a5fec82a8485bce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2437452,
+      "vertices": 299538,
+      "triangles": 99846,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ae21bd6b8f1404389125695fd667dcb513516b01022ff0b8d5784b38ccc1726d",
+      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2437628,
+      "vertices": 299538,
+      "triangles": 99846,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e2b3e924f6cc957c66192fd11974ee394ad17de6430298a9f4ad48adee0ad27c",
+      "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb"
+    }
+  }
+}

@@ -3,8 +3,8 @@
   "license_bucket": "cc_by_sa",
   "license_summary": "CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generated_at": "2026-12-24T08:32:15Z",
-  "total_assets": 31,
+  "generated_at": "2026-12-25T06:07:07Z",
+  "total_assets": 56,
   "assets": [
     {
       "asset_id": "oga_ccbysa_re_laser_rifle",
@@ -1348,6 +1348,1506 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_athen_ship_trireme",
+      "name": "0 A.D. athen ship trireme",
+      "name_ko": "0 A.D. athen ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A trireme of Athenians from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. athen ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/0_A.D._athen_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 5191,
+        "triangles": 6864,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1258,
+            0,
+            -0.1942
+          ],
+          "max": [
+            0.1258,
+            1.65,
+            0.1942
+          ],
+          "size": [
+            0.2516,
+            1.65,
+            0.3884
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 343,284 B (6,864 tris) -> WEB 134,648 B (6,864 tris, meshopt) / VR 141,716 B (6,864 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "a7db7b9b59bea7ecc7227b93d466177016ba4f9ffdf32e1680e2a8968f59d064",
+      "downloaded_at": "2026-12-25T04:07:24Z",
+      "verified_at": "2026-12-25T04:07:24Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 15008,
+          "vertices": 764,
+          "triangles": 720,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c3928d6dbde45df8d828c6845d2f42d2a7c48e019753ef080390b15b3bee2fe9",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 495796,
+          "vertices": 20592,
+          "triangles": 6864,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d26218d7f6f6e39ca58dec254d1ae915c6c8cce43e2fa12523c57b8df0632715"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 495796,
+          "vertices": 20592,
+          "triangles": 6864,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d26218d7f6f6e39ca58dec254d1ae915c6c8cce43e2fa12523c57b8df0632715"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 343284,
+          "vertices": 5191,
+          "triangles": 6864,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "a7db7b9b59bea7ecc7227b93d466177016ba4f9ffdf32e1680e2a8968f59d064"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 141716,
+          "vertices": 20592,
+          "triangles": 6864,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "50e0d355ded106d090632f070093e90449c4b3d90d073c041a2864eec0acf80c",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 134648,
+          "vertices": 20592,
+          "triangles": 6864,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "f16354529f25cd5dc3a185a1101c4a3aef235eb691cab65d744b270fc4b32eb6",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_han_ship_tower",
+      "name": "0 A.D. Han ship tower",
+      "name_ko": "0 A.D. Han ship tower (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A ship from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. Han ship tower).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/0_A.D._Han_ship_tower.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. Han ship tower' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. Han ship tower' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1520,
+        "triangles": 1825,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3681,
+            0,
+            -0.7059
+          ],
+          "max": [
+            0.3681,
+            1.65,
+            0.7059
+          ],
+          "size": [
+            0.7361,
+            1.65,
+            1.4117
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 91,334 B (1,825 tris) -> WEB 34,484 B (1,825 tris, meshopt) / VR 36,468 B (1,825 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3164c018b65421298ef2626b51fcf4937da953113dcf6f7dcd7b1087e4bf373a",
+      "downloaded_at": "2026-12-25T04:07:18Z",
+      "verified_at": "2026-12-25T04:07:18Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 17268,
+          "vertices": 913,
+          "triangles": 800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6a33cbf38c8bbfafe6311503e4f4b0091d9bab09f2ca8adf24e95e5c04f8615b",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 132972,
+          "vertices": 5475,
+          "triangles": 1825,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fd1e2bdf2935bac62646d5bff8e63a19028acd8ad57eec30cd08070a54d6a26a"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 132972,
+          "vertices": 5475,
+          "triangles": 1825,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fd1e2bdf2935bac62646d5bff8e63a19028acd8ad57eec30cd08070a54d6a26a"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 91334,
+          "vertices": 1520,
+          "triangles": 1825,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "3164c018b65421298ef2626b51fcf4937da953113dcf6f7dcd7b1087e4bf373a"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 36468,
+          "vertices": 5475,
+          "triangles": 1825,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "8bb5076df88750887720f14d4062d3ba59c05d91bd4b0e6ffcbb8502eb969d26",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 34484,
+          "vertices": 5475,
+          "triangles": 1825,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "da927455290c64bf75ddb11efdf7e89821ddf10baa6a6f03b73187539faee98d",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_han_ship_trireme",
+      "name": "0 A.D. Han ship trireme",
+      "name_ko": "0 A.D. Han ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A ship from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. Han ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/0_A.D._Han_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. Han ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. Han ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1158,
+        "triangles": 1438,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2979,
+            0,
+            -0.6039
+          ],
+          "max": [
+            0.2979,
+            1.65,
+            0.6039
+          ],
+          "size": [
+            0.5959,
+            1.65,
+            1.2078
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 71,984 B (1,438 tris) -> WEB 29,384 B (1,438 tris, meshopt) / VR 30,976 B (1,438 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "c8225fd08525c310a74cbb739f6df54df1c8e8ce23fcc2764e5ab140dd8037bd",
+      "downloaded_at": "2026-12-25T04:07:20Z",
+      "verified_at": "2026-12-25T04:07:20Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 16096,
+          "vertices": 813,
+          "triangles": 800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b3f0620083d4b5175d0b66a0deb26bd1cb80af190587fca2dbbc15289b187dfe",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 105116,
+          "vertices": 4314,
+          "triangles": 1438,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "df59bd43b42c1a432a95b7a9ab195ba26763af1567c2f9254be37a61a2259a56"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 105116,
+          "vertices": 4314,
+          "triangles": 1438,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "df59bd43b42c1a432a95b7a9ab195ba26763af1567c2f9254be37a61a2259a56"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 71984,
+          "vertices": 1158,
+          "triangles": 1438,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "c8225fd08525c310a74cbb739f6df54df1c8e8ce23fcc2764e5ab140dd8037bd"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 30976,
+          "vertices": 4314,
+          "triangles": 1438,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "759de59b1a4f38a1c1a1ced4a4379d3df7437243a06e0c4ee1275e1cb0fbe557",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 29384,
+          "vertices": 4314,
+          "triangles": 1438,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "b3b1b240dfe14be351c0743ed7dd67afddaa83fda448663ee4c04eb209ca07c9",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_trireme/wiki_sa_0_a_d_han_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_hele_ship_bireme",
+      "name": "0 A.D. hele ship bireme",
+      "name_ko": "0 A.D. hele ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship bireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/0_A.D._hele_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. hele ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. hele ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3192,
+        "triangles": 4998,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1472,
+            0,
+            -0.2104
+          ],
+          "max": [
+            0.1472,
+            1.65,
+            0.2104
+          ],
+          "size": [
+            0.2943,
+            1.65,
+            0.4208
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 249,984 B (4,998 tris) -> WEB 102,440 B (4,998 tris, meshopt) / VR 107,600 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "2eb5b6351f42e33b7c3f9aaf38e76459b0b414cedd3ea0bba1221f92423fc60f",
+      "downloaded_at": "2026-12-25T04:07:28Z",
+      "verified_at": "2026-12-25T04:07:28Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14312,
+          "vertices": 668,
+          "triangles": 793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "65edf9b40d7e09d637db9ba31135697285814c1a909d5a9512e0f0df335d6054",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 361456,
+          "vertices": 14994,
+          "triangles": 4998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d862e3b01891db6e7b6d348981b8feb3a017c89b10c465948057a6a94479cf44"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 361456,
+          "vertices": 14994,
+          "triangles": 4998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d862e3b01891db6e7b6d348981b8feb3a017c89b10c465948057a6a94479cf44"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 249984,
+          "vertices": 3192,
+          "triangles": 4998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "2eb5b6351f42e33b7c3f9aaf38e76459b0b414cedd3ea0bba1221f92423fc60f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 107600,
+          "vertices": 14994,
+          "triangles": 4998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "f3d7ee676038dd916ee0ba692c690c109004a44c868841190691195453bd7729",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 102440,
+          "vertices": 14994,
+          "triangles": 4998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "50fc7b25dca39b1f2224959f70213c91a716e9a4dc177a69a8f807db652e7565",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_hele_ship_pentekonter",
+      "name": "0 A.D. hele ship pentekonter",
+      "name_ko": "0 A.D. hele ship pentekonter (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship pentekonter).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_pentekonter.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/0_A.D._hele_ship_pentekonter.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. hele ship pentekonter' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_pentekonter.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. hele ship pentekonter' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_pentekonter.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1600,
+        "triangles": 2486,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4098,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.4098,
+            0.7569,
+            0.825
+          ],
+          "size": [
+            0.8195,
+            0.7569,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 124,384 B (2,486 tris) -> WEB 48,452 B (2,486 tris, meshopt) / VR 51,088 B (2,486 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "74fd66e4fa7d88caf89ca4961849ebda7e9c90097284fc1b449ab060fb83b64e",
+      "downloaded_at": "2026-12-25T04:07:32Z",
+      "verified_at": "2026-12-25T04:07:32Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14268,
+          "vertices": 659,
+          "triangles": 799,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "46626c3a5dd0895e09905d63969327d00b7c34ab516d73ac32523420ac5df387",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 180616,
+          "vertices": 7458,
+          "triangles": 2486,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e50087fe2ebcc3c92c751195dd412905a0e7436cdca968d7908462e49a35da70"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 180616,
+          "vertices": 7458,
+          "triangles": 2486,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e50087fe2ebcc3c92c751195dd412905a0e7436cdca968d7908462e49a35da70"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 124384,
+          "vertices": 1600,
+          "triangles": 2486,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "74fd66e4fa7d88caf89ca4961849ebda7e9c90097284fc1b449ab060fb83b64e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 51088,
+          "vertices": 7458,
+          "triangles": 2486,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "7181a06a4c11ab8e9fef9c5b956711fdf7b1bf307d4138cd717f022df5bf6b3b",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 48452,
+          "vertices": 7458,
+          "triangles": 2486,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ad5ac72a6ee5959e02c48dc5a903377de0ba6ce769c77314c7b58638e41fecf3",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_pentekonter/wiki_sa_0_a_d_hele_ship_pentekonter_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_hele_ship_trireme",
+      "name": "0 A.D. hele ship trireme",
+      "name_ko": "0 A.D. hele ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/0_A.D._hele_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. hele ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. hele ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2010,
+        "triangles": 2928,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.442,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.442,
+            0.8018,
+            0.825
+          ],
+          "size": [
+            0.884,
+            0.8018,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 146,484 B (2,928 tris) -> WEB 67,396 B (2,928 tris, meshopt) / VR 70,484 B (2,928 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "7c0f2896e483f3a73b4be7d12961dd6cd8d645f0fdf6921574687413ea82c71f",
+      "downloaded_at": "2026-12-25T04:07:35Z",
+      "verified_at": "2026-12-25T04:07:35Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 15876,
+          "vertices": 799,
+          "triangles": 788,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "21780d002699b533eff0058019d7eb520fdc0104725ef7edf4237d62d6fd9812",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 212420,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d8823c0153c69dfb4a02bad77a470031709ac2680658a88220222594beca7032"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 212420,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d8823c0153c69dfb4a02bad77a470031709ac2680658a88220222594beca7032"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 146484,
+          "vertices": 2010,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "7c0f2896e483f3a73b4be7d12961dd6cd8d645f0fdf6921574687413ea82c71f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 70484,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "41084230d470c4e9e1dc6af604bbae363cca64c51c0944c601fedbbd47f68bb9",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 67396,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c585e9ea8b7f90a004b7b55f05f675ae1e0f84a060d5e73c0c8f7dd2b464276e",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_hele_ship_trireme_b",
+      "name": "0 A.D. hele ship trireme b",
+      "name_ko": "0 A.D. hele ship trireme b (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship trireme b).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/0_A.D._hele_ship_trireme_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. hele ship trireme b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. hele ship trireme b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2010,
+        "triangles": 2928,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.442,
+            0,
+            -0.4009
+          ],
+          "max": [
+            0.442,
+            1.65,
+            0.4009
+          ],
+          "size": [
+            0.884,
+            1.65,
+            0.8018
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 146,484 B (2,928 tris) -> WEB 67,372 B (2,928 tris, meshopt) / VR 70,460 B (2,928 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "902a984ed79981d18f93d2e51fceb4a57adec58c3ca9b704b7ee7a231ef5ba9c",
+      "downloaded_at": "2026-12-25T04:07:37Z",
+      "verified_at": "2026-12-25T04:07:37Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 15812,
+          "vertices": 796,
+          "triangles": 787,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "831a4f21a01902ab2a05af74bef96d07f6080b4585f6f121f2a6fc50d3ad454f",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 212396,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "69c295e384d917f1b502769df1c0f4e7bbe42cbd4ebe40f4f0465c655fca56fe"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 212396,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "69c295e384d917f1b502769df1c0f4e7bbe42cbd4ebe40f4f0465c655fca56fe"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 146484,
+          "vertices": 2010,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "902a984ed79981d18f93d2e51fceb4a57adec58c3ca9b704b7ee7a231ef5ba9c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 70460,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6d69334d5f307f05ff93e25165eecc73cc37214a67d6f50b0fd8634659134e12",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 67372,
+          "vertices": 8784,
+          "triangles": 2928,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "8750b747362d4ebb164ae58a97c52a6e422c5379c82278837dec210f1c1e2f63",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme_b/wiki_sa_0_a_d_hele_ship_trireme_b_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_kart_ship_bireme",
+      "name": "0 A.D. kart ship bireme",
+      "name_ko": "0 A.D. kart ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Carthaginian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. kart ship bireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_bireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/0_A.D._kart_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. kart ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. kart ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3661,
+        "triangles": 5770,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1261,
+            0,
+            -0.1758
+          ],
+          "max": [
+            0.1261,
+            1.65,
+            0.1758
+          ],
+          "size": [
+            0.2522,
+            1.65,
+            0.3516
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 288,584 B (5,770 tris) -> WEB 119,080 B (5,770 tris, meshopt) / VR 125,048 B (5,770 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "06c754bf53f747ae84d9a70004602d7b42d2e1882552d7301d49a403b56262ce",
+      "downloaded_at": "2026-12-25T04:07:39Z",
+      "verified_at": "2026-12-25T04:07:39Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 11480,
+          "vertices": 431,
+          "triangles": 795,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "448f969cfde60a2453fdb352ae62a6bc21e8be229f4edca379aa8cbc4b938f26",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 417024,
+          "vertices": 17310,
+          "triangles": 5770,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6e3b6096faa41eea648fd7bc6270de1458698b7897e1abc7c5fa7297d57bec93"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 417024,
+          "vertices": 17310,
+          "triangles": 5770,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6e3b6096faa41eea648fd7bc6270de1458698b7897e1abc7c5fa7297d57bec93"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 288584,
+          "vertices": 3661,
+          "triangles": 5770,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "06c754bf53f747ae84d9a70004602d7b42d2e1882552d7301d49a403b56262ce"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 125048,
+          "vertices": 17310,
+          "triangles": 5770,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "65601bac247b2f228a1fe1e0906cabd77854a1b76d62b7b75fb813afb20528de",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 119080,
+          "vertices": 17310,
+          "triangles": 5770,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9baa4bf60d702d3133cdf389c74eb54026807c9d768c6b70cf6567ba0170f8fd",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_bireme/wiki_sa_0_a_d_kart_ship_bireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_kart_ship_quinquereme",
+      "name": "0 A.D. kart ship quinquereme",
+      "name_ko": "0 A.D. kart ship quinquereme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Carthaginian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. kart ship quinquereme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_quinquereme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/0_A.D._kart_ship_quinquereme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. kart ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. kart ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2965,
+        "triangles": 4885,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1286,
+            0,
+            -0.1921
+          ],
+          "max": [
+            0.1286,
+            1.65,
+            0.1921
+          ],
+          "size": [
+            0.2571,
+            1.65,
+            0.3842
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 244,334 B (4,885 tris) -> WEB 92,384 B (4,885 tris, meshopt) / VR 97,468 B (4,885 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "b77f8c67f500744f6759da43411a1232923ed2c08a4f48142d002267dc78bf66",
+      "downloaded_at": "2026-12-25T04:07:44Z",
+      "verified_at": "2026-12-25T04:07:44Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 15128,
+          "vertices": 739,
+          "triangles": 794,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c2f2fec816a0bb33932a706a264eba0ed670ca8ad7a7681cf16f5030d6015cec",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 353260,
+          "vertices": 14655,
+          "triangles": 4885,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c85dac0b3bc8068cf4e619d965e349ed25066f7d5bc8f41bb18c1372a19d3717"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 353260,
+          "vertices": 14655,
+          "triangles": 4885,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c85dac0b3bc8068cf4e619d965e349ed25066f7d5bc8f41bb18c1372a19d3717"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 244334,
+          "vertices": 2965,
+          "triangles": 4885,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "b77f8c67f500744f6759da43411a1232923ed2c08a4f48142d002267dc78bf66"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 97468,
+          "vertices": 14655,
+          "triangles": 4885,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "aab986306274b48b0c3512b45ed5d1aa590c2e422b7f75e16672dbda92516e07",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 92384,
+          "vertices": 14655,
+          "triangles": 4885,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "79ac97c6ef94f69f405032fc1f19d2ea85cac83542a984a499175491702ae04e",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_quinquereme/wiki_sa_0_a_d_kart_ship_quinquereme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_kart_ship_trireme",
+      "name": "0 A.D. kart ship trireme",
+      "name_ko": "0 A.D. kart ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Carthaginian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. kart ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/0_A.D._kart_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. kart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. kart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3453,
+        "triangles": 5698,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1407,
+            0,
+            -0.1656
+          ],
+          "max": [
+            0.1407,
+            1.65,
+            0.1656
+          ],
+          "size": [
+            0.2813,
+            1.65,
+            0.3313
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 284,984 B (5,698 tris) -> WEB 127,552 B (5,698 tris, meshopt) / VR 133,408 B (5,698 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "56bd4bfc3e148024e04f117241b380ebe6c23bdb11b3ea4a842b96997b659790",
+      "downloaded_at": "2026-12-25T04:07:47Z",
+      "verified_at": "2026-12-25T04:07:47Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 11248,
+          "vertices": 399,
+          "triangles": 817,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0343beca5c08958476f24994df0b7ce717b83a26ad7950504419d93e39df2b18",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 411860,
+          "vertices": 17094,
+          "triangles": 5698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "04a730f24f585818ff486874754bebca75d552c59ae40645236fd3a0457c4348"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 411860,
+          "vertices": 17094,
+          "triangles": 5698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "04a730f24f585818ff486874754bebca75d552c59ae40645236fd3a0457c4348"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 284984,
+          "vertices": 3453,
+          "triangles": 5698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "56bd4bfc3e148024e04f117241b380ebe6c23bdb11b3ea4a842b96997b659790"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 133408,
+          "vertices": 17094,
+          "triangles": 5698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d6192fea4a6b1f4895a17f19cf621f9084c4d4c915b96b0b4f71aaaae2d583cc",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 127552,
+          "vertices": 17094,
+          "triangles": 5698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e757d1923eeceb3c891ba6f613830dfd8f17895584e0d94b6b93b10f53d0acd4",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_kart_tower_bolt",
       "name": "0 A.D. kart tower bolt",
       "name_ko": "0 A.D. kart tower bolt (Wikimedia CC BY-SA 역사 건축물)",
@@ -1498,6 +2998,1056 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_mace_ship_trireme",
+      "name": "0 A.D. mace ship trireme",
+      "name_ko": "0 A.D. mace ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Macedonian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. mace ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/0_A.D._mace_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2661,
+        "triangles": 3602,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1622,
+            0,
+            -0.2325
+          ],
+          "max": [
+            0.1622,
+            1.65,
+            0.2325
+          ],
+          "size": [
+            0.3243,
+            1.65,
+            0.4651
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 180,184 B (3,602 tris) -> WEB 72,248 B (3,602 tris, meshopt) / VR 76,004 B (3,602 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "25aa13f816c477ba8ee0397d7fe0d1acd0ff5e5f7efed9fd0555f9d074ab0f10",
+      "downloaded_at": "2026-12-25T04:07:50Z",
+      "verified_at": "2026-12-25T04:07:50Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14244,
+          "vertices": 665,
+          "triangles": 787,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "bd96e252069357b9f06087780786773bf40f85ae99ee2ec3249f8485557adee1",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 260948,
+          "vertices": 10806,
+          "triangles": 3602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "51cc9d14ccbcf6d6567d933853f877491e07df63be59307fa54aab56ad899b20"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 260948,
+          "vertices": 10806,
+          "triangles": 3602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "51cc9d14ccbcf6d6567d933853f877491e07df63be59307fa54aab56ad899b20"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 180184,
+          "vertices": 2661,
+          "triangles": 3602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "25aa13f816c477ba8ee0397d7fe0d1acd0ff5e5f7efed9fd0555f9d074ab0f10"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 76004,
+          "vertices": 10806,
+          "triangles": 3602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "a7e412d923dae878f5a405a3b3e5a021522e61890076aee75bfbaf5c461728ad",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 72248,
+          "vertices": 10806,
+          "triangles": 3602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6a93b83bbad6aebc608fcd5b09db185bf7f1083bf8a57dd8da62d5381a8eade0",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_pers_ship_bireme",
+      "name": "0 A.D. pers ship bireme",
+      "name_ko": "0 A.D. pers ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. pers ship bireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_bireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/0_A.D._pers_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. pers ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. pers ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3760,
+        "triangles": 5371,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1389,
+            0,
+            -0.1882
+          ],
+          "max": [
+            0.1389,
+            1.65,
+            0.1882
+          ],
+          "size": [
+            0.2777,
+            1.65,
+            0.3764
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 268,634 B (5,371 tris) -> WEB 112,668 B (5,371 tris, meshopt) / VR 118,236 B (5,371 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "33a2a052ab3eca6de640818d461976371214be77bc08644ddd4994a4d16ed8fa",
+      "downloaded_at": "2026-12-25T04:07:54Z",
+      "verified_at": "2026-12-25T04:07:54Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14156,
+          "vertices": 653,
+          "triangles": 800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "76c925334814514b8cf4b92f9380169d5cc1f9db08c1ebe707965ecdba1b24fe",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 388296,
+          "vertices": 16113,
+          "triangles": 5371,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5c1666faca29f9fdcd6ff50a5614a4cedd05411d6f83c85c8fd530ce28ff58f9"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 388296,
+          "vertices": 16113,
+          "triangles": 5371,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5c1666faca29f9fdcd6ff50a5614a4cedd05411d6f83c85c8fd530ce28ff58f9"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 268634,
+          "vertices": 3760,
+          "triangles": 5371,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "33a2a052ab3eca6de640818d461976371214be77bc08644ddd4994a4d16ed8fa"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 118236,
+          "vertices": 16113,
+          "triangles": 5371,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "608484b441733f1869ac31fc38c5ffa5f5f10087ca2dd472339587cc43da6a61",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 112668,
+          "vertices": 16113,
+          "triangles": 5371,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "84587469d07e968ceda68e3a8b6967ebd340b235be028dc48b216b2b4f3b5999",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_bireme/wiki_sa_0_a_d_pers_ship_bireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_pers_ship_trireme",
+      "name": "0 A.D. pers ship trireme",
+      "name_ko": "0 A.D. pers ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. pers ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/0_A.D._pers_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. pers ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. pers ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2760,
+        "triangles": 3664,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1167,
+            0,
+            -0.1885
+          ],
+          "max": [
+            0.1167,
+            1.65,
+            0.1885
+          ],
+          "size": [
+            0.2334,
+            1.65,
+            0.377
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 183,284 B (3,664 tris) -> WEB 66,684 B (3,664 tris, meshopt) / VR 70,552 B (3,664 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "e0ed20000f12d9b6ac2d37eff12d79bc5ded4a5538b860dcd203af7ac0c127a0",
+      "downloaded_at": "2026-12-25T04:07:57Z",
+      "verified_at": "2026-12-25T04:07:57Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 14404,
+          "vertices": 674,
+          "triangles": 799,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8c75245ba63e177dce17a1977481f276cbb4366fd42d2b5d03f5efc1184e0802",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 265392,
+          "vertices": 10992,
+          "triangles": 3664,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5eca257d20601533783be2da321713e90612f2a731a0d432c2ddf2a3ea75cbe6"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 265392,
+          "vertices": 10992,
+          "triangles": 3664,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5eca257d20601533783be2da321713e90612f2a731a0d432c2ddf2a3ea75cbe6"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 183284,
+          "vertices": 2760,
+          "triangles": 3664,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "e0ed20000f12d9b6ac2d37eff12d79bc5ded4a5538b860dcd203af7ac0c127a0"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 70552,
+          "vertices": 10992,
+          "triangles": 3664,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "7bb53d5419d5413dc526b203cd2fe0f3436e1133b4d3a059f184b57195b5cae3",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 66684,
+          "vertices": 10992,
+          "triangles": 3664,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5e7eeb1fccbf6bdcbe887e9f920612b81dcdd56ded4949ba3b12c43403ea107e",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_ptol_ship_bireme",
+      "name": "0 A.D. ptol ship bireme",
+      "name_ko": "0 A.D. ptol ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship bireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/0_A.D._ptol_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3599,
+        "triangles": 5602,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4098,
+            0,
+            -0.3923
+          ],
+          "max": [
+            0.4098,
+            1.65,
+            0.3923
+          ],
+          "size": [
+            0.8196,
+            1.65,
+            0.7846
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,184 B (5,602 tris) -> WEB 127,228 B (5,602 tris, meshopt) / VR 132,992 B (5,602 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "9be008bb345cb2faf1166e8d41e50331098dd87da266c8778df275e2232d1bd4",
+      "downloaded_at": "2026-12-25T04:08:12Z",
+      "verified_at": "2026-12-25T04:08:12Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13464,
+          "vertices": 609,
+          "triangles": 764,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "164e0e1721606e6503bf5a52a55838aef928b5d6d7d51f4dfb89d41d2230532e",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 404956,
+          "vertices": 16806,
+          "triangles": 5602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0328b18d9cbdd5a37958fe24b9ec1a301d28c986ae006773bc08ae84b91d753c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 404956,
+          "vertices": 16806,
+          "triangles": 5602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0328b18d9cbdd5a37958fe24b9ec1a301d28c986ae006773bc08ae84b91d753c"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 280184,
+          "vertices": 3599,
+          "triangles": 5602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "9be008bb345cb2faf1166e8d41e50331098dd87da266c8778df275e2232d1bd4"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 132992,
+          "vertices": 16806,
+          "triangles": 5602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6ff3b4551750fdcb9c2668dfb704a30544bc832a79591b443a696d26cee5ecee",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 127228,
+          "vertices": 16806,
+          "triangles": 5602,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "cedf47adc428cf4f3f490f12128fd6548e148ec585a0e4432dae995b25a1170f",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_ptol_ship_merchant",
+      "name": "0 A.D. ptol ship merchant",
+      "name_ko": "0 A.D. ptol ship merchant (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship merchant).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_merchant.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/0_A.D._ptol_ship_merchant.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol ship merchant' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_merchant.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol ship merchant' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_merchant.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2638,
+        "triangles": 4182,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.825,
+            0,
+            -0.5392
+          ],
+          "max": [
+            0.825,
+            0.7951,
+            0.5392
+          ],
+          "size": [
+            1.65,
+            0.7951,
+            1.0784
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 209,184 B (4,182 tris) -> WEB 92,372 B (4,182 tris, meshopt) / VR 96,716 B (4,182 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ebbd880d5eaebbfe90c48dda0694dbd1dc819440c169c3c535f862845899669b",
+      "downloaded_at": "2026-12-25T04:08:16Z",
+      "verified_at": "2026-12-25T04:08:16Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13420,
+          "vertices": 595,
+          "triangles": 792,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "149f330c0afe275a23d6ff047699b2896a979f0e60380455287b82ddac7a3926",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 302676,
+          "vertices": 12546,
+          "triangles": 4182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "503fb1d333a4e2a85cfe50692c96a814c919b86bd406e27c4a0e62fc12b5e892"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 302676,
+          "vertices": 12546,
+          "triangles": 4182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "503fb1d333a4e2a85cfe50692c96a814c919b86bd406e27c4a0e62fc12b5e892"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 209184,
+          "vertices": 2638,
+          "triangles": 4182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ebbd880d5eaebbfe90c48dda0694dbd1dc819440c169c3c535f862845899669b"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 96716,
+          "vertices": 12546,
+          "triangles": 4182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5766bbc4a2146ea53ceeb3f60bb4e2e2ed5a3309a9127830b7b3340e2fc91e6a",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 92372,
+          "vertices": 12546,
+          "triangles": 4182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "a694a58015b2277d52c98bc64c3963e8545dc9c10ffbfcd75f44132cc5203749",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_merchant/wiki_sa_0_a_d_ptol_ship_merchant_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_ptol_ship_quinquereme",
+      "name": "0 A.D. ptol ship quinquereme",
+      "name_ko": "0 A.D. ptol ship quinquereme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship quinquereme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/0_A.D._ptol_ship_quinquereme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 4318,
+        "triangles": 6688,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.372,
+            0,
+            -0.2899
+          ],
+          "max": [
+            0.372,
+            1.65,
+            0.2899
+          ],
+          "size": [
+            0.744,
+            1.65,
+            0.5799
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 334,484 B (6,688 tris) -> WEB 151,436 B (6,688 tris, meshopt) / VR 158,280 B (6,688 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "21c7ca26492b1adaa2cada46d111a8d7220149618a3ca7dd96aef7601ee9e764",
+      "downloaded_at": "2026-12-25T04:09:37Z",
+      "verified_at": "2026-12-25T04:09:37Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13644,
+          "vertices": 616,
+          "triangles": 790,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5609aeccc0edd52fffe611cb27a72a595b2490a96424c6d850b2dfa3f36766e5",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 483108,
+          "vertices": 20064,
+          "triangles": 6688,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2e3d1bc825398f70ee607aec6eefadc231ec4e67e27e7288929e504d4f3b2d99"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 483108,
+          "vertices": 20064,
+          "triangles": 6688,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2e3d1bc825398f70ee607aec6eefadc231ec4e67e27e7288929e504d4f3b2d99"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 334484,
+          "vertices": 4318,
+          "triangles": 6688,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "21c7ca26492b1adaa2cada46d111a8d7220149618a3ca7dd96aef7601ee9e764"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 158280,
+          "vertices": 20064,
+          "triangles": 6688,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "957d1d4852d0e3e6ddff4801bd88e1ff3531aae87dfea8463b79bb3cd2f11d3c",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 151436,
+          "vertices": 20064,
+          "triangles": 6688,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5c429f4ca3de2e8b96a87df0b8f2a1c20a6349b70d1942ef87f66c75b91210b6",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_ptol_ship_trireme",
+      "name": "0 A.D. ptol ship trireme",
+      "name_ko": "0 A.D. ptol ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/0_A.D._ptol_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3942,
+        "triangles": 5350,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3988,
+            0,
+            -0.3523
+          ],
+          "max": [
+            0.3988,
+            1.65,
+            0.3523
+          ],
+          "size": [
+            0.7975,
+            1.65,
+            0.7047
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 267,584 B (5,350 tris) -> WEB 120,480 B (5,350 tris, meshopt) / VR 125,988 B (5,350 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "82f09441c697337e508ecb3a26d133d4d2354e4a1a516266cd25aef567cc490f",
+      "downloaded_at": "2026-12-25T04:09:43Z",
+      "verified_at": "2026-12-25T04:09:43Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 15588,
+          "vertices": 791,
+          "triangles": 753,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "1ab98dadf122f886213acdba96a57c60c2b5c18e272bf46b42a5dce8fb2e0ffb",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 386820,
+          "vertices": 16050,
+          "triangles": 5350,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ff419cf1d022e280a0ba27a14a52332fa0d5c0a3745ba57c217b6dd9ecd9ca72"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 386820,
+          "vertices": 16050,
+          "triangles": 5350,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ff419cf1d022e280a0ba27a14a52332fa0d5c0a3745ba57c217b6dd9ecd9ca72"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 267584,
+          "vertices": 3942,
+          "triangles": 5350,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "82f09441c697337e508ecb3a26d133d4d2354e4a1a516266cd25aef567cc490f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 125988,
+          "vertices": 16050,
+          "triangles": 5350,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "b2be11b279d326cefc0665c104abbf40f3f3157b44807a36f83004b75c677628",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 120480,
+          "vertices": 16050,
+          "triangles": 5350,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "df35030d1feb46b2ce2a71f9cad0735d448a269969429de9c2ace7ac9c1cc93c",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_ptol_tower_bolt",
       "name": "0 A.D. ptol tower bolt",
       "name_ko": "0 A.D. ptol tower bolt (Wikimedia CC BY-SA 역사 건축물)",
@@ -1644,6 +4194,306 @@
           "checksum": "936605a4df45a5ba34faf27a3c58c91d012fce1869a06bc3f5e3e8a020d692b5",
           "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_rome_ship_bireme",
+      "name": "0 A.D. rome ship bireme",
+      "name_ko": "0 A.D. rome ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. rome ship bireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/0_A.D._rome_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. rome ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. rome ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 4615,
+        "triangles": 6701,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1443,
+            0,
+            -0.2299
+          ],
+          "max": [
+            0.1443,
+            1.65,
+            0.2299
+          ],
+          "size": [
+            0.2885,
+            1.65,
+            0.4599
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 335,134 B (6,701 tris) -> WEB 127,864 B (6,701 tris, meshopt) / VR 134,768 B (6,701 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ed25ba8a24b944e7187adf42df395835b1f0fd9819ee907028fcbb77c52a225e",
+      "downloaded_at": "2026-12-25T04:10:58Z",
+      "verified_at": "2026-12-25T04:10:58Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13412,
+          "vertices": 593,
+          "triangles": 800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ec1d21003a16814feca61a7a9a960ab7d8042ab88cf4304f45f86d7b2ea4f802",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 484032,
+          "vertices": 20103,
+          "triangles": 6701,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "bc06fa552f62fb36da5473361cc5cf9501c328ce1ed412fce6cf014c34a31578"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 484032,
+          "vertices": 20103,
+          "triangles": 6701,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "bc06fa552f62fb36da5473361cc5cf9501c328ce1ed412fce6cf014c34a31578"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 335134,
+          "vertices": 4615,
+          "triangles": 6701,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ed25ba8a24b944e7187adf42df395835b1f0fd9819ee907028fcbb77c52a225e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 134768,
+          "vertices": 20103,
+          "triangles": 6701,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "11a4c9cb78c3c6a04bc200836bdcfb5b522c5e78bfa52eb1e96549657a4d8292",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 127864,
+          "vertices": 20103,
+          "triangles": 6701,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ad03ec5f612fc55af7df76eb601465fea956f15bf57475ec60912fd00d8773d0",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_bireme/wiki_sa_0_a_d_rome_ship_bireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_rome_ship_quinquereme",
+      "name": "0 A.D. rome ship quinquereme",
+      "name_ko": "0 A.D. rome ship quinquereme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. rome ship quinquereme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_quinquereme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/0_A.D._rome_ship_quinquereme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. rome ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. rome ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 4401,
+        "triangles": 6698,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.136,
+            0,
+            -0.192
+          ],
+          "max": [
+            0.136,
+            1.65,
+            0.192
+          ],
+          "size": [
+            0.272,
+            1.65,
+            0.3839
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 334,984 B (6,698 tris) -> WEB 126,068 B (6,698 tris, meshopt) / VR 132,968 B (6,698 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "f796f57b109698b42d15cf1355f7e82fee5613a27d39f82024665ba798ac789f",
+      "downloaded_at": "2026-12-25T04:12:51Z",
+      "verified_at": "2026-12-25T04:12:51Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 12488,
+          "vertices": 516,
+          "triangles": 797,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d810ea476ecc40a1d62c4db13772d74c68c4f9b173c5b61613f908c12b4141ac",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 483828,
+          "vertices": 20094,
+          "triangles": 6698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "de89d9b95ea3838762611d17d17885236904b964dc080c7222948b4db23b17ab"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 483828,
+          "vertices": 20094,
+          "triangles": 6698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "de89d9b95ea3838762611d17d17885236904b964dc080c7222948b4db23b17ab"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 334984,
+          "vertices": 4401,
+          "triangles": 6698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "f796f57b109698b42d15cf1355f7e82fee5613a27d39f82024665ba798ac789f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 132968,
+          "vertices": 20094,
+          "triangles": 6698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "abdc925f73dafd894be676bf82036d970d2dc6a82c9164c254a10c1351511539",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 126068,
+          "vertices": 20094,
+          "triangles": 6698,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d062cba82591cd2c980a7a8c268412aed3c685f41cf2bd3453a54ec843cf6c55",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_web.glb"
         }
       }
     },
@@ -2698,6 +5548,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_bust_of_augustus_mahg_009164_high_po",
+      "name": "Bust of Augustus-MAHG 009164-High poly",
+      "name_ko": "Bust of Augustus-MAHG 009164-High poly (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "Wikimedia Commons 3D scan (Bust of Augustus-MAHG 009164-High poly)",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Bust of Augustus-MAHG 009164-High poly).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Rama",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Augustus-MAHG_009164-High_poly.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bust_of_Augustus-MAHG_009164-High_poly.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0 FR",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+      "copyright_notice": "'Bust of Augustus-MAHG 009164-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Bust_of_Augustus-MAHG_009164-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "Bust of Augustus (MAHG 009164) by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45008,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3493,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.3493,
+            0.7888,
+            0.825
+          ],
+          "size": [
+            0.6987,
+            0.7888,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,981,784 B (90,000 tris) -> WEB 2,065,216 B (90,000 tris, meshopt) / VR 2,153,804 B (89,926 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ed84ac5636b74d52c7f0671578606f7c7b28d13d7697e0ec5413aac23e630463",
+      "downloaded_at": "2026-12-25T04:04:42Z",
+      "verified_at": "2026-12-25T04:04:42Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22664,
+          "vertices": 907,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fc0caa197d188e5b59aa60e1c0b0724ec7ee31ca8757433f30acca4492ceec79",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6f62bb04aeed9139c6aa59bc7cbee829edb561ec37bde806dfb5555f007d0fa8"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "6f62bb04aeed9139c6aa59bc7cbee829edb561ec37bde806dfb5555f007d0fa8"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 25981784,
+          "vertices": 45008,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ed84ac5636b74d52c7f0671578606f7c7b28d13d7697e0ec5413aac23e630463"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2153804,
+          "vertices": 269778,
+          "triangles": 89926,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "8fe8ea7e74c682a1cdac750364de8436605b0f8f6fb67a4cd67d823c3b385a4c",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2065216,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ea386a2ddb9b614980626b6dabbff1e02088550de3275ff89257e2bd7f7202a3",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi",
+      "name": "Bust of Marcus Aurelus-MAHG 19050-High poly-001",
+      "name_ko": "Bust of Marcus Aurelus-MAHG 19050-High poly-001 (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "Wikimedia Commons 3D scan (Bust of Marcus Aurelus-MAHG 19050-High poly-001)",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Bust of Marcus Aurelus-MAHG 19050-High poly-001).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Rama",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0 FR",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+      "copyright_notice": "'Bust of Marcus Aurelus-MAHG 19050-High poly-001' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "Bust of Marcus Aurelius (MAHG 19050) by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45084,
+        "triangles": 89999,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5651,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.5651,
+            0.5904,
+            0.825
+          ],
+          "size": [
+            1.1301,
+            0.5904,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,217,934 B (89,999 tris) -> WEB 2,061,652 B (89,999 tris, meshopt) / VR 2,149,700 B (89,903 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "140a4d5f72509815c936d9fc0333926bc3a8332ec0041e676420a10f9e026157",
+      "downloaded_at": "2026-12-25T04:05:01Z",
+      "verified_at": "2026-12-25T04:05:01Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 23132,
+          "vertices": 946,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "36631867789809302222671250657c92617478e6e4ac246ffead0babe67f0cf1",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6480964,
+          "vertices": 269997,
+          "triangles": 89999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fa2f60ed6b009708678f09c3ba8109d782be99b1a3450baf8280cfd8bc525b12"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6480964,
+          "vertices": 269997,
+          "triangles": 89999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fa2f60ed6b009708678f09c3ba8109d782be99b1a3450baf8280cfd8bc525b12"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 19217934,
+          "vertices": 45084,
+          "triangles": 89999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "140a4d5f72509815c936d9fc0333926bc3a8332ec0041e676420a10f9e026157"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2149700,
+          "vertices": 269709,
+          "triangles": 89903,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d16c4c91216811d4ce17d9e52bcf5950526cf9e848a77a73b14e966007c07abf",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2061652,
+          "vertices": 269997,
+          "triangles": 89999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e01ced9e01fbbd531824ab7baafa0e09be1c7d369839a0a9772bfa32ea0ef112",
+          "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_caluromys_derbianus_3d_scan_natural_",
       "name": "Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104",
       "name_ko": "Caluromys derbianus 3d scan Natural History Museum University of Pisa C 104 (Wikimedia CC BY-SA 자연사·고고학 표본)",
@@ -3598,6 +6748,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_icarus_sculpture_yiota_ioannidou",
+      "name": "Icarus sculpture (Yiota Ioannidou)",
+      "name_ko": "Icarus sculpture (Yiota Ioannidou) (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "A 3D model of Icarus sculpture (Yiota Ioannidou)",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Icarus sculpture (Yiota Ioannidou)).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "citizenmordecai",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Icarus_sculpture_%28Yiota_Ioannidou%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Icarus sculpture (Yiota Ioannidou)' by citizenmordecai (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Icarus sculpture (Yiota Ioannidou)' by citizenmordecai (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 44980,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5288,
+            0,
+            -0.6781
+          ],
+          "max": [
+            0.5288,
+            1.65,
+            0.6781
+          ],
+          "size": [
+            1.0576,
+            1.65,
+            1.3562
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,357,884 B (90,000 tris) -> WEB 2,281,956 B (90,000 tris, meshopt) / VR 2,371,776 B (89,972 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "00372f3bcd77cdcd7084b72bb16c8463f27c51e6a4b67dcbb43813023f94308e",
+      "downloaded_at": "2026-12-25T04:06:18Z",
+      "verified_at": "2026-12-25T04:06:18Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22456,
+          "vertices": 890,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "32d175a39f77871639e8901396bc97956695969448d438852c44811666afdf31",
+          "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481032,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e0472887e7f480b6cf145a32fd1a2dbd8b711e411160f3abf76a2d131cfd74a4"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481032,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e0472887e7f480b6cf145a32fd1a2dbd8b711e411160f3abf76a2d131cfd74a4"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 7357884,
+          "vertices": 44980,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "00372f3bcd77cdcd7084b72bb16c8463f27c51e6a4b67dcbb43813023f94308e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2371776,
+          "vertices": 269907,
+          "triangles": 89972,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "12957ccdea4532f72bc0a6f64062651ee01d6327e78b2c1cfc2cb43b9745f17b",
+          "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2281956,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "beb10e4224ef754b46c23471676c8f7a62a9cb68a73a93da36f255a23386eb2b",
+          "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_laurana",
+      "name": "Laurana",
+      "name_ko": "Laurana (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "Woman by Francesco Laurana (ca. 1472). 3D scan of a cast from original in Berliner museum.\nIt is a 3D scan of a cast, it portraits the bust of a woman after marble original by Francesco Laurana. The sitter has been tentatively identified as Ippolita Maria Sforza, the wife of King Alfonso II of Naples, but this theory i",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Laurana).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "ALoopingIcon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laurana.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Laurana.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Laurana' by ALoopingIcon (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Laurana.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Laurana' by ALoopingIcon (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Laurana.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 50192,
+        "triangles": 99868,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.7687,
+            0,
+            -0.4268
+          ],
+          "max": [
+            0.7687,
+            1.65,
+            0.4268
+          ],
+          "size": [
+            1.5374,
+            1.65,
+            0.8536
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,993,484 B (99,868 tris) -> WEB 2,437,628 B (99,846 tris, meshopt) / VR 2,437,452 B (99,846 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "607d09913adf730fc59c815ad4b38047a87b81148a8c16da8a5fec82a8485bce",
+      "downloaded_at": "2026-12-25T04:06:27Z",
+      "verified_at": "2026-12-25T04:06:27Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_laurana/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_laurana/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 25884,
+          "vertices": 1038,
+          "triangles": 1997,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "aa0bdfc58a96ab9abc9d90e13d2652f4976c964768d1567944ba575d997e0bc3",
+          "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 7191980,
+          "vertices": 299604,
+          "triangles": 99868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "505d160dcb020e7955cdf5871b44d82a2ce572962ab277cb6df78520211ce36d"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 7191980,
+          "vertices": 299604,
+          "triangles": 99868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "505d160dcb020e7955cdf5871b44d82a2ce572962ab277cb6df78520211ce36d"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 4993484,
+          "vertices": 50192,
+          "triangles": 99868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "607d09913adf730fc59c815ad4b38047a87b81148a8c16da8a5fec82a8485bce"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2437452,
+          "vertices": 299538,
+          "triangles": 99846,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ae21bd6b8f1404389125695fd667dcb513516b01022ff0b8d5784b38ccc1726d",
+          "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2437628,
+          "vertices": 299538,
+          "triangles": 99846,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e2b3e924f6cc957c66192fd11974ee394ad17de6430298a9f4ad48adee0ad27c",
+          "repo_file": "assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_laurana/wiki_sa_laurana_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_notamacropus_agilis_skull_3d_scan_na",
       "name": "Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252",
       "name_ko": "Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Wikimedia CC BY-SA 자연사·고고학 표본)",
@@ -3898,6 +7348,156 @@
       }
     },
     {
+      "asset_id": "wiki_sa_ourspompom_3d",
+      "name": "OursPompom 3D",
+      "name_ko": "OursPompom 3D (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "Ours de Pompom en 3D, scanné avec téléphone portable à Dijon",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (OursPompom 3D).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "CrlNvl",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/OursPompom_3D.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'OursPompom 3D' by CrlNvl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'OursPompom 3D' by CrlNvl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45504,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3584,
+            0,
+            -0.5913
+          ],
+          "max": [
+            0.3584,
+            1.65,
+            0.5913
+          ],
+          "size": [
+            0.7168,
+            1.65,
+            1.1826
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,504,330 B (90,000 tris) -> WEB 2,117,568 B (90,000 tris, meshopt) / VR 2,205,872 B (89,957 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "288ac25f86e9805a9d0b3dd1d05a82cbe49f53ca6db5ced11baee974b92ac6fc",
+      "downloaded_at": "2026-12-25T04:06:52Z",
+      "verified_at": "2026-12-25T04:06:52Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_ourspompom_3d/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_ourspompom_3d/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 26044,
+          "vertices": 1190,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4c00de113a89410df95189bbc2923b82d40db9fed14a688814a57f13dacff8c6",
+          "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4c708b15301bb8bd69a1d57100c9e8fe088ddf21dd5867b8cfcce2787e107f7c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4c708b15301bb8bd69a1d57100c9e8fe088ddf21dd5867b8cfcce2787e107f7c"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 27504330,
+          "vertices": 45504,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "288ac25f86e9805a9d0b3dd1d05a82cbe49f53ca6db5ced11baee974b92ac6fc"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2205872,
+          "vertices": 269696,
+          "triangles": 89957,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ec7b620f5f4e69f2a7cf724b1c2adf7a74bd914b6a2fdaa6fbc46682888f55b7",
+          "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2117568,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "a250358b93dd2b1aebd8caad7fd51e9512efd286bdeea5c1f1c4c60f2ae40099",
+          "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt",
       "name": "Reconstrução facial - crânio - Cáceres-MT",
       "name_ko": "Reconstrução facial - crânio - Cáceres-MT (Wikimedia CC BY-SA 자연사·고고학 표본)",
@@ -4044,6 +7644,156 @@
           "checksum": "dd63cfe6d95ef7dd98251b7abe07b801f0c072dff62f8b24cce475a23a79b028",
           "repo_file": "assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt/wiki_sa_reconstru_o_facial_cr_nio_c_ceres_mt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_scan_the_world_venus_de_milo",
+      "name": "Scan the World - Venus de Milo",
+      "name_ko": "Scan the World - Venus de Milo (Wikimedia CC BY-SA 박물관 조각상)",
+      "description": "3D scan of the Venus de Milo in the Louvre, Paris, France.\nFull archival information can be found on Scan the World.This object is part of \"Scan The World\". Scan the World is a non-profit initiative introduced by MyMiniFactory, through which we are creating a digital archive of fully 3D printable sculptures, artworks a",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Scan the World - Venus de Milo).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Scan the World",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Scan_the_World_-_Venus_de_Milo.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Scan the World - Venus de Milo' by Scan the World (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Scan the World - Venus de Milo' by Scan the World (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 44952,
+        "triangles": 89998,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2722,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.2722,
+            0.4973,
+            0.825
+          ],
+          "size": [
+            0.5445,
+            0.4973,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,363,784 B (89,998 tris) -> WEB 2,288,788 B (89,998 tris, meshopt) / VR 2,378,888 B (89,996 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4d00074ced679caf85e7539687626afa0410e17a9995188239ca820041fa13e8",
+      "downloaded_at": "2026-12-25T04:07:11Z",
+      "verified_at": "2026-12-25T04:07:11Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "박물관 조각상"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22568,
+          "vertices": 899,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "1fea646acbc93bdac49b633f2b783619897590d150f42183c3d44175de587a13",
+          "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6480896,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "888ba036bdd03067c397f0cea5ee86de9b30150ef89946d07d2fe41b42f8263c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6480896,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "888ba036bdd03067c397f0cea5ee86de9b30150ef89946d07d2fe41b42f8263c"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 30363784,
+          "vertices": 44952,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "4d00074ced679caf85e7539687626afa0410e17a9995188239ca820041fa13e8"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2378888,
+          "vertices": 269985,
+          "triangles": 89996,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ace2ba0ba6962c4134f56633f485d3c9b4fe9bc2976c2bf6412ee46716245722",
+          "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2288788,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6bb123a38712660c00711b4f512bab7b46e74e007bc47308c9f2f0a2e8ac0296",
+          "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb"
         }
       }
     },

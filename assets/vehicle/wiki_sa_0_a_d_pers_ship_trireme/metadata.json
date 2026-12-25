@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_pers_ship_trireme",
+  "name": "0 A.D. pers ship trireme",
+  "name_ko": "0 A.D. pers ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. pers ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/0_A.D._pers_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. pers ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. pers ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2760,
+    "triangles": 3664,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1167,
+        0,
+        -0.1885
+      ],
+      "max": [
+        0.1167,
+        1.65,
+        0.1885
+      ],
+      "size": [
+        0.2334,
+        1.65,
+        0.377
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 183,284 B (3,664 tris) -> WEB 66,684 B (3,664 tris, meshopt) / VR 70,552 B (3,664 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e0ed20000f12d9b6ac2d37eff12d79bc5ded4a5538b860dcd203af7ac0c127a0",
+  "downloaded_at": "2026-12-25T04:07:57Z",
+  "verified_at": "2026-12-25T04:07:57Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14404,
+      "vertices": 674,
+      "triangles": 799,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c75245ba63e177dce17a1977481f276cbb4366fd42d2b5d03f5efc1184e0802",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 265392,
+      "vertices": 10992,
+      "triangles": 3664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5eca257d20601533783be2da321713e90612f2a731a0d432c2ddf2a3ea75cbe6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 265392,
+      "vertices": 10992,
+      "triangles": 3664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5eca257d20601533783be2da321713e90612f2a731a0d432c2ddf2a3ea75cbe6"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 183284,
+      "vertices": 2760,
+      "triangles": 3664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e0ed20000f12d9b6ac2d37eff12d79bc5ded4a5538b860dcd203af7ac0c127a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 70552,
+      "vertices": 10992,
+      "triangles": 3664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7bb53d5419d5413dc526b203cd2fe0f3436e1133b4d3a059f184b57195b5cae3",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 66684,
+      "vertices": 10992,
+      "triangles": 3664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e7eeb1fccbf6bdcbe887e9f920612b81dcdd56ded4949ba3b12c43403ea107e",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_pers_ship_trireme/wiki_sa_0_a_d_pers_ship_trireme_web.glb"
+    }
+  }
+}

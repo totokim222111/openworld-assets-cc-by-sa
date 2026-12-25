@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_ourspompom_3d",
+  "name": "OursPompom 3D",
+  "name_ko": "OursPompom 3D (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "Ours de Pompom en 3D, scanné avec téléphone portable à Dijon",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (OursPompom 3D).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "CrlNvl",
+  "source_url": "https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/OursPompom_3D.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'OursPompom 3D' by CrlNvl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'OursPompom 3D' by CrlNvl (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:OursPompom_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45504,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3584,
+        0,
+        -0.5913
+      ],
+      "max": [
+        0.3584,
+        1.65,
+        0.5913
+      ],
+      "size": [
+        0.7168,
+        1.65,
+        1.1826
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,504,330 B (90,000 tris) -> WEB 2,117,568 B (90,000 tris, meshopt) / VR 2,205,872 B (89,957 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "288ac25f86e9805a9d0b3dd1d05a82cbe49f53ca6db5ced11baee974b92ac6fc",
+  "downloaded_at": "2026-12-25T04:06:52Z",
+  "verified_at": "2026-12-25T04:06:52Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_ourspompom_3d/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_ourspompom_3d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26044,
+      "vertices": 1190,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c00de113a89410df95189bbc2923b82d40db9fed14a688814a57f13dacff8c6",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c708b15301bb8bd69a1d57100c9e8fe088ddf21dd5867b8cfcce2787e107f7c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c708b15301bb8bd69a1d57100c9e8fe088ddf21dd5867b8cfcce2787e107f7c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 27504330,
+      "vertices": 45504,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "288ac25f86e9805a9d0b3dd1d05a82cbe49f53ca6db5ced11baee974b92ac6fc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2205872,
+      "vertices": 269696,
+      "triangles": 89957,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ec7b620f5f4e69f2a7cf724b1c2adf7a74bd914b6a2fdaa6fbc46682888f55b7",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2117568,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a250358b93dd2b1aebd8caad7fd51e9512efd286bdeea5c1f1c4c60f2ae40099",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb"
+    }
+  }
+}

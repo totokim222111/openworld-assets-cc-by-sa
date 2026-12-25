@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_bust_of_augustus_mahg_009164_high_po",
+  "name": "Bust of Augustus-MAHG 009164-High poly",
+  "name_ko": "Bust of Augustus-MAHG 009164-High poly (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "Wikimedia Commons 3D scan (Bust of Augustus-MAHG 009164-High poly)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Bust of Augustus-MAHG 009164-High poly).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Augustus-MAHG_009164-High_poly.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bust_of_Augustus-MAHG_009164-High_poly.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0 FR",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+  "copyright_notice": "'Bust of Augustus-MAHG 009164-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Bust_of_Augustus-MAHG_009164-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "Bust of Augustus (MAHG 009164) by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45008,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3493,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3493,
+        0.7888,
+        0.825
+      ],
+      "size": [
+        0.6987,
+        0.7888,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,981,784 B (90,000 tris) -> WEB 2,065,216 B (90,000 tris, meshopt) / VR 2,153,804 B (89,926 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed84ac5636b74d52c7f0671578606f7c7b28d13d7697e0ec5413aac23e630463",
+  "downloaded_at": "2026-12-25T04:04:42Z",
+  "verified_at": "2026-12-25T04:04:42Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22664,
+      "vertices": 907,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc0caa197d188e5b59aa60e1c0b0724ec7ee31ca8757433f30acca4492ceec79",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f62bb04aeed9139c6aa59bc7cbee829edb561ec37bde806dfb5555f007d0fa8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f62bb04aeed9139c6aa59bc7cbee829edb561ec37bde806dfb5555f007d0fa8"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 25981784,
+      "vertices": 45008,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ed84ac5636b74d52c7f0671578606f7c7b28d13d7697e0ec5413aac23e630463"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2153804,
+      "vertices": 269778,
+      "triangles": 89926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8fe8ea7e74c682a1cdac750364de8436605b0f8f6fb67a4cd67d823c3b385a4c",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2065216,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ea386a2ddb9b614980626b6dabbff1e02088550de3275ff89257e2bd7f7202a3",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_augustus_mahg_009164_high_po/wiki_sa_bust_of_augustus_mahg_009164_high_po_web.glb"
+    }
+  }
+}

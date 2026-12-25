@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_athen_ship_trireme",
+  "name": "0 A.D. athen ship trireme",
+  "name_ko": "0 A.D. athen ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A trireme of Athenians from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. athen ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/0_A.D._athen_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 5191,
+    "triangles": 6864,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1258,
+        0,
+        -0.1942
+      ],
+      "max": [
+        0.1258,
+        1.65,
+        0.1942
+      ],
+      "size": [
+        0.2516,
+        1.65,
+        0.3884
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 343,284 B (6,864 tris) -> WEB 134,648 B (6,864 tris, meshopt) / VR 141,716 B (6,864 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a7db7b9b59bea7ecc7227b93d466177016ba4f9ffdf32e1680e2a8968f59d064",
+  "downloaded_at": "2026-12-25T04:07:24Z",
+  "verified_at": "2026-12-25T04:07:24Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15008,
+      "vertices": 764,
+      "triangles": 720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3928d6dbde45df8d828c6845d2f42d2a7c48e019753ef080390b15b3bee2fe9",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 495796,
+      "vertices": 20592,
+      "triangles": 6864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d26218d7f6f6e39ca58dec254d1ae915c6c8cce43e2fa12523c57b8df0632715"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 495796,
+      "vertices": 20592,
+      "triangles": 6864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d26218d7f6f6e39ca58dec254d1ae915c6c8cce43e2fa12523c57b8df0632715"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 343284,
+      "vertices": 5191,
+      "triangles": 6864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a7db7b9b59bea7ecc7227b93d466177016ba4f9ffdf32e1680e2a8968f59d064"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 141716,
+      "vertices": 20592,
+      "triangles": 6864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50e0d355ded106d090632f070093e90449c4b3d90d073c041a2864eec0acf80c",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 134648,
+      "vertices": 20592,
+      "triangles": 6864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f16354529f25cd5dc3a185a1101c4a3aef235eb691cab65d744b270fc4b32eb6",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_athen_ship_trireme/wiki_sa_0_a_d_athen_ship_trireme_web.glb"
+    }
+  }
+}

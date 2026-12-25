@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_mace_ship_trireme",
+  "name": "0 A.D. mace ship trireme",
+  "name_ko": "0 A.D. mace ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the Macedonian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. mace ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/0_A.D._mace_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2661,
+    "triangles": 3602,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1622,
+        0,
+        -0.2325
+      ],
+      "max": [
+        0.1622,
+        1.65,
+        0.2325
+      ],
+      "size": [
+        0.3243,
+        1.65,
+        0.4651
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 180,184 B (3,602 tris) -> WEB 72,248 B (3,602 tris, meshopt) / VR 76,004 B (3,602 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "25aa13f816c477ba8ee0397d7fe0d1acd0ff5e5f7efed9fd0555f9d074ab0f10",
+  "downloaded_at": "2026-12-25T04:07:50Z",
+  "verified_at": "2026-12-25T04:07:50Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14244,
+      "vertices": 665,
+      "triangles": 787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bd96e252069357b9f06087780786773bf40f85ae99ee2ec3249f8485557adee1",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 260948,
+      "vertices": 10806,
+      "triangles": 3602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51cc9d14ccbcf6d6567d933853f877491e07df63be59307fa54aab56ad899b20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 260948,
+      "vertices": 10806,
+      "triangles": 3602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51cc9d14ccbcf6d6567d933853f877491e07df63be59307fa54aab56ad899b20"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 180184,
+      "vertices": 2661,
+      "triangles": 3602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "25aa13f816c477ba8ee0397d7fe0d1acd0ff5e5f7efed9fd0555f9d074ab0f10"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 76004,
+      "vertices": 10806,
+      "triangles": 3602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a7e412d923dae878f5a405a3b3e5a021522e61890076aee75bfbaf5c461728ad",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 72248,
+      "vertices": 10806,
+      "triangles": 3602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a93b83bbad6aebc608fcd5b09db185bf7f1083bf8a57dd8da62d5381a8eade0",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb"
+    }
+  }
+}

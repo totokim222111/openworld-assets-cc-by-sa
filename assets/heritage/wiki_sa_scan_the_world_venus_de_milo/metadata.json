@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_scan_the_world_venus_de_milo",
+  "name": "Scan the World - Venus de Milo",
+  "name_ko": "Scan the World - Venus de Milo (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "3D scan of the Venus de Milo in the Louvre, Paris, France.\nFull archival information can be found on Scan the World.This object is part of \"Scan The World\". Scan the World is a non-profit initiative introduced by MyMiniFactory, through which we are creating a digital archive of fully 3D printable sculptures, artworks a",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Scan the World - Venus de Milo).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Scan the World",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Scan_the_World_-_Venus_de_Milo.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Scan the World - Venus de Milo' by Scan the World (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Scan the World - Venus de Milo' by Scan the World (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Scan_the_World_-_Venus_de_Milo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44952,
+    "triangles": 89998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2722,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2722,
+        0.4973,
+        0.825
+      ],
+      "size": [
+        0.5445,
+        0.4973,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,363,784 B (89,998 tris) -> WEB 2,288,788 B (89,998 tris, meshopt) / VR 2,378,888 B (89,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d00074ced679caf85e7539687626afa0410e17a9995188239ca820041fa13e8",
+  "downloaded_at": "2026-12-25T04:07:11Z",
+  "verified_at": "2026-12-25T04:07:11Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22568,
+      "vertices": 899,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1fea646acbc93bdac49b633f2b783619897590d150f42183c3d44175de587a13",
+      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "888ba036bdd03067c397f0cea5ee86de9b30150ef89946d07d2fe41b42f8263c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "888ba036bdd03067c397f0cea5ee86de9b30150ef89946d07d2fe41b42f8263c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 30363784,
+      "vertices": 44952,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4d00074ced679caf85e7539687626afa0410e17a9995188239ca820041fa13e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2378888,
+      "vertices": 269985,
+      "triangles": 89996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ace2ba0ba6962c4134f56633f485d3c9b4fe9bc2976c2bf6412ee46716245722",
+      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2288788,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bb123a38712660c00711b4f512bab7b46e74e007bc47308c9f2f0a2e8ac0296",
+      "repo_file": "assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_scan_the_world_venus_de_milo/wiki_sa_scan_the_world_venus_de_milo_web.glb"
+    }
+  }
+}

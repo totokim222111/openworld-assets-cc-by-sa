@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_ptol_ship_quinquereme",
+  "name": "0 A.D. ptol ship quinquereme",
+  "name_ko": "0 A.D. ptol ship quinquereme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship quinquereme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/0_A.D._ptol_ship_quinquereme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. ptol ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. ptol ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 4318,
+    "triangles": 6688,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.372,
+        0,
+        -0.2899
+      ],
+      "max": [
+        0.372,
+        1.65,
+        0.2899
+      ],
+      "size": [
+        0.744,
+        1.65,
+        0.5799
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 334,484 B (6,688 tris) -> WEB 151,436 B (6,688 tris, meshopt) / VR 158,280 B (6,688 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "21c7ca26492b1adaa2cada46d111a8d7220149618a3ca7dd96aef7601ee9e764",
+  "downloaded_at": "2026-12-25T04:09:37Z",
+  "verified_at": "2026-12-25T04:09:37Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13644,
+      "vertices": 616,
+      "triangles": 790,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5609aeccc0edd52fffe611cb27a72a595b2490a96424c6d850b2dfa3f36766e5",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 483108,
+      "vertices": 20064,
+      "triangles": 6688,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e3d1bc825398f70ee607aec6eefadc231ec4e67e27e7288929e504d4f3b2d99"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 483108,
+      "vertices": 20064,
+      "triangles": 6688,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e3d1bc825398f70ee607aec6eefadc231ec4e67e27e7288929e504d4f3b2d99"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 334484,
+      "vertices": 4318,
+      "triangles": 6688,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "21c7ca26492b1adaa2cada46d111a8d7220149618a3ca7dd96aef7601ee9e764"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 158280,
+      "vertices": 20064,
+      "triangles": 6688,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "957d1d4852d0e3e6ddff4801bd88e1ff3531aae87dfea8463b79bb3cd2f11d3c",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 151436,
+      "vertices": 20064,
+      "triangles": 6688,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5c429f4ca3de2e8b96a87df0b8f2a1c20a6349b70d1942ef87f66c75b91210b6",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb"
+    }
+  }
+}

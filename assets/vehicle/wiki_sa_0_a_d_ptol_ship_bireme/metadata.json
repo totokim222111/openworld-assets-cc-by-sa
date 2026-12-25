@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_ptol_ship_bireme",
+  "name": "0 A.D. ptol ship bireme",
+  "name_ko": "0 A.D. ptol ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. ptol ship bireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/0_A.D._ptol_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. ptol ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. ptol ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3599,
+    "triangles": 5602,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4098,
+        0,
+        -0.3923
+      ],
+      "max": [
+        0.4098,
+        1.65,
+        0.3923
+      ],
+      "size": [
+        0.8196,
+        1.65,
+        0.7846
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,184 B (5,602 tris) -> WEB 127,228 B (5,602 tris, meshopt) / VR 132,992 B (5,602 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9be008bb345cb2faf1166e8d41e50331098dd87da266c8778df275e2232d1bd4",
+  "downloaded_at": "2026-12-25T04:08:12Z",
+  "verified_at": "2026-12-25T04:08:12Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13464,
+      "vertices": 609,
+      "triangles": 764,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "164e0e1721606e6503bf5a52a55838aef928b5d6d7d51f4dfb89d41d2230532e",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 404956,
+      "vertices": 16806,
+      "triangles": 5602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0328b18d9cbdd5a37958fe24b9ec1a301d28c986ae006773bc08ae84b91d753c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 404956,
+      "vertices": 16806,
+      "triangles": 5602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0328b18d9cbdd5a37958fe24b9ec1a301d28c986ae006773bc08ae84b91d753c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 280184,
+      "vertices": 3599,
+      "triangles": 5602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9be008bb345cb2faf1166e8d41e50331098dd87da266c8778df275e2232d1bd4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 132992,
+      "vertices": 16806,
+      "triangles": 5602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6ff3b4551750fdcb9c2668dfb704a30544bc832a79591b443a696d26cee5ecee",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 127228,
+      "vertices": 16806,
+      "triangles": 5602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cedf47adc428cf4f3f490f12128fd6548e148ec585a0e4432dae995b25a1170f",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_bireme/wiki_sa_0_a_d_ptol_ship_bireme_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_han_ship_tower",
+  "name": "0 A.D. Han ship tower",
+  "name_ko": "0 A.D. Han ship tower (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A ship from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. Han ship tower).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/0_A.D._Han_ship_tower.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. Han ship tower' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. Han ship tower' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_tower.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1520,
+    "triangles": 1825,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3681,
+        0,
+        -0.7059
+      ],
+      "max": [
+        0.3681,
+        1.65,
+        0.7059
+      ],
+      "size": [
+        0.7361,
+        1.65,
+        1.4117
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 91,334 B (1,825 tris) -> WEB 34,484 B (1,825 tris, meshopt) / VR 36,468 B (1,825 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3164c018b65421298ef2626b51fcf4937da953113dcf6f7dcd7b1087e4bf373a",
+  "downloaded_at": "2026-12-25T04:07:18Z",
+  "verified_at": "2026-12-25T04:07:18Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17268,
+      "vertices": 913,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6a33cbf38c8bbfafe6311503e4f4b0091d9bab09f2ca8adf24e95e5c04f8615b",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 132972,
+      "vertices": 5475,
+      "triangles": 1825,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd1e2bdf2935bac62646d5bff8e63a19028acd8ad57eec30cd08070a54d6a26a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 132972,
+      "vertices": 5475,
+      "triangles": 1825,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd1e2bdf2935bac62646d5bff8e63a19028acd8ad57eec30cd08070a54d6a26a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 91334,
+      "vertices": 1520,
+      "triangles": 1825,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3164c018b65421298ef2626b51fcf4937da953113dcf6f7dcd7b1087e4bf373a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36468,
+      "vertices": 5475,
+      "triangles": 1825,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8bb5076df88750887720f14d4062d3ba59c05d91bd4b0e6ffcbb8502eb969d26",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 34484,
+      "vertices": 5475,
+      "triangles": 1825,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "da927455290c64bf75ddb11efdf7e89821ddf10baa6a6f03b73187539faee98d",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb"
+    }
+  }
+}

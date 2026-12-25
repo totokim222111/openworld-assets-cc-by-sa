@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_hele_ship_bireme",
+  "name": "0 A.D. hele ship bireme",
+  "name_ko": "0 A.D. hele ship bireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of a Greek civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. hele ship bireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/0_A.D._hele_ship_bireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. hele ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. hele ship bireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_bireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3192,
+    "triangles": 4998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1472,
+        0,
+        -0.2104
+      ],
+      "max": [
+        0.1472,
+        1.65,
+        0.2104
+      ],
+      "size": [
+        0.2943,
+        1.65,
+        0.4208
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 249,984 B (4,998 tris) -> WEB 102,440 B (4,998 tris, meshopt) / VR 107,600 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2eb5b6351f42e33b7c3f9aaf38e76459b0b414cedd3ea0bba1221f92423fc60f",
+  "downloaded_at": "2026-12-25T04:07:28Z",
+  "verified_at": "2026-12-25T04:07:28Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14312,
+      "vertices": 668,
+      "triangles": 793,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "65edf9b40d7e09d637db9ba31135697285814c1a909d5a9512e0f0df335d6054",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 361456,
+      "vertices": 14994,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d862e3b01891db6e7b6d348981b8feb3a017c89b10c465948057a6a94479cf44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 361456,
+      "vertices": 14994,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d862e3b01891db6e7b6d348981b8feb3a017c89b10c465948057a6a94479cf44"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 249984,
+      "vertices": 3192,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2eb5b6351f42e33b7c3f9aaf38e76459b0b414cedd3ea0bba1221f92423fc60f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 107600,
+      "vertices": 14994,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f3d7ee676038dd916ee0ba692c690c109004a44c868841190691195453bd7729",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102440,
+      "vertices": 14994,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50fc7b25dca39b1f2224959f70213c91a716e9a4dc177a69a8f807db652e7565",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_bireme/wiki_sa_0_a_d_hele_ship_bireme_web.glb"
+    }
+  }
+}

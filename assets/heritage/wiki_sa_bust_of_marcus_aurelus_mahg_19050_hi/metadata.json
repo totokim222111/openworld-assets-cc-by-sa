@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi",
+  "name": "Bust of Marcus Aurelus-MAHG 19050-High poly-001",
+  "name_ko": "Bust of Marcus Aurelus-MAHG 19050-High poly-001 (Wikimedia CC BY-SA 박물관 조각상)",
+  "description": "Wikimedia Commons 3D scan (Bust of Marcus Aurelus-MAHG 19050-High poly-001)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각상 3D 스캔 (Bust of Marcus Aurelus-MAHG 19050-High poly-001).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0 FR",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+  "copyright_notice": "'Bust of Marcus Aurelus-MAHG 19050-High poly-001' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Bust_of_Marcus_Aurelus-MAHG_19050-High_poly-001.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "Bust of Marcus Aurelius (MAHG 19050) by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45084,
+    "triangles": 89999,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5651,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5651,
+        0.5904,
+        0.825
+      ],
+      "size": [
+        1.1301,
+        0.5904,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,217,934 B (89,999 tris) -> WEB 2,061,652 B (89,999 tris, meshopt) / VR 2,149,700 B (89,903 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "140a4d5f72509815c936d9fc0333926bc3a8332ec0041e676420a10f9e026157",
+  "downloaded_at": "2026-12-25T04:05:01Z",
+  "verified_at": "2026-12-25T04:05:01Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23132,
+      "vertices": 946,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36631867789809302222671250657c92617478e6e4ac246ffead0babe67f0cf1",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa2f60ed6b009708678f09c3ba8109d782be99b1a3450baf8280cfd8bc525b12"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480964,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa2f60ed6b009708678f09c3ba8109d782be99b1a3450baf8280cfd8bc525b12"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19217934,
+      "vertices": 45084,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "140a4d5f72509815c936d9fc0333926bc3a8332ec0041e676420a10f9e026157"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2149700,
+      "vertices": 269709,
+      "triangles": 89903,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d16c4c91216811d4ce17d9e52bcf5950526cf9e848a77a73b14e966007c07abf",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2061652,
+      "vertices": 269997,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e01ced9e01fbbd531824ab7baafa0e09be1c7d369839a0a9772bfa32ea0ef112",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb"
+    }
+  }
+}
