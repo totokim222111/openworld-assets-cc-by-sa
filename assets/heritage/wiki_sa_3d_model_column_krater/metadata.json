@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_3d_model_column_krater",
+  "name": "3D Model Column Krater",
+  "name_ko": "3D Model Column Krater (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "3D Model (printer friendly) of a Greek Column Krater. A column krater was vessel used for the dilution of wine with water in Ancient Greece (e.g. during a symposium). It is characterized by handles in the shape of columns.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (3D Model Column Krater).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Noedlh",
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/3D_Model_Column_Krater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 16937,
+    "triangles": 33886,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7578
+      ],
+      "max": [
+        0.825,
+        1.2403,
+        0.7578
+      ],
+      "size": [
+        1.65,
+        1.2403,
+        1.5155
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,694,384 B (33,886 tris) -> WEB 808,552 B (33,886 tris, meshopt) / VR 842,600 B (33,886 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "857f6281b1e93400461e3c0f19bc5a0a323928a0940dcd45f9dae54432ea391f",
+  "downloaded_at": "2026-12-25T09:54:00Z",
+  "verified_at": "2026-12-25T09:54:00Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_3d_model_column_krater/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_3d_model_column_krater/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19144,
+      "vertices": 744,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "835ba744c624f212f316c8fae155e0da0b0157d5bc7dcc99484d95b55d163509",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2441056,
+      "vertices": 101658,
+      "triangles": 33886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "702ce4900ff68f22ba4aa65dca658c50d67e107268b9eb422b765c6136b81fce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2441056,
+      "vertices": 101658,
+      "triangles": 33886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "702ce4900ff68f22ba4aa65dca658c50d67e107268b9eb422b765c6136b81fce"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1694384,
+      "vertices": 16937,
+      "triangles": 33886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "857f6281b1e93400461e3c0f19bc5a0a323928a0940dcd45f9dae54432ea391f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 842600,
+      "vertices": 101658,
+      "triangles": 33886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2b8a3d844070ae7a0e7ac86a2f395efac345370c88aa646aaf516d9c63a89540",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 808552,
+      "vertices": 101658,
+      "triangles": 33886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "69dfada725f394963981b82c043c84812855c93f5c322a9116fc10da6afdf22a",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb"
+    }
+  }
+}

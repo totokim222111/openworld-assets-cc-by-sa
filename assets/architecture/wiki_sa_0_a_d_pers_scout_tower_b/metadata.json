@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_pers_scout_tower_b",
+  "name": "0 A.D. pers scout tower b",
+  "name_ko": "0 A.D. pers scout tower b (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. pers scout tower b).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/0_A.D._pers_scout_tower_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. pers scout tower b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. pers scout tower b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 783,
+    "triangles": 1172,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1977,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.1977,
+        0.3587,
+        0.825
+      ],
+      "size": [
+        0.3954,
+        0.3587,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 58,684 B (1,172 tris) -> WEB 24,720 B (1,172 tris, meshopt) / VR 26,052 B (1,172 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb5e14bc2adc87d8befecb868b32bd72951d56121aabad0bf80166abb5235ef6",
+  "downloaded_at": "2026-12-25T09:53:46Z",
+  "verified_at": "2026-12-25T09:53:46Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17932,
+      "vertices": 783,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a8481c8cfebffceabc6a0d0889591d5bcf4daab2da3236ceb3ecf8393354a29e",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 85948,
+      "vertices": 3516,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa81ab6ca40662a5746455befe146878d33fe74971e8939cb023b7423f56eef0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 85948,
+      "vertices": 3516,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa81ab6ca40662a5746455befe146878d33fe74971e8939cb023b7423f56eef0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 58684,
+      "vertices": 783,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cb5e14bc2adc87d8befecb868b32bd72951d56121aabad0bf80166abb5235ef6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 26052,
+      "vertices": 3516,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dcc7f30a049c7938c84f2ae657b6c7e80a6c73d2f9c74f54f9f5be535bf1daef",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24720,
+      "vertices": 3516,
+      "triangles": 1172,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48f380bafa2a7809d5b7f8cb148e04c4be5b02276a7bda318dd7ef66504c09ac",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb"
+    }
+  }
+}

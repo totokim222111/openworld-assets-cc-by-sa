@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-25T06:25:40Z
+# Generated: 2026-12-25T11:38:42Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -100,6 +100,18 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl
   Credit   : '0 A.D. hele ship trireme b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._hele_ship_trireme_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_iber_tower_1] 0 A.D. iber tower 1 (0 A.D. iber tower 1 (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl
+  Credit   : '0 A.D. iber tower 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_iber_tower_2] 0 A.D. iber tower 2 (0 A.D. iber tower 2 (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_2.stl
+  Credit   : '0 A.D. iber tower 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_kart_ship_bireme] 0 A.D. kart ship bireme (0 A.D. kart ship bireme (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -118,6 +130,12 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl
   Credit   : '0 A.D. kart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_kart_tower_artillery] 0 A.D. kart tower artillery (0 A.D. kart tower artillery (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_artillery.stl
+  Credit   : '0 A.D. kart tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_kart_tower_bolt] 0 A.D. kart tower bolt (0 A.D. kart tower bolt (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -129,6 +147,24 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl
   Credit   : '0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_tower_double_a] 0 A.D. maur tower double a (0 A.D. maur tower double a (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_tower_double_a.stl
+  Credit   : '0 A.D. maur tower double a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_tower_double_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_pers_scout_tower_a] 0 A.D. pers scout tower a (0 A.D. pers scout tower a (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_a.stl
+  Credit   : '0 A.D. pers scout tower a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_pers_scout_tower_b] 0 A.D. pers scout tower b (0 A.D. pers scout tower b (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl
+  Credit   : '0 A.D. pers scout tower b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_pers_ship_bireme] 0 A.D. pers ship bireme (0 A.D. pers ship bireme (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -166,11 +202,29 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl
   Credit   : '0 A.D. ptol ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_ptol_tower_artillery] 0 A.D. ptol tower artillery (0 A.D. ptol tower artillery (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery.stl
+  Credit   : '0 A.D. ptol tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_tower_artillery_complete] 0 A.D. ptol tower artillery complete (0 A.D. ptol tower artillery complete (Wikimedia CC BY-SA 역사 건축물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl
+  Credit   : '0 A.D. ptol tower artillery complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_ptol_tower_bolt] 0 A.D. ptol tower bolt (0 A.D. ptol tower bolt (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_bolt.stl
   Credit   : '0 A.D. ptol tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_rome_arch] 0 A.D. rome arch (0 A.D. rome arch (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_arch.stl
+  Credit   : '0 A.D. rome arch' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_arch.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_rome_ship_bireme] 0 A.D. rome ship bireme (0 A.D. rome ship bireme (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -183,6 +237,12 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_quinquereme.stl
   Credit   : '0 A.D. rome ship quinquereme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_quinquereme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_rome_ship_trireme] 0 A.D. rome ship trireme (0 A.D. rome ship trireme (Wikimedia CC BY-SA 교통·구조물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl
+  Credit   : '0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_rome_tower_artillery] 0 A.D. rome tower artillery (0 A.D. rome tower artillery (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -202,11 +262,47 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl
   Credit   : '0 A.D. sele tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_sele_wonder_reliefs] 0 A.D. sele wonder reliefs (0 A.D. sele wonder reliefs (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl
+  Credit   : '0 A.D. sele wonder reliefs' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_spart_ship_trireme] 0 A.D. spart ship trireme (0 A.D. spart ship trireme (Wikimedia CC BY-SA 교통·구조물))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl
+  Credit   : '0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_spart_tower_bolt] 0 A.D. spart tower bolt (0 A.D. spart tower bolt (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl
   Credit   : '0 A.D. spart tower bolt' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_tower_bolt.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_3d_model_column_krater] 3D Model Column Krater (3D Model Column Krater (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: Noedlh
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl
+  Credit   : '3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_3dpx_003169_baby_cranium_nevitdilmen] 3DPX-003169 Baby cranium NevitDilmen (3DPX-003169 Baby cranium NevitDilmen (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Nevit Dilmen (talk)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl
+  Credit   : '3DPX-003169 Baby cranium NevitDilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_a11_cube_002] A11-Cube 002 (A11-Cube 002 (Wikimedia CC BY-SA 교통·구조물))
+  Provider : Wikimedia Commons 3D Archive | Author: Guilherme Razgriz
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl
+  Credit   : 'A11-Cube 002' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_ailurops_ursinus_3d_scan_natural_his] Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254 (Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Patrizia17
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl
+  Credit   : 'Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_alc_zar_de_segovia] Alcázar de Segovia (Alcázar de Segovia (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Alcázar de Segovia
@@ -220,11 +316,29 @@
   Source   : https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl
   Credit   : 'AtlasBone 3D' by Jlabanimation (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:AtlasBone_3D.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
+[wiki_sa_base_of_the_verlaine_monument_rodo_m] Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly (Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: Rama
+  License  : CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en)
+  Source   : https://commons.wikimedia.org/wiki/File:Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl
+  Credit   : Base of the Verlaine monument by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).
+
 [wiki_sa_bodyparts3d_skull] BodyParts3D Skull (BodyParts3D Skull (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: Database Center for Life Science (DBCLS)[1].
   License  : CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)
   Source   : https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl
   Credit   : 'BodyParts3D Skull' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Skull.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_bodyparts3d_vertebral_column] BodyParts3D Vertebral column (BodyParts3D Vertebral column (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: Database Center for Life Science (DBCLS)
+  License  : CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)
+  Source   : https://commons.wikimedia.org/wiki/File:BodyParts3D_Vertebral_column.stl
+  Credit   : BodyParts3D Vertebral Column by Database Center for Life Science (DBCLS) via Wikimedia Commons, licensed under CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).
+
+[wiki_sa_brazilian_battleship_riachuelo_1914_] Brazilian battleship Riachuelo (1914) - Project 781 3D model (Brazilian battleship Riachuelo (1914) - Project 781 3D model (Wikimedia CC BY-SA 교통·구조물))
+  Provider : Wikimedia Commons 3D Archive | Author: Maikê
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl
+  Credit   : 'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_bust_of_augustus_mahg_009164_high_po] Marble Bust of Emperor Augustus (MAHG Museum Scan) (아우구스투스 황제 대리석 흉상 (제네바 박물관))
   Provider : Wikimedia Commons 3D Archive | Author: Rama
@@ -274,11 +388,23 @@
   Source   : https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl
   Credit   : 'EiffelTower fixed' by Newcandle from Thingiverse (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_hippopotamus_amphibius_mandible_3d_s] Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228 (Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: Patrizia17
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_(mandible)_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl
+  Credit   : 'Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_(mandible)_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
 [wiki_sa_icarus_sculpture_yiota_ioannidou] Icarus sculpture (Yiota Ioannidou) (Icarus sculpture (Yiota Ioannidou) (Wikimedia CC BY-SA 박물관 조각상))
   Provider : Wikimedia Commons 3D Archive | Author: citizenmordecai
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl
   Credit   : 'Icarus sculpture (Yiota Ioannidou)' by citizenmordecai (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Icarus_sculpture_(Yiota_Ioannidou).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_inistioge_cloister_arcade_set] Inistioge cloister arcade set (Inistioge cloister arcade set (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: A.-K. D.
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl
+  Credit   : 'Inistioge cloister arcade set' by A.-K. D. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_laurana] Laurana (Laurana (Wikimedia CC BY-SA 박물관 조각상))
   Provider : Wikimedia Commons 3D Archive | Author: ALoopingIcon
@@ -328,11 +454,35 @@
   Source   : https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl
   Credit   : 'Skull 3D SR File Nevit Dilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Skull_3D_SR_File_Nevit_Dilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_thingiverse_minisabertoothbase] Thingiverse - MiniSaberToothBase (Thingiverse - MiniSaberToothBase (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: MakerBot (https://www.thingiverse.com/MakerBot)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothBase.stl
+  Credit   : 'Thingiverse - MiniSaberToothBase' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothBase.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_thingiverse_minisabertoothsabers] Thingiverse - MiniSaberToothSabers (Thingiverse - MiniSaberToothSabers (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: MakerBot (https://www.thingiverse.com/MakerBot)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSabers.stl
+  Credit   : 'Thingiverse - MiniSaberToothSabers' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSabers.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_thingiverse_minisabertoothskull] Thingiverse - MiniSaberToothSkull (Thingiverse - MiniSaberToothSkull (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: MakerBot (https://www.thingiverse.com/MakerBot)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl
   Credit   : 'Thingiverse - MiniSaberToothSkull' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSkull.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_thylogale_billardierii_3d_scan_natur] Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161 (Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161 (Wikimedia CC BY-SA 자연사·고고학 표본))
+  Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl
+  Credit   : 'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_zephyrgutenbermonumentstl] ZEPHYRGutenberMonumentSTL (ZEPHYRGutenberMonumentSTL (Wikimedia CC BY-SA 문화유산 기념물))
+  Provider : Wikimedia Commons 3D Archive | Author: VittorioLauro
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl
+  Credit   : 'ZEPHYRGutenberMonumentSTL' by VittorioLauro (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [oga_ccbysa_sci_fi_prop_set] Sci-fi prop set (Sci-fi prop set (OpenGameArt CC BY-SA))
   Provider : OpenGameArt.org (CC BY-SA Contributors) | Author: Osmic

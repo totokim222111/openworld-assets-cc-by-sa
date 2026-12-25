@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_iber_tower_1",
+  "name": "0 A.D. iber tower 1",
+  "name_ko": "0 A.D. iber tower 1 (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the Iberian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. iber tower 1).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/0_A.D._iber_tower_1.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. iber tower 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. iber tower 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 952,
+    "triangles": 1326,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4499,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4499,
+        1.0002,
+        0.825
+      ],
+      "size": [
+        0.8997,
+        1.0002,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 66,384 B (1,326 tris) -> WEB 34,260 B (1,326 tris, meshopt) / VR 35,744 B (1,326 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fe4ba7bee85129cd022c5be8b74b8bda0e790eaf1be1484d9604de0a4c24b92",
+  "downloaded_at": "2026-12-25T09:53:37Z",
+  "verified_at": "2026-12-25T09:53:37Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20924,
+      "vertices": 952,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58ee320e78a51565b8f076e4e196cd2976e2c744edc14941be82e394e5f60075",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 97076,
+      "vertices": 3978,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b690d9bcb8acb70df6cdfacbbe611ad6b63a6da9cfbcb82b0a5b417a22fa643a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 97076,
+      "vertices": 3978,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b690d9bcb8acb70df6cdfacbbe611ad6b63a6da9cfbcb82b0a5b417a22fa643a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 66384,
+      "vertices": 952,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5fe4ba7bee85129cd022c5be8b74b8bda0e790eaf1be1484d9604de0a4c24b92"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35744,
+      "vertices": 3978,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4052af413312c68aab500d689e9a313bf8a2672f93f7a3aef4a6b41c032fc214",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 34260,
+      "vertices": 3978,
+      "triangles": 1326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "73d57b9918b7aa0eb2df4216d34d71bd9f81388ccc70ad8aaad2104a9d7fe900",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb"
+    }
+  }
+}

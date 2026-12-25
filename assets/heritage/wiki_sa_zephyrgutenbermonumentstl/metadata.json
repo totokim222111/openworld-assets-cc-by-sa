@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_zephyrgutenbermonumentstl",
+  "name": "ZEPHYRGutenberMonumentSTL",
+  "name_ko": "ZEPHYRGutenberMonumentSTL (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "Test Upload of the 3D Model trying to visualize color on 3D model on Wikimedia",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (ZEPHYRGutenberMonumentSTL).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "VittorioLauro",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/ZEPHYRGutenberMonumentSTL.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'ZEPHYRGutenberMonumentSTL' by VittorioLauro (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'ZEPHYRGutenberMonumentSTL' by VittorioLauro (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 42222,
+    "triangles": 83959,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7911,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.7911,
+        1.3658,
+        0.825
+      ],
+      "size": [
+        1.5822,
+        1.3658,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,198,034 B (83,959 tris) -> WEB 2,094,544 B (83,959 tris, meshopt) / VR 2,177,252 B (83,900 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "24935c93cac94b7438e48c17d3ddf6e64b80794ff61719fbfc240183c77387b0",
+  "downloaded_at": "2026-12-25T09:54:24Z",
+  "verified_at": "2026-12-25T09:54:24Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21872,
+      "vertices": 885,
+      "triangles": 1679,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3d31e503ccaa355717f64e62efe84789506bab7a281cc1ff8cec2789d40b3a2",
+      "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6046272,
+      "vertices": 251877,
+      "triangles": 83959,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4776bb81b74f2bfd9f7c608b8d8535bbb8e997465952d9b64079e98b99eae357"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6046272,
+      "vertices": 251877,
+      "triangles": 83959,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4776bb81b74f2bfd9f7c608b8d8535bbb8e997465952d9b64079e98b99eae357"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 4198034,
+      "vertices": 42222,
+      "triangles": 83959,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "24935c93cac94b7438e48c17d3ddf6e64b80794ff61719fbfc240183c77387b0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2177252,
+      "vertices": 251700,
+      "triangles": 83900,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48c2b48bd0a9a0c37881ca70a8a0e83399f617611da5a34518ad1dc6e1048bb8",
+      "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2094544,
+      "vertices": 251877,
+      "triangles": 83959,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5d444fb5cf3b4cc92cbe9ef77b598916af8c1206f9617b73441df59208587ba",
+      "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_a11_cube_002",
+  "name": "A11-Cube 002",
+  "name_ko": "A11-Cube 002 (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "THis is a little tribute to the old A11 Rapid small Aircraft carrier Minas Gerais, that served the Braziliam Navy for over 50 years, hope then enjoy it =]",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (A11-Cube 002).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Guilherme Razgriz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/A11-Cube_002.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'A11-Cube 002' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'A11-Cube 002' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3410,
+    "triangles": 6800,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2376,
+        0,
+        -0.3368
+      ],
+      "max": [
+        0.2376,
+        1.65,
+        0.3368
+      ],
+      "size": [
+        0.4751,
+        1.65,
+        0.6736
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 340,084 B (6,800 tris) -> WEB 112,492 B (6,800 tris, meshopt) / VR 119,456 B (6,800 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "66484c3b47f9febb220886726d0a7ae13dc877af9d7c30a932a63beef40d1e6c",
+  "downloaded_at": "2026-12-25T09:55:37Z",
+  "verified_at": "2026-12-25T09:55:37Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_a11_cube_002/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_a11_cube_002/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11020,
+      "vertices": 403,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9394d21a9060e0c13f93dffa93d2053640655cbc311706b5753f5b6a3d52d14c",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 491048,
+      "vertices": 20400,
+      "triangles": 6800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ed3d7a53d2639f2cc4aeec3295fb44b4a77c82822bb0789fcbae3cddce6568e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 491048,
+      "vertices": 20400,
+      "triangles": 6800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ed3d7a53d2639f2cc4aeec3295fb44b4a77c82822bb0789fcbae3cddce6568e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 340084,
+      "vertices": 3410,
+      "triangles": 6800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "66484c3b47f9febb220886726d0a7ae13dc877af9d7c30a932a63beef40d1e6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 119456,
+      "vertices": 20400,
+      "triangles": 6800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "27f0b6e09f73abef0c3b3f8e2aa5d119d2e49005792ef2e1257482cf5230e36e",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 112492,
+      "vertices": 20400,
+      "triangles": 6800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "97d63c9cb9e8af2c2c336a132ad977666e7ca07b4c5aba9ec2075ae119337b9c",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb"
+    }
+  }
+}

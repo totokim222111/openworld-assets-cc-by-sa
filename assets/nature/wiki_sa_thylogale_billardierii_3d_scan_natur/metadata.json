@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_thylogale_billardierii_3d_scan_natur",
+  "name": "Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161",
+  "name_ko": "Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of Tasmanian pademelon, Thylogale billardierii (Desmarest, 1822), 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "SimoneFarina77",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44978,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4417,
+        0,
+        -0.3446
+      ],
+      "max": [
+        0.4417,
+        1.65,
+        0.3446
+      ],
+      "size": [
+        0.8835,
+        1.65,
+        0.6892
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 24,488,584 B (90,000 tris) -> WEB 2,159,128 B (90,000 tris, meshopt) / VR 2,158,952 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1827192b97d82b59ec4eb36052a1b6ef511242922ca2e04a0c59e3b11bc9226b",
+  "downloaded_at": "2026-12-25T09:55:28Z",
+  "verified_at": "2026-12-25T09:55:28Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22388,
+      "vertices": 885,
+      "triangles": 1796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "966b377393956a9219a923cb5ce36086ad9c586a5947d0072e141ca0cbaaf887",
+      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "990e94c498b97456eb074f5fc7dc5e83e3c07e05cfa8236f3b70ee7a1399f493"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "990e94c498b97456eb074f5fc7dc5e83e3c07e05cfa8236f3b70ee7a1399f493"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 24488584,
+      "vertices": 44978,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1827192b97d82b59ec4eb36052a1b6ef511242922ca2e04a0c59e3b11bc9226b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2158952,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e3e1b0518e4d95db2e842444c29cd2b3c13491a104902c3bfbacbb0afcbfa4d0",
+      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2159128,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "054a69045b10712198ab499e5154277a642bdf6a10601925c383f4d6d30c9ee7",
+      "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb"
+    }
+  }
+}

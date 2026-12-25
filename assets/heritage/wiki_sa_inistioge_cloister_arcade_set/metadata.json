@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_inistioge_cloister_arcade_set",
+  "name": "Inistioge cloister arcade set",
+  "name_ko": "Inistioge cloister arcade set (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "Set of all surviving cloister arcade pieces from Inistioge Priory at full scale. Scale down for 3D print.\nAll but no. 29 of the arch pieces are built into walls, so the back side is actually not visible and has been reconstructed. Some of the cloister columns also don't survive to full height and have been reconstructe",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (Inistioge cloister arcade set).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "A.-K. D.",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Inistioge_cloister_arcade_set.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Inistioge cloister arcade set' by A.-K. D. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Inistioge cloister arcade set' by A.-K. D. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 40747,
+    "triangles": 81682,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.2172
+      ],
+      "max": [
+        0.825,
+        1.4647,
+        0.2172
+      ],
+      "size": [
+        1.65,
+        1.4647,
+        0.4344
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,084,184 B (81,682 tris) -> WEB 1,403,236 B (81,682 tris, meshopt) / VR 1,318,804 B (81,413 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "14af077c55f79efb47b61e5501cd564130e25080ec0c29e349891105b000e547",
+  "downloaded_at": "2026-12-25T09:54:20Z",
+  "verified_at": "2026-12-25T09:54:20Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20516,
+      "vertices": 797,
+      "triangles": 1627,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8cbe4731beae54301b3685d7e89073909c7bd92ed8d056b99921cfde4b78ebd7",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5882340,
+      "vertices": 245046,
+      "triangles": 81682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36cc9e981d3ee0ab978ad5fe1ff4c134682ee5decdd2742cb7e443ef1b0d5178"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5882340,
+      "vertices": 245046,
+      "triangles": 81682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36cc9e981d3ee0ab978ad5fe1ff4c134682ee5decdd2742cb7e443ef1b0d5178"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 4084184,
+      "vertices": 40747,
+      "triangles": 81682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "14af077c55f79efb47b61e5501cd564130e25080ec0c29e349891105b000e547"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1318804,
+      "vertices": 193947,
+      "triangles": 81413,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bfcced6c007e034b2381538fb44f58c0f928a489e93a670e2dee1c35eb287285",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1403236,
+      "vertices": 245046,
+      "triangles": 81682,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8acbbe0432c8ca52ad55a4efa1a2854ead19b69dd1d8fa0f72b70b46995c41db",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb"
+    }
+  }
+}

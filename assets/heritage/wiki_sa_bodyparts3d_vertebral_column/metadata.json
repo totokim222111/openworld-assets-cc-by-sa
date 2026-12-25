@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_bodyparts3d_vertebral_column",
+  "name": "BodyParts3D Vertebral column",
+  "name_ko": "BodyParts3D Vertebral column (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "Vertebral column",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (BodyParts3D Vertebral column).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Database Center for Life Science (DBCLS)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Vertebral_column.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/BodyParts3D_Vertebral_column.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 2.1 JP",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+  "copyright_notice": "'BodyParts3D Vertebral column' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Vertebral_column.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "BodyParts3D Vertebral Column by Database Center for Life Science (DBCLS) via Wikimedia Commons, licensed under CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 34931,
+    "triangles": 69946,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1393,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.1393,
+        0.2896,
+        0.825
+      ],
+      "size": [
+        0.2787,
+        0.2896,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,497,384 B (69,946 tris) -> WEB 1,591,636 B (69,946 tris, meshopt) / VR 1,661,744 B (69,946 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fcd6d4bf7bb0bec4ee173522881142615565b47dab89a7ada94ee7893c2cd8d",
+  "downloaded_at": "2026-12-25T09:54:15Z",
+  "verified_at": "2026-12-25T09:54:15Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18848,
+      "vertices": 728,
+      "triangles": 1492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8b94167160ed3dbe6997d987ec0d59cdef4f7aa0bb9b8750ddde2719efa5ab81",
+      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5037324,
+      "vertices": 209838,
+      "triangles": 69946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d759da18d2da6c19e6e9ad5f9d881c87d5ac4de5a950224fe480fa96bb8c0f11"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5037324,
+      "vertices": 209838,
+      "triangles": 69946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d759da18d2da6c19e6e9ad5f9d881c87d5ac4de5a950224fe480fa96bb8c0f11"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 3497384,
+      "vertices": 34931,
+      "triangles": 69946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5fcd6d4bf7bb0bec4ee173522881142615565b47dab89a7ada94ee7893c2cd8d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1661744,
+      "vertices": 209838,
+      "triangles": 69946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6c5959dc240abda74d1e64e382d5420ff8ab0506794e72332fbadd4ca376f58e",
+      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1591636,
+      "vertices": 209838,
+      "triangles": 69946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "928aeb65980db018c1bc526c8dd0bd8224545e87928df5fa3840aaceb05ee39f",
+      "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb"
+    }
+  }
+}

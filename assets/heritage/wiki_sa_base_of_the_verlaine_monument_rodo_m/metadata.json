@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_base_of_the_verlaine_monument_rodo_m",
+  "name": "Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly",
+  "name_ko": "Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "Wikimedia Commons 3D scan (Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0 FR",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+  "copyright_notice": "'Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "Base of the Verlaine monument by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45074,
+    "triangles": 89998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4193,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4193,
+        0.8227,
+        0.825
+      ],
+      "size": [
+        0.8386,
+        0.8227,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,337,684 B (89,998 tris) -> WEB 2,055,176 B (89,998 tris, meshopt) / VR 2,143,864 B (89,931 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f9054e0aae66cfae95621357c32fa6e94374dac88c3d3b8167b21b8bcee17a81",
+  "downloaded_at": "2026-12-25T09:54:11Z",
+  "verified_at": "2026-12-25T09:54:11Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23052,
+      "vertices": 939,
+      "triangles": 1798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "776e176ea548f410ffefdbb81ec001343cde2096f80a68919fe0eca0e97f49ee",
+      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce307ed992200e99c453082f5c1ac6b3cb9f24d6ed4b29cdb9f122435ea56c1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480896,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce307ed992200e99c453082f5c1ac6b3cb9f24d6ed4b29cdb9f122435ea56c1a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 19337684,
+      "vertices": 45074,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f9054e0aae66cfae95621357c32fa6e94374dac88c3d3b8167b21b8bcee17a81"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2143864,
+      "vertices": 269793,
+      "triangles": 89931,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b7162d2d3195699bb59de5ebd989bedda19fab5fa0f44290b7e483940acf82a4",
+      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2055176,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "681e9480c3f606a9051b815ab8c02f23e907404351f69eeb8cbba20ae8484cc7",
+      "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb"
+    }
+  }
+}

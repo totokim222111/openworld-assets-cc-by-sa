@@ -3,8 +3,8 @@
   "license_bucket": "cc_by_sa",
   "license_summary": "CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generated_at": "2026-12-25T06:25:42Z",
-  "total_assets": 56,
+  "generated_at": "2026-12-25T11:38:45Z",
+  "total_assets": 81,
   "assets": [
     {
       "asset_id": "oga_ccbysa_re_laser_rifle",
@@ -2398,6 +2398,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_iber_tower_1",
+      "name": "0 A.D. iber tower 1",
+      "name_ko": "0 A.D. iber tower 1 (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Iberian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. iber tower 1).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/0_A.D._iber_tower_1.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. iber tower 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. iber tower 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 952,
+        "triangles": 1326,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4499,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.4499,
+            1.0002,
+            0.825
+          ],
+          "size": [
+            0.8997,
+            1.0002,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 66,384 B (1,326 tris) -> WEB 34,260 B (1,326 tris, meshopt) / VR 35,744 B (1,326 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "5fe4ba7bee85129cd022c5be8b74b8bda0e790eaf1be1484d9604de0a4c24b92",
+      "downloaded_at": "2026-12-25T09:53:37Z",
+      "verified_at": "2026-12-25T09:53:37Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 20924,
+          "vertices": 952,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "58ee320e78a51565b8f076e4e196cd2976e2c744edc14941be82e394e5f60075",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 97076,
+          "vertices": 3978,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b690d9bcb8acb70df6cdfacbbe611ad6b63a6da9cfbcb82b0a5b417a22fa643a"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 97076,
+          "vertices": 3978,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b690d9bcb8acb70df6cdfacbbe611ad6b63a6da9cfbcb82b0a5b417a22fa643a"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 66384,
+          "vertices": 952,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "5fe4ba7bee85129cd022c5be8b74b8bda0e790eaf1be1484d9604de0a4c24b92"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 35744,
+          "vertices": 3978,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "4052af413312c68aab500d689e9a313bf8a2672f93f7a3aef4a6b41c032fc214",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 34260,
+          "vertices": 3978,
+          "triangles": 1326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "73d57b9918b7aa0eb2df4216d34d71bd9f81388ccc70ad8aaad2104a9d7fe900",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_iber_tower_2",
+      "name": "0 A.D. iber tower 2",
+      "name_ko": "0 A.D. iber tower 2 (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Iberian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. iber tower 2).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_2.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/0_A.D._iber_tower_2.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. iber tower 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. iber tower 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._iber_tower_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 841,
+        "triangles": 1100,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4083,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.4083,
+            0.8676,
+            0.825
+          ],
+          "size": [
+            0.8166,
+            0.8676,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 55,084 B (1,100 tris) -> WEB 28,812 B (1,100 tris, meshopt) / VR 30,072 B (1,100 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "77397bbb94d5e23026b225695d51a87e070bec52efce3ac1ac58f80561b883bd",
+      "downloaded_at": "2026-12-25T09:53:39Z",
+      "verified_at": "2026-12-25T09:53:39Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_2/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_iber_tower_2/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 18228,
+          "vertices": 841,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c56ae553e99f2482f57d8843d0ef27c1dd8fcc7cf4f8045e16176ed85ddc50a9",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 80792,
+          "vertices": 3300,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "07ec9f3c1304d65072e39479a790ae5dc06c52e79d292a4479e4cbed056869cb"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 80792,
+          "vertices": 3300,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "07ec9f3c1304d65072e39479a790ae5dc06c52e79d292a4479e4cbed056869cb"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 55084,
+          "vertices": 841,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "77397bbb94d5e23026b225695d51a87e070bec52efce3ac1ac58f80561b883bd"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 30072,
+          "vertices": 3300,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2084518b4e334a15b5e26f3aeb40b839fbcc5afe70af4fbeeb460dcc6f1fe9dd",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 28812,
+          "vertices": 3300,
+          "triangles": 1100,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "391b198fad57856cdf202a6524d669e88d528502dafeaf9dc73787cefc9a65d4",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_2/wiki_sa_0_a_d_iber_tower_2_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_kart_ship_bireme",
       "name": "0 A.D. kart ship bireme",
       "name_ko": "0 A.D. kart ship bireme (Wikimedia CC BY-SA 교통·구조물)",
@@ -2848,6 +3148,156 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_kart_tower_artillery",
+      "name": "0 A.D. kart tower artillery",
+      "name_ko": "0 A.D. kart tower artillery (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Carthaginian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. kart tower artillery).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_artillery.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/0_A.D._kart_tower_artillery.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. kart tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. kart tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1580,
+        "triangles": 1767,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2291,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.2291,
+            0.6227,
+            0.825
+          ],
+          "size": [
+            0.4583,
+            0.6227,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 88,434 B (1,767 tris) -> WEB 40,148 B (1,767 tris, meshopt) / VR 42,068 B (1,767 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "d594b9215186f2777c9cc739aadf9093884395f23c141dc1ac357e487e943243",
+      "downloaded_at": "2026-12-25T09:53:41Z",
+      "verified_at": "2026-12-25T09:53:41Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27248,
+          "vertices": 1390,
+          "triangles": 1499,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "854d859f60e6735597d5f10a4ff17d1f446725518f94dc0be05982a3a8e2f239",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 128856,
+          "vertices": 5301,
+          "triangles": 1767,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "314972f5c55176ec4f39e6a9ac9dc38639c29475bfe9be5c53ec88fd50cc6081"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 128856,
+          "vertices": 5301,
+          "triangles": 1767,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "314972f5c55176ec4f39e6a9ac9dc38639c29475bfe9be5c53ec88fd50cc6081"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 88434,
+          "vertices": 1580,
+          "triangles": 1767,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "d594b9215186f2777c9cc739aadf9093884395f23c141dc1ac357e487e943243"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 42068,
+          "vertices": 5301,
+          "triangles": 1767,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d05b8eed7546081a66a24581cbe71540b8d2db719629af7dc7b34db109a7e8c9",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 40148,
+          "vertices": 5301,
+          "triangles": 1767,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "961d8efb2d49763243f7ee3a2104f1eac109e2bc42d169822e0ab63d5742d284",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kart_tower_artillery/wiki_sa_0_a_d_kart_tower_artillery_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_kart_tower_bolt",
       "name": "0 A.D. kart tower bolt",
       "name_ko": "0 A.D. kart tower bolt (Wikimedia CC BY-SA 역사 건축물)",
@@ -3144,6 +3594,456 @@
           "checksum": "6a93b83bbad6aebc608fcd5b09db185bf7f1083bf8a57dd8da62d5381a8eade0",
           "repo_file": "assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_mace_ship_trireme/wiki_sa_0_a_d_mace_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_maur_tower_double_a",
+      "name": "0 A.D. maur tower double a",
+      "name_ko": "0 A.D. maur tower double a (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Mauryas civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. maur tower double a).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._maur_tower_double_a.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/0_A.D._maur_tower_double_a.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. maur tower double a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_tower_double_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. maur tower double a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_tower_double_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1594,
+        "triangles": 2124,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1906,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.1906,
+            0.3826,
+            0.825
+          ],
+          "size": [
+            0.3811,
+            0.3826,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 106,284 B (2,124 tris) -> WEB 47,412 B (2,124 tris, meshopt) / VR 49,688 B (2,124 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "85f9eef25314e58942924fe7052bad720c68fb52e3c39384012e4ee8b7df48fa",
+      "downloaded_at": "2026-12-25T09:53:43Z",
+      "verified_at": "2026-12-25T09:53:43Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 25880,
+          "vertices": 1276,
+          "triangles": 1499,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b319641b57d66c86a216f5c9641178dbbe4c5580d6edfc0053962fa6b04c03d0",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 154560,
+          "vertices": 6372,
+          "triangles": 2124,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3cdf60b2deae5ec9c4131322bae131d9161653709b04329bb970932ca5b59471"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 154560,
+          "vertices": 6372,
+          "triangles": 2124,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3cdf60b2deae5ec9c4131322bae131d9161653709b04329bb970932ca5b59471"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 106284,
+          "vertices": 1594,
+          "triangles": 2124,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "85f9eef25314e58942924fe7052bad720c68fb52e3c39384012e4ee8b7df48fa"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 49688,
+          "vertices": 6372,
+          "triangles": 2124,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "9255bd7c9f919d18681bcde1966be083072dd1d879f738938b3246a406c0f6af",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 47412,
+          "vertices": 6372,
+          "triangles": 2124,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2fb559bddc204d9e53a7c902726821a91b51d75eb9f7832e797584b763c714b0",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_maur_tower_double_a/wiki_sa_0_a_d_maur_tower_double_a_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_pers_scout_tower_a",
+      "name": "0 A.D. pers scout tower a",
+      "name_ko": "0 A.D. pers scout tower a (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. pers scout tower a).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_a.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/0_A.D._pers_scout_tower_a.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. pers scout tower a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. pers scout tower a' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_a.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1016,
+        "triangles": 1628,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.202,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.202,
+            0.3666,
+            0.825
+          ],
+          "size": [
+            0.404,
+            0.3666,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 81,484 B (1,628 tris) -> WEB 34,836 B (1,628 tris, meshopt) / VR 36,624 B (1,628 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "22dfd259756a7a5a45701023efb74df1c52ce19062816f1f79a82b20cd46308e",
+      "downloaded_at": "2026-12-25T09:53:45Z",
+      "verified_at": "2026-12-25T09:53:45Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 21800,
+          "vertices": 936,
+          "triangles": 1500,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "79c7222945ec31486ec8bce3dd697cc544caf83a4719d98b7c30ffa8c85c7d6a",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 118844,
+          "vertices": 4884,
+          "triangles": 1628,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d7992316ffaf5f402aaedc6cc120a248236a3ae11bcfad1f0438342e3d438069"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 118844,
+          "vertices": 4884,
+          "triangles": 1628,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d7992316ffaf5f402aaedc6cc120a248236a3ae11bcfad1f0438342e3d438069"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 81484,
+          "vertices": 1016,
+          "triangles": 1628,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "22dfd259756a7a5a45701023efb74df1c52ce19062816f1f79a82b20cd46308e"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 36624,
+          "vertices": 4884,
+          "triangles": 1628,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "01024610a8610c4db050561984c16da006237d7517a46652fb0f7af25d04b04a",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 34836,
+          "vertices": 4884,
+          "triangles": 1628,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "1f141f2b0fcb110f1ee16f986a9e72f5828ee1429aa98cfb7025400db1dd1c6d",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_a/wiki_sa_0_a_d_pers_scout_tower_a_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_pers_scout_tower_b",
+      "name": "0 A.D. pers scout tower b",
+      "name_ko": "0 A.D. pers scout tower b (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. pers scout tower b).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/0_A.D._pers_scout_tower_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. pers scout tower b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. pers scout tower b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_scout_tower_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 783,
+        "triangles": 1172,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1977,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.1977,
+            0.3587,
+            0.825
+          ],
+          "size": [
+            0.3954,
+            0.3587,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 58,684 B (1,172 tris) -> WEB 24,720 B (1,172 tris, meshopt) / VR 26,052 B (1,172 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "cb5e14bc2adc87d8befecb868b32bd72951d56121aabad0bf80166abb5235ef6",
+      "downloaded_at": "2026-12-25T09:53:46Z",
+      "verified_at": "2026-12-25T09:53:46Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 17932,
+          "vertices": 783,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a8481c8cfebffceabc6a0d0889591d5bcf4daab2da3236ceb3ecf8393354a29e",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 85948,
+          "vertices": 3516,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "aa81ab6ca40662a5746455befe146878d33fe74971e8939cb023b7423f56eef0"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 85948,
+          "vertices": 3516,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "aa81ab6ca40662a5746455befe146878d33fe74971e8939cb023b7423f56eef0"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 58684,
+          "vertices": 783,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "cb5e14bc2adc87d8befecb868b32bd72951d56121aabad0bf80166abb5235ef6"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 26052,
+          "vertices": 3516,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "dcc7f30a049c7938c84f2ae657b6c7e80a6c73d2f9c74f54f9f5be535bf1daef",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 24720,
+          "vertices": 3516,
+          "triangles": 1172,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "48f380bafa2a7809d5b7f8cb148e04c4be5b02276a7bda318dd7ef66504c09ac",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb"
         }
       }
     },
@@ -4048,6 +4948,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_ptol_tower_artillery",
+      "name": "0 A.D. ptol tower artillery",
+      "name_ko": "0 A.D. ptol tower artillery (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. ptol tower artillery).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/0_A.D._ptol_tower_artillery.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol tower artillery' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1651,
+        "triangles": 2219,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2432,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.2432,
+            0.4821,
+            0.825
+          ],
+          "size": [
+            0.4865,
+            0.4821,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 111,034 B (2,219 tris) -> WEB 49,688 B (2,219 tris, meshopt) / VR 52,056 B (2,219 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "7a54f08cba7588d7099c810cf248bc79e71c3aca4f0994dbf3fe4e50f3ba4b27",
+      "downloaded_at": "2026-12-25T09:53:47Z",
+      "verified_at": "2026-12-25T09:53:47Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 25988,
+          "vertices": 1285,
+          "triangles": 1499,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a0cf94d878c5450a99794fd66ba037e93d04834fac36845008c6ce4190c9e8a5",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 161396,
+          "vertices": 6657,
+          "triangles": 2219,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2bdf5c76786c44968ea42967ca8186fbd4ea614793a49df95fc0162c38b21a98"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 161396,
+          "vertices": 6657,
+          "triangles": 2219,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2bdf5c76786c44968ea42967ca8186fbd4ea614793a49df95fc0162c38b21a98"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 111034,
+          "vertices": 1651,
+          "triangles": 2219,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "7a54f08cba7588d7099c810cf248bc79e71c3aca4f0994dbf3fe4e50f3ba4b27"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 52056,
+          "vertices": 6657,
+          "triangles": 2219,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d20f14b72f0b8aa4c0387157b0184f52f8f378470d7f76b630bb22a2b7d37f47",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 49688,
+          "vertices": 6657,
+          "triangles": 2219,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c2651c4bd891848ecfdea0a6c054fac1c2199943a7dbf93b6f0c43c4a5500a16",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery/wiki_sa_0_a_d_ptol_tower_artillery_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_ptol_tower_artillery_complete",
+      "name": "0 A.D. ptol tower artillery complete",
+      "name_ko": "0 A.D. ptol tower artillery complete (Wikimedia CC BY-SA 역사 건축물)",
+      "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. ptol tower artillery complete).",
+      "category": "architecture",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/0_A.D._ptol_tower_artillery_complete.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. ptol tower artillery complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. ptol tower artillery complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1660,
+        "triangles": 2231,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2432,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.2432,
+            0.4821,
+            0.825
+          ],
+          "size": [
+            0.4865,
+            0.4821,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 111,634 B (2,231 tris) -> WEB 49,816 B (2,231 tris, meshopt) / VR 52,196 B (2,231 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "4b6be360e0380f69db05e81a77a1016525c52485ea7a6876cee17f3c5360b893",
+      "downloaded_at": "2026-12-25T09:53:49Z",
+      "verified_at": "2026-12-25T09:53:49Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "architecture",
+        "역사 건축물"
+      ],
+      "preview_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/preview.png",
+      "turntable_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 25964,
+          "vertices": 1287,
+          "triangles": 1499,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "aff718e523503b58c90ac385d5db42b21da7445e61354d35e2ddac82abd34afc",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 162216,
+          "vertices": 6693,
+          "triangles": 2231,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "750c111c79175ccd103aa2d281f98337f13dee813cde19e1ab36bbe7d855229b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 162216,
+          "vertices": 6693,
+          "triangles": 2231,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "750c111c79175ccd103aa2d281f98337f13dee813cde19e1ab36bbe7d855229b"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 111634,
+          "vertices": 1660,
+          "triangles": 2231,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "4b6be360e0380f69db05e81a77a1016525c52485ea7a6876cee17f3c5360b893"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 52196,
+          "vertices": 6693,
+          "triangles": 2231,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6f583cf4b5b03d20bbd1e72c510b3a2de80dec9df16f2b614badf960a78d1aa4",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 49816,
+          "vertices": 6693,
+          "triangles": 2231,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e61ba3f85451164d39ac6badca319f629e7d1aeec91577026a993f9451d02ceb",
+          "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_ptol_tower_bolt",
       "name": "0 A.D. ptol tower bolt",
       "name_ko": "0 A.D. ptol tower bolt (Wikimedia CC BY-SA 역사 건축물)",
@@ -4194,6 +5394,156 @@
           "checksum": "936605a4df45a5ba34faf27a3c58c91d012fce1869a06bc3f5e3e8a020d692b5",
           "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_bolt/wiki_sa_0_a_d_ptol_tower_bolt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_rome_arch",
+      "name": "0 A.D. rome arch",
+      "name_ko": "0 A.D. rome arch (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (0 A.D. rome arch).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_arch.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/0_A.D._rome_arch.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. rome arch' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_arch.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. rome arch' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_arch.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 1142,
+        "triangles": 1518,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.7656,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.7656,
+            0.881,
+            0.825
+          ],
+          "size": [
+            1.5312,
+            0.881,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 75,984 B (1,518 tris) -> WEB 34,140 B (1,518 tris, meshopt) / VR 35,808 B (1,518 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ee7295c706df57bfbaaef37b7460a977819c712907d206b73b574f8f1c870937",
+      "downloaded_at": "2026-12-25T09:53:54Z",
+      "verified_at": "2026-12-25T09:53:54Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_0_a_d_rome_arch/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_0_a_d_rome_arch/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 23308,
+          "vertices": 1095,
+          "triangles": 1442,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c2bd50362ce1743d17ee78a047bb2d001bc6d97c445b6191355df42b4fcf00b5",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 110872,
+          "vertices": 4554,
+          "triangles": 1518,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3ccbe87f7089f301ef62582842515308b73083173d00d7d22b92a478254d84c2"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 110872,
+          "vertices": 4554,
+          "triangles": 1518,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3ccbe87f7089f301ef62582842515308b73083173d00d7d22b92a478254d84c2"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 75984,
+          "vertices": 1142,
+          "triangles": 1518,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ee7295c706df57bfbaaef37b7460a977819c712907d206b73b574f8f1c870937"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 35808,
+          "vertices": 4554,
+          "triangles": 1518,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2c93664a5936cd3a132341ca7a6844033ab16795a122230a05296d0e4f59f382",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 34140,
+          "vertices": 4554,
+          "triangles": 1518,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "32d0ed703641ffd617b0f6c811ed4c6f8ee473351e6f255db9089f3b2f2de936",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_web.glb"
         }
       }
     },
@@ -4494,6 +5844,156 @@
           "checksum": "d062cba82591cd2c980a7a8c268412aed3c685f41cf2bd3453a54ec843cf6c55",
           "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_quinquereme/wiki_sa_0_a_d_rome_ship_quinquereme_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_rome_ship_trireme",
+      "name": "0 A.D. rome ship trireme",
+      "name_ko": "0 A.D. rome ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. rome ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/0_A.D._rome_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 2570,
+        "triangles": 4504,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1613,
+            0,
+            -0.1979
+          ],
+          "max": [
+            0.1613,
+            1.65,
+            0.1979
+          ],
+          "size": [
+            0.3226,
+            1.65,
+            0.3959
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 225,284 B (4,504 tris) -> WEB 92,920 B (4,504 tris, meshopt) / VR 97,584 B (4,504 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "49c90212dfec386d73fbdde47e9feb363a30b76231b0532e26a5dc7fef389246",
+      "downloaded_at": "2026-12-25T09:55:33Z",
+      "verified_at": "2026-12-25T09:55:33Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 12800,
+          "vertices": 539,
+          "triangles": 799,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "afd7cd9c127805cdcd26497a6c596428f954ab30a0cb84e5da70f8f05b6795d9",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 325884,
+          "vertices": 13512,
+          "triangles": 4504,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c73aedb215ec562933447781178a5e12cb1fdf7e72d7e7e101a9d7215c5173cf"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 325884,
+          "vertices": 13512,
+          "triangles": 4504,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c73aedb215ec562933447781178a5e12cb1fdf7e72d7e7e101a9d7215c5173cf"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 225284,
+          "vertices": 2570,
+          "triangles": 4504,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "49c90212dfec386d73fbdde47e9feb363a30b76231b0532e26a5dc7fef389246"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 97584,
+          "vertices": 13512,
+          "triangles": 4504,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "1b73e911bf0e29b006078d290e7112d7ea185c3c46c563b63f42665caf4470a8",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 92920,
+          "vertices": 13512,
+          "triangles": 4504,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "83a970ff6a26c3ad6e9455b7da6586738ff3dae10a62c25906f2543aa2287645",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb"
         }
       }
     },
@@ -4948,6 +6448,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_0_a_d_sele_wonder_reliefs",
+      "name": "0 A.D. sele wonder reliefs",
+      "name_ko": "0 A.D. sele wonder reliefs (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "A structural mesh of the Seleucid civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (0 A.D. sele wonder reliefs).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/0_A.D._sele_wonder_reliefs.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. sele wonder reliefs' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. sele wonder reliefs' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 7052,
+        "triangles": 11850,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.3054,
+            0,
+            -0.4029
+          ],
+          "max": [
+            0.3054,
+            1.65,
+            0.4029
+          ],
+          "size": [
+            0.6108,
+            1.65,
+            0.8059
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 592,584 B (11,850 tris) -> WEB 240,760 B (11,850 tris, meshopt) / VR 252,768 B (11,850 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "452f5e0139dcbcba864768eb62374670581ff9e46e574814dd7e3afd45ebe5b6",
+      "downloaded_at": "2026-12-25T09:53:56Z",
+      "verified_at": "2026-12-25T09:53:56Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 25264,
+          "vertices": 1234,
+          "triangles": 1485,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "baecf7271a3a9d065b53cd8a98dcb2f1af629b0f759e844da7527f1e52d9638f",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 854804,
+          "vertices": 35550,
+          "triangles": 11850,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9456495ad36d91e1077c2e1ba37bf3b1a4845380fd7bf6399213431111592f71"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 854804,
+          "vertices": 35550,
+          "triangles": 11850,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9456495ad36d91e1077c2e1ba37bf3b1a4845380fd7bf6399213431111592f71"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 592584,
+          "vertices": 7052,
+          "triangles": 11850,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "452f5e0139dcbcba864768eb62374670581ff9e46e574814dd7e3afd45ebe5b6"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 252768,
+          "vertices": 35550,
+          "triangles": 11850,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "f32ea260ab490434dfeade39fb569965f0bfaf41d3217937c4bc085ab7cd6141",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 240760,
+          "vertices": 35550,
+          "triangles": 11850,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6a13d0184143f0e0f243766b715b56e18e412f9427fe6d22b57813b9230da6f2",
+          "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_0_a_d_spart_ship_trireme",
+      "name": "0 A.D. spart ship trireme",
+      "name_ko": "0 A.D. spart ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "A structural mesh of the Spartan civilization from the computer game 0 A.D. by Wildfire Games.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. spart ship trireme).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Wildfire Games (https://wildfiregames.com/)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/0_A.D._spart_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3791,
+        "triangles": 5254,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1641,
+            0,
+            -0.256
+          ],
+          "max": [
+            0.1641,
+            1.65,
+            0.256
+          ],
+          "size": [
+            0.3282,
+            1.65,
+            0.512
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 262,784 B (5,254 tris) -> WEB 105,204 B (5,254 tris, meshopt) / VR 110,656 B (5,254 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "c4999b959b78e9223b2d0185e408ece7a053c8db1de778674f9a413d940fb1b9",
+      "downloaded_at": "2026-12-25T09:55:35Z",
+      "verified_at": "2026-12-25T09:55:35Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13016,
+          "vertices": 601,
+          "triangles": 714,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "68efd074d990c1c9b22c4d4bc755fbaf88faeb27381b60409fc8fbfea50310fa",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 379868,
+          "vertices": 15762,
+          "triangles": 5254,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b21b19e5e4a4298744667c705902a7a7b30c837008db8a822bdb4205a87978e8"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 379868,
+          "vertices": 15762,
+          "triangles": 5254,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b21b19e5e4a4298744667c705902a7a7b30c837008db8a822bdb4205a87978e8"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 262784,
+          "vertices": 3791,
+          "triangles": 5254,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "c4999b959b78e9223b2d0185e408ece7a053c8db1de778674f9a413d940fb1b9"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 110656,
+          "vertices": 15762,
+          "triangles": 5254,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ee59e341a6611ed7a102db98b5401e05f8620c1bad66a9c7c0d166f9c8c8eb5a",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 105204,
+          "vertices": 15762,
+          "triangles": 5254,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "14460c6100ecb035e4f7f847392d2a5e012a1c97191ebb35dafe2993f9755f05",
+          "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_0_a_d_spart_tower_bolt",
       "name": "0 A.D. spart tower bolt",
       "name_ko": "0 A.D. spart tower bolt (Wikimedia CC BY-SA 역사 건축물)",
@@ -5094,6 +6894,606 @@
           "checksum": "e331bba4e82231e07aaf3892bd512df043c838e0a563055fad47d097cb831190",
           "repo_file": "assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_spart_tower_bolt/wiki_sa_0_a_d_spart_tower_bolt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_3d_model_column_krater",
+      "name": "3D Model Column Krater",
+      "name_ko": "3D Model Column Krater (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "3D Model (printer friendly) of a Greek Column Krater. A column krater was vessel used for the dilution of wine with water in Ancient Greece (e.g. during a symposium). It is characterized by handles in the shape of columns.",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (3D Model Column Krater).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Noedlh",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/3D_Model_Column_Krater.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'3D Model Column Krater' by Noedlh (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3D_Model_Column_Krater.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 16937,
+        "triangles": 33886,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.825,
+            0,
+            -0.7578
+          ],
+          "max": [
+            0.825,
+            1.2403,
+            0.7578
+          ],
+          "size": [
+            1.65,
+            1.2403,
+            1.5155
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,694,384 B (33,886 tris) -> WEB 808,552 B (33,886 tris, meshopt) / VR 842,600 B (33,886 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "857f6281b1e93400461e3c0f19bc5a0a323928a0940dcd45f9dae54432ea391f",
+      "downloaded_at": "2026-12-25T09:54:00Z",
+      "verified_at": "2026-12-25T09:54:00Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_3d_model_column_krater/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_3d_model_column_krater/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 19144,
+          "vertices": 744,
+          "triangles": 1500,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "835ba744c624f212f316c8fae155e0da0b0157d5bc7dcc99484d95b55d163509",
+          "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 2441056,
+          "vertices": 101658,
+          "triangles": 33886,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "702ce4900ff68f22ba4aa65dca658c50d67e107268b9eb422b765c6136b81fce"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 2441056,
+          "vertices": 101658,
+          "triangles": 33886,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "702ce4900ff68f22ba4aa65dca658c50d67e107268b9eb422b765c6136b81fce"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 1694384,
+          "vertices": 16937,
+          "triangles": 33886,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "857f6281b1e93400461e3c0f19bc5a0a323928a0940dcd45f9dae54432ea391f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 842600,
+          "vertices": 101658,
+          "triangles": 33886,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2b8a3d844070ae7a0e7ac86a2f395efac345370c88aa646aaf516d9c63a89540",
+          "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 808552,
+          "vertices": 101658,
+          "triangles": 33886,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "69dfada725f394963981b82c043c84812855c93f5c322a9116fc10da6afdf22a",
+          "repo_file": "assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_column_krater/wiki_sa_3d_model_column_krater_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_3dpx_003169_baby_cranium_nevitdilmen",
+      "name": "3DPX-003169 Baby cranium NevitDilmen",
+      "name_ko": "3DPX-003169 Baby cranium NevitDilmen (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Baby cranium, 13m",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (3DPX-003169 Baby cranium NevitDilmen).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Nevit Dilmen (talk)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/3DPX-003169_Baby_cranium_NevitDilmen.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'3DPX-003169 Baby cranium NevitDilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'3DPX-003169 Baby cranium NevitDilmen' by Nevit Dilmen (talk) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 44689,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5531,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.5531,
+            1.6106,
+            0.825
+          ],
+          "size": [
+            1.1062,
+            1.6106,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 33,041,584 B (90,000 tris) -> WEB 2,336,544 B (89,992 tris, meshopt) / VR 2,336,364 B (89,992 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "62e98620ef6df6cf2db6644adda4dc1d5486f14f5901549dc62f379ead034888",
+      "downloaded_at": "2026-12-25T09:54:39Z",
+      "verified_at": "2026-12-25T09:54:39Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 20600,
+          "vertices": 767,
+          "triangles": 1734,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c6de7fd920074bf141c8e50b2bd2939e5eaf8149d8b25a2a008df7b005014672",
+          "repo_file": "assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "43fb0c836e5b2faee72f7549700a3c45a7f97a10e26287a7403ce536f90ef658"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "43fb0c836e5b2faee72f7549700a3c45a7f97a10e26287a7403ce536f90ef658"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 33041584,
+          "vertices": 44689,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "62e98620ef6df6cf2db6644adda4dc1d5486f14f5901549dc62f379ead034888"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2336364,
+          "vertices": 269976,
+          "triangles": 89992,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "0f264a6de74eae73942cbe3e13992bae82ab662585383d7d3e2786a2cbc6aa5a",
+          "repo_file": "assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2336544,
+          "vertices": 269976,
+          "triangles": 89992,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "83fa122e0803376843b935539c14ab6d2cff92a11889b1ed0dd7a7da2e6ce1eb",
+          "repo_file": "assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen/wiki_sa_3dpx_003169_baby_cranium_nevitdilmen_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_a11_cube_002",
+      "name": "A11-Cube 002",
+      "name_ko": "A11-Cube 002 (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "THis is a little tribute to the old A11 Rapid small Aircraft carrier Minas Gerais, that served the Braziliam Navy for over 50 years, hope then enjoy it =]",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (A11-Cube 002).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Guilherme Razgriz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/A11-Cube_002.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'A11-Cube 002' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'A11-Cube 002' by Guilherme Razgriz (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:A11-Cube_002.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3410,
+        "triangles": 6800,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.2376,
+            0,
+            -0.3368
+          ],
+          "max": [
+            0.2376,
+            1.65,
+            0.3368
+          ],
+          "size": [
+            0.4751,
+            1.65,
+            0.6736
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 340,084 B (6,800 tris) -> WEB 112,492 B (6,800 tris, meshopt) / VR 119,456 B (6,800 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "66484c3b47f9febb220886726d0a7ae13dc877af9d7c30a932a63beef40d1e6c",
+      "downloaded_at": "2026-12-25T09:55:37Z",
+      "verified_at": "2026-12-25T09:55:37Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_a11_cube_002/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_a11_cube_002/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 11020,
+          "vertices": 403,
+          "triangles": 800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9394d21a9060e0c13f93dffa93d2053640655cbc311706b5753f5b6a3d52d14c",
+          "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 491048,
+          "vertices": 20400,
+          "triangles": 6800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3ed3d7a53d2639f2cc4aeec3295fb44b4a77c82822bb0789fcbae3cddce6568e"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 491048,
+          "vertices": 20400,
+          "triangles": 6800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "3ed3d7a53d2639f2cc4aeec3295fb44b4a77c82822bb0789fcbae3cddce6568e"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 340084,
+          "vertices": 3410,
+          "triangles": 6800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "66484c3b47f9febb220886726d0a7ae13dc877af9d7c30a932a63beef40d1e6c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 119456,
+          "vertices": 20400,
+          "triangles": 6800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "27f0b6e09f73abef0c3b3f8e2aa5d119d2e49005792ef2e1257482cf5230e36e",
+          "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 112492,
+          "vertices": 20400,
+          "triangles": 6800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "97d63c9cb9e8af2c2c336a132ad977666e7ca07b4c5aba9ec2075ae119337b9c",
+          "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_ailurops_ursinus_3d_scan_natural_his",
+      "name": "Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254",
+      "name_ko": "Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Skull of Sulawesi bear cuscus, Ailurops ursinus (Temminck, 1824), 3D model",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Patrizia17",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45003,
+        "triangles": 89998,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.506,
+            0,
+            -0.5426
+          ],
+          "max": [
+            0.506,
+            1.65,
+            0.5426
+          ],
+          "size": [
+            1.012,
+            1.65,
+            1.0852
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,384,634 B (89,998 tris) -> WEB 2,202,196 B (89,996 tris, meshopt) / VR 2,202,016 B (89,996 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "9f9c080cf8b2ffb4928da3a5ae096a30ac76be9af8246adf8f4b1fc91c408c77",
+      "downloaded_at": "2026-12-25T09:54:50Z",
+      "verified_at": "2026-12-25T09:54:50Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22376,
+          "vertices": 885,
+          "triangles": 1794,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "997974364e2e4c072f69a41157e7bc1a00dfb872a4f658f9d67bfc93a66076c2",
+          "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6480892,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8c4aaa175438f63437669d62f438a6505c8d4659b6c3ecf22d2ace3cf6cada73"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6480892,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8c4aaa175438f63437669d62f438a6505c8d4659b6c3ecf22d2ace3cf6cada73"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 27384634,
+          "vertices": 45003,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "9f9c080cf8b2ffb4928da3a5ae096a30ac76be9af8246adf8f4b1fc91c408c77"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2202016,
+          "vertices": 269978,
+          "triangles": 89996,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6fb9ee83a80c29c5771f3ac9a3238b706ee736c5cd1a3b35a5861ea4627dea05",
+          "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2202196,
+          "vertices": 269978,
+          "triangles": 89996,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "bab99404e554f0b0be7bdb77d4e81d4075afa84ad7f33ed3cf2ed33cc5e8a92c",
+          "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb"
         }
       }
     },
@@ -5398,6 +7798,156 @@
       }
     },
     {
+      "asset_id": "wiki_sa_base_of_the_verlaine_monument_rodo_m",
+      "name": "Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly",
+      "name_ko": "Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "Wikimedia Commons 3D scan (Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly)",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Rama",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0 FR",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+      "copyright_notice": "'Base of the Verlaine Monument-Rodo-MAHG 1925-0014-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Base_of_the_Verlaine_Monument-Rodo-MAHG_1925-0014-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "Base of the Verlaine monument by Rama via Wikimedia Commons, licensed under CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45074,
+        "triangles": 89998,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4193,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.4193,
+            0.8227,
+            0.825
+          ],
+          "size": [
+            0.8386,
+            0.8227,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,337,684 B (89,998 tris) -> WEB 2,055,176 B (89,998 tris, meshopt) / VR 2,143,864 B (89,931 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "f9054e0aae66cfae95621357c32fa6e94374dac88c3d3b8167b21b8bcee17a81",
+      "downloaded_at": "2026-12-25T09:54:11Z",
+      "verified_at": "2026-12-25T09:54:11Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 23052,
+          "vertices": 939,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "776e176ea548f410ffefdbb81ec001343cde2096f80a68919fe0eca0e97f49ee",
+          "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6480896,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ce307ed992200e99c453082f5c1ac6b3cb9f24d6ed4b29cdb9f122435ea56c1a"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6480896,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ce307ed992200e99c453082f5c1ac6b3cb9f24d6ed4b29cdb9f122435ea56c1a"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 19337684,
+          "vertices": 45074,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "f9054e0aae66cfae95621357c32fa6e94374dac88c3d3b8167b21b8bcee17a81"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2143864,
+          "vertices": 269793,
+          "triangles": 89931,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "b7162d2d3195699bb59de5ebd989bedda19fab5fa0f44290b7e483940acf82a4",
+          "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2055176,
+          "vertices": 269994,
+          "triangles": 89998,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "681e9480c3f606a9051b815ab8c02f23e907404351f69eeb8cbba20ae8484cc7",
+          "repo_file": "assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_base_of_the_verlaine_monument_rodo_m/wiki_sa_base_of_the_verlaine_monument_rodo_m_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_bodyparts3d_skull",
       "name": "BodyParts3D Skull",
       "name_ko": "BodyParts3D Skull (Wikimedia CC BY-SA 자연사·고고학 표본)",
@@ -5544,6 +8094,306 @@
           "checksum": "6e3bdaec7629a7da32c9303dbb79a420af937085fa088936ffec3e07a63fc402",
           "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_bodyparts3d_vertebral_column",
+      "name": "BodyParts3D Vertebral column",
+      "name_ko": "BodyParts3D Vertebral column (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "Vertebral column",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (BodyParts3D Vertebral column).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Database Center for Life Science (DBCLS)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BodyParts3D_Vertebral_column.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/BodyParts3D_Vertebral_column.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.1 JP",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+      "copyright_notice": "'BodyParts3D Vertebral column' by Database Center for Life Science (DBCLS)[1]. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:BodyParts3D_Vertebral_column.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "BodyParts3D Vertebral Column by Database Center for Life Science (DBCLS) via Wikimedia Commons, licensed under CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 34931,
+        "triangles": 69946,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.1393,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.1393,
+            0.2896,
+            0.825
+          ],
+          "size": [
+            0.2787,
+            0.2896,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,497,384 B (69,946 tris) -> WEB 1,591,636 B (69,946 tris, meshopt) / VR 1,661,744 B (69,946 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "5fcd6d4bf7bb0bec4ee173522881142615565b47dab89a7ada94ee7893c2cd8d",
+      "downloaded_at": "2026-12-25T09:54:15Z",
+      "verified_at": "2026-12-25T09:54:15Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 18848,
+          "vertices": 728,
+          "triangles": 1492,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8b94167160ed3dbe6997d987ec0d59cdef4f7aa0bb9b8750ddde2719efa5ab81",
+          "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 5037324,
+          "vertices": 209838,
+          "triangles": 69946,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d759da18d2da6c19e6e9ad5f9d881c87d5ac4de5a950224fe480fa96bb8c0f11"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 5037324,
+          "vertices": 209838,
+          "triangles": 69946,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d759da18d2da6c19e6e9ad5f9d881c87d5ac4de5a950224fe480fa96bb8c0f11"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 3497384,
+          "vertices": 34931,
+          "triangles": 69946,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "5fcd6d4bf7bb0bec4ee173522881142615565b47dab89a7ada94ee7893c2cd8d"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 1661744,
+          "vertices": 209838,
+          "triangles": 69946,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6c5959dc240abda74d1e64e382d5420ff8ab0506794e72332fbadd4ca376f58e",
+          "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1591636,
+          "vertices": 209838,
+          "triangles": 69946,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "928aeb65980db018c1bc526c8dd0bd8224545e87928df5fa3840aaceb05ee39f",
+          "repo_file": "assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bodyparts3d_vertebral_column/wiki_sa_bodyparts3d_vertebral_column_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_brazilian_battleship_riachuelo_1914_",
+      "name": "Brazilian battleship Riachuelo (1914) - Project 781 3D model",
+      "name_ko": "Brazilian battleship Riachuelo (1914) - Project 781 3D model (Wikimedia CC BY-SA 교통·구조물)",
+      "description": "Technical schematic 3D model (1:1 metric scale, Z-up CAD orientation) of the cancelled Brazilian super-dreadnought battleship Riachuelo (Armstrong Whitworth Design No. 781, High Walker Yard No. 879, ordered in May 1914 and cancelled in May 1915), created as a visual aid to understand the ship's dimensions and proportio",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (Brazilian battleship Riachuelo (1914) - Project 781 3D model).",
+      "category": "vehicle",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Maikê",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Brazilian_battleship_Riachuelo_%281914%29_-_Project_781_3D_model.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 3494,
+        "triangles": 4868,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.825,
+            0,
+            -0.2361
+          ],
+          "max": [
+            0.825,
+            0.3349,
+            0.2361
+          ],
+          "size": [
+            1.65,
+            0.3349,
+            0.4722
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 243,484 B (4,868 tris) -> WEB 94,688 B (4,868 tris, meshopt) / VR 99,720 B (4,868 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ad0ab80d2c560b7e9c6f0eac1052379ca946699faaa3ad5f99b91cf82ad72729",
+      "downloaded_at": "2026-12-25T09:55:40Z",
+      "verified_at": "2026-12-25T09:55:40Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "vehicle",
+        "교통·구조물"
+      ],
+      "preview_image": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/preview.png",
+      "turntable_image": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 13836,
+          "vertices": 650,
+          "triangles": 795,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "5c3aef479a357251ddae9ec9365aa2b127183edc2beb3a0c256491ab60a8e902",
+          "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 351804,
+          "vertices": 14604,
+          "triangles": 4868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "89cb84872bc4fd496adba91fff595f6e6bb56a0c852b652eaae73f2b2feed9c4"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 351804,
+          "vertices": 14604,
+          "triangles": 4868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "89cb84872bc4fd496adba91fff595f6e6bb56a0c852b652eaae73f2b2feed9c4"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 243484,
+          "vertices": 3494,
+          "triangles": 4868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ad0ab80d2c560b7e9c6f0eac1052379ca946699faaa3ad5f99b91cf82ad72729"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 99720,
+          "vertices": 14604,
+          "triangles": 4868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "75b04e4b247a2b6128bddf70e7bed1beef8010d259f4f9662f863fa3c015fe16",
+          "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 94688,
+          "vertices": 14604,
+          "triangles": 4868,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "a7aa167df937b8c2a916b56df9d1a74374a3235d91abd51d31e4248e14f41968",
+          "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb"
         }
       }
     },
@@ -6748,6 +9598,156 @@
       }
     },
     {
+      "asset_id": "wiki_sa_hippopotamus_amphibius_mandible_3d_s",
+      "name": "Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228",
+      "name_ko": "Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Mandible of Hippopotamus, Hippopotamus amphibius Linnaeus, 1758, 3D model",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "Patrizia17",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_(mandible)_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hippopotamus_amphibius_%28mandible%29_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_(mandible)_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_(mandible)_3d_scan_Natural_History_Museum_University_of_Pisa_C228.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45000,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.5632,
+            0,
+            -0.429
+          ],
+          "max": [
+            0.5632,
+            1.65,
+            0.429
+          ],
+          "size": [
+            1.1264,
+            1.65,
+            0.858
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,591,884 B (90,000 tris) -> WEB 2,367,812 B (90,000 tris, meshopt) / VR 2,367,640 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "230c36289a46ceea4e7991b39614062f210e44025889329a928931a1a2ce0e18",
+      "downloaded_at": "2026-12-25T09:55:01Z",
+      "verified_at": "2026-12-25T09:55:01Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22576,
+          "vertices": 900,
+          "triangles": 1798,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "2283165409b21bdf100373f827a8f6f354c036b4ee10be26e6ab50381b6be9e7",
+          "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481032,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "790d87f262b077c8352e0363dd9541b5a04515f87dac8993ce2bc947ca42cca8"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481032,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "790d87f262b077c8352e0363dd9541b5a04515f87dac8993ce2bc947ca42cca8"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 21591884,
+          "vertices": 45000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "230c36289a46ceea4e7991b39614062f210e44025889329a928931a1a2ce0e18"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2367640,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "125cc6241710a1cc61621d8c542a685b41e5b2e605b8b53c3ce685903171f14b",
+          "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2367812,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d2658409cf102a774fbcfda618fdde1cdc436bd7b37eb400dd5729bdf742a1d6",
+          "repo_file": "assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_hippopotamus_amphibius_mandible_3d_s/wiki_sa_hippopotamus_amphibius_mandible_3d_s_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_icarus_sculpture_yiota_ioannidou",
       "name": "Icarus sculpture (Yiota Ioannidou)",
       "name_ko": "Icarus sculpture (Yiota Ioannidou) (Wikimedia CC BY-SA 박물관 조각상)",
@@ -6894,6 +9894,156 @@
           "checksum": "beb10e4224ef754b46c23471676c8f7a62a9cb68a73a93da36f255a23386eb2b",
           "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_inistioge_cloister_arcade_set",
+      "name": "Inistioge cloister arcade set",
+      "name_ko": "Inistioge cloister arcade set (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "Set of all surviving cloister arcade pieces from Inistioge Priory at full scale. Scale down for 3D print.\nAll but no. 29 of the arch pieces are built into walls, so the back side is actually not visible and has been reconstructed. Some of the cloister columns also don't survive to full height and have been reconstructe",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (Inistioge cloister arcade set).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "A.-K. D.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Inistioge_cloister_arcade_set.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Inistioge cloister arcade set' by A.-K. D. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Inistioge cloister arcade set' by A.-K. D. (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Inistioge_cloister_arcade_set.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 40747,
+        "triangles": 81682,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.825,
+            0,
+            -0.2172
+          ],
+          "max": [
+            0.825,
+            1.4647,
+            0.2172
+          ],
+          "size": [
+            1.65,
+            1.4647,
+            0.4344
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,084,184 B (81,682 tris) -> WEB 1,403,236 B (81,682 tris, meshopt) / VR 1,318,804 B (81,413 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "14af077c55f79efb47b61e5501cd564130e25080ec0c29e349891105b000e547",
+      "downloaded_at": "2026-12-25T09:54:20Z",
+      "verified_at": "2026-12-25T09:54:20Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 20516,
+          "vertices": 797,
+          "triangles": 1627,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "8cbe4731beae54301b3685d7e89073909c7bd92ed8d056b99921cfde4b78ebd7",
+          "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 5882340,
+          "vertices": 245046,
+          "triangles": 81682,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "36cc9e981d3ee0ab978ad5fe1ff4c134682ee5decdd2742cb7e443ef1b0d5178"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 5882340,
+          "vertices": 245046,
+          "triangles": 81682,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "36cc9e981d3ee0ab978ad5fe1ff4c134682ee5decdd2742cb7e443ef1b0d5178"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 4084184,
+          "vertices": 40747,
+          "triangles": 81682,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "14af077c55f79efb47b61e5501cd564130e25080ec0c29e349891105b000e547"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 1318804,
+          "vertices": 193947,
+          "triangles": 81413,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "bfcced6c007e034b2381538fb44f58c0f928a489e93a670e2dee1c35eb287285",
+          "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1403236,
+          "vertices": 245046,
+          "triangles": 81682,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "8acbbe0432c8ca52ad55a4efa1a2854ead19b69dd1d8fa0f72b70b46995c41db",
+          "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb"
         }
       }
     },
@@ -8098,6 +11248,306 @@
       }
     },
     {
+      "asset_id": "wiki_sa_thingiverse_minisabertoothbase",
+      "name": "Thingiverse - MiniSaberToothBase",
+      "name_ko": "Thingiverse - MiniSaberToothBase (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Just one look at the impressive skull of this massive feline and you’ll be glad it’s been\nextinct for 11,000 years. Walking the Earth alongside our human ancestors for millennia, saber-toothed cats’ impressive fangs were precision killing tools that helped earn them the scientific name Smilodon fatalis.\nWith the intent",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Thingiverse - MiniSaberToothBase).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "MakerBot (https://www.thingiverse.com/MakerBot)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothBase.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Thingiverse_-_MiniSaberToothBase.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'Thingiverse - MiniSaberToothBase' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothBase.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'Thingiverse - MiniSaberToothBase' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothBase.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 37988,
+        "triangles": 76054,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.7108,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.7108,
+            1.0254,
+            0.825
+          ],
+          "size": [
+            1.4216,
+            1.0254,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,802,784 B (76,054 tris) -> WEB 625,200 B (44,786 tris, meshopt) / VR 625,024 B (44,786 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3045cbca62e76f39a87b8702a550826eb839c39afddcb06c140f3c221608b3f8",
+      "downloaded_at": "2026-12-25T09:55:05Z",
+      "verified_at": "2026-12-25T09:55:05Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 19452,
+          "vertices": 760,
+          "triangles": 1520,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ef807d9b54251b1b6c4fff8cd48ae05a8739fc6a8c1c98b38c49ef46327fb6de",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 5477168,
+          "vertices": 228162,
+          "triangles": 76054,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "be20c2018fc4d3eac5f79b02ca235bfd73d8c3932dd52fd927cb6236c3269a4b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 5477168,
+          "vertices": 228162,
+          "triangles": 76054,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "be20c2018fc4d3eac5f79b02ca235bfd73d8c3932dd52fd927cb6236c3269a4b"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 3802784,
+          "vertices": 37988,
+          "triangles": 76054,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "3045cbca62e76f39a87b8702a550826eb839c39afddcb06c140f3c221608b3f8"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 625024,
+          "vertices": 93219,
+          "triangles": 44786,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c81c7d154b94373ee5d12fb740b117d7e6938800fa5a041af385b0b78e519c59",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 625200,
+          "vertices": 93219,
+          "triangles": 44786,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "28c41335ced4cdd86791947b7e190433931e350619784409a89d4aac62493152",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothbase/wiki_sa_thingiverse_minisabertoothbase_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_thingiverse_minisabertoothsabers",
+      "name": "Thingiverse - MiniSaberToothSabers",
+      "name_ko": "Thingiverse - MiniSaberToothSabers (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Just one look at the impressive skull of this massive feline and you’ll be glad it’s been\nextinct for 11,000 years. Walking the Earth alongside our human ancestors for millennia, saber-toothed cats’ impressive fangs were precision killing tools that helped earn them the scientific name Smilodon fatalis.\nWith the intent",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Thingiverse - MiniSaberToothSabers).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "MakerBot (https://www.thingiverse.com/MakerBot)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSabers.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Thingiverse_-_MiniSaberToothSabers.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "copyright_notice": "'Thingiverse - MiniSaberToothSabers' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSabers.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "attribution": "'Thingiverse - MiniSaberToothSabers' by MakerBot (https://www.thingiverse.com/MakerBot) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thingiverse_-_MiniSaberToothSabers.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 45003,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.8231,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.8231,
+            1.4111,
+            0.825
+          ],
+          "size": [
+            1.6461,
+            1.4111,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,896,784 B (90,000 tris) -> WEB 2,243,404 B (89,974 tris, meshopt) / VR 2,243,232 B (89,974 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "c74e7d179cdeed9cc1985d68d1f031767ed4740811c7a5b8b9c964e692248b36",
+      "downloaded_at": "2026-12-25T09:55:14Z",
+      "verified_at": "2026-12-25T09:55:14Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_thingiverse_minisabertoothsabers/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_thingiverse_minisabertoothsabers/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22640,
+          "vertices": 904,
+          "triangles": 1800,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "fe98a0d2a31299911f6a9cb326e9fde7642c68b53fd746d4e0247b5d35e6a1e0",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "1a6a4db9564e2c4fd56a4efdf6e57fcb88f038666bb5c302fa93a36c85bb1d88"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "1a6a4db9564e2c4fd56a4efdf6e57fcb88f038666bb5c302fa93a36c85bb1d88"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 11896784,
+          "vertices": 45003,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "c74e7d179cdeed9cc1985d68d1f031767ed4740811c7a5b8b9c964e692248b36"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2243232,
+          "vertices": 269772,
+          "triangles": 89974,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "4bc98016d550529a45b3892f83b993ced49783f5399d1edc675f488b43d690f2",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2243404,
+          "vertices": 269772,
+          "triangles": 89974,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "ceb221cfd8fb883c5119f4e9815b4b6e0ff51ac78e42ba814bbaca3d4590e06b",
+          "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothsabers/wiki_sa_thingiverse_minisabertoothsabers_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "wiki_sa_thingiverse_minisabertoothskull",
       "name": "Thingiverse - MiniSaberToothSkull",
       "name_ko": "Thingiverse - MiniSaberToothSkull (Wikimedia CC BY-SA 자연사·고고학 표본)",
@@ -8244,6 +11694,306 @@
           "checksum": "15b1271029d72f640b28f060d0c2cb6ed2a047df99db4bd7c73518f64f609815",
           "repo_file": "assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thingiverse_minisabertoothskull/wiki_sa_thingiverse_minisabertoothskull_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_thylogale_billardierii_3d_scan_natur",
+      "name": "Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161",
+      "name_ko": "Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+      "description": "Skull of Tasmanian pademelon, Thylogale billardierii (Desmarest, 1822), 3D model",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161).",
+      "category": "nature",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "SimoneFarina77",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'Thylogale billardierii 3d scan Natural History Museum University of Pisa C 161' by SimoneFarina77 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Thylogale_billardierii_3d_scan_Natural_History_Museum_University_of_Pisa_C_161.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 44978,
+        "triangles": 90000,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.4417,
+            0,
+            -0.3446
+          ],
+          "max": [
+            0.4417,
+            1.65,
+            0.3446
+          ],
+          "size": [
+            0.8835,
+            1.65,
+            0.6892
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 24,488,584 B (90,000 tris) -> WEB 2,159,128 B (90,000 tris, meshopt) / VR 2,158,952 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "1827192b97d82b59ec4eb36052a1b6ef511242922ca2e04a0c59e3b11bc9226b",
+      "downloaded_at": "2026-12-25T09:55:28Z",
+      "verified_at": "2026-12-25T09:55:28Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "nature",
+        "자연사·고고학 표본"
+      ],
+      "preview_image": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/preview.png",
+      "turntable_image": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 22388,
+          "vertices": 885,
+          "triangles": 1796,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "966b377393956a9219a923cb5ce36086ad9c586a5947d0072e141ca0cbaaf887",
+          "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "990e94c498b97456eb074f5fc7dc5e83e3c07e05cfa8236f3b70ee7a1399f493"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6481036,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "990e94c498b97456eb074f5fc7dc5e83e3c07e05cfa8236f3b70ee7a1399f493"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 24488584,
+          "vertices": 44978,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "1827192b97d82b59ec4eb36052a1b6ef511242922ca2e04a0c59e3b11bc9226b"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2158952,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e3e1b0518e4d95db2e842444c29cd2b3c13491a104902c3bfbacbb0afcbfa4d0",
+          "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2159128,
+          "vertices": 270000,
+          "triangles": 90000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "054a69045b10712198ab499e5154277a642bdf6a10601925c383f4d6d30c9ee7",
+          "repo_file": "assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_thylogale_billardierii_3d_scan_natur/wiki_sa_thylogale_billardierii_3d_scan_natur_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "wiki_sa_zephyrgutenbermonumentstl",
+      "name": "ZEPHYRGutenberMonumentSTL",
+      "name_ko": "ZEPHYRGutenberMonumentSTL (Wikimedia CC BY-SA 문화유산 기념물)",
+      "description": "Test Upload of the 3D Model trying to visualize color on 3D model on Wikimedia",
+      "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (ZEPHYRGutenberMonumentSTL).",
+      "category": "heritage",
+      "subcategory": "wikimedia_3d",
+      "asset_tier": "A",
+      "country": "INTL",
+      "region": "Global",
+      "location": "",
+      "provider": "Wikimedia Commons 3D Archive",
+      "author": "VittorioLauro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl",
+      "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/ZEPHYRGutenberMonumentSTL.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_bucket": "cc_by_sa",
+      "license_grade": "YELLOW",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "copyright_notice": "'ZEPHYRGutenberMonumentSTL' by VittorioLauro (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "attribution": "'ZEPHYRGutenberMonumentSTL' by VittorioLauro (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:ZEPHYRGutenberMonumentSTL.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "unknown",
+        "attribution_required": "allowed",
+        "share_alike_required": "allowed"
+      },
+      "geometry": {
+        "format": "STL/GLB",
+        "vertices": 42222,
+        "triangles": 83959,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -0.7911,
+            0,
+            -0.825
+          ],
+          "max": [
+            0.7911,
+            1.3658,
+            0.825
+          ],
+          "size": [
+            1.5822,
+            1.3658,
+            1.65
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 75.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,198,034 B (83,959 tris) -> WEB 2,094,544 B (83,959 tris, meshopt) / VR 2,177,252 B (83,900 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "24935c93cac94b7438e48c17d3ddf6e64b80794ff61719fbfc240183c77387b0",
+      "downloaded_at": "2026-12-25T09:54:24Z",
+      "verified_at": "2026-12-25T09:54:24Z",
+      "tags": [
+        "wikimedia",
+        "cc-by-sa",
+        "sharealike",
+        "heritage",
+        "sculpture",
+        "heritage",
+        "문화유산 기념물"
+      ],
+      "preview_image": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/preview.png",
+      "turntable_image": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 21872,
+          "vertices": 885,
+          "triangles": 1679,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e3d31e503ccaa355717f64e62efe84789506bab7a281cc1ff8cec2789d40b3a2",
+          "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 6046272,
+          "vertices": 251877,
+          "triangles": 83959,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4776bb81b74f2bfd9f7c608b8d8535bbb8e997465952d9b64079e98b99eae357"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 6046272,
+          "vertices": 251877,
+          "triangles": 83959,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4776bb81b74f2bfd9f7c608b8d8535bbb8e997465952d9b64079e98b99eae357"
+        },
+        "SOURCE": {
+          "format": "STL",
+          "file_size": 4198034,
+          "vertices": 42222,
+          "triangles": 83959,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "24935c93cac94b7438e48c17d3ddf6e64b80794ff61719fbfc240183c77387b0"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 2177252,
+          "vertices": 251700,
+          "triangles": 83900,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "48c2b48bd0a9a0c37881ca70a8a0e83399f617611da5a34518ad1dc6e1048bb8",
+          "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 2094544,
+          "vertices": 251877,
+          "triangles": 83959,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "d5d444fb5cf3b4cc92cbe9ef77b598916af8c1206f9617b73441df59208587ba",
+          "repo_file": "assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_zephyrgutenbermonumentstl/wiki_sa_zephyrgutenbermonumentstl_web.glb"
         }
       }
     },

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_rome_ship_trireme",
+  "name": "0 A.D. rome ship trireme",
+  "name_ko": "0 A.D. rome ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the civilization of the ancient Romans from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. rome ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/0_A.D._rome_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2570,
+    "triangles": 4504,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1613,
+        0,
+        -0.1979
+      ],
+      "max": [
+        0.1613,
+        1.65,
+        0.1979
+      ],
+      "size": [
+        0.3226,
+        1.65,
+        0.3959
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 225,284 B (4,504 tris) -> WEB 92,920 B (4,504 tris, meshopt) / VR 97,584 B (4,504 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49c90212dfec386d73fbdde47e9feb363a30b76231b0532e26a5dc7fef389246",
+  "downloaded_at": "2026-12-25T09:55:33Z",
+  "verified_at": "2026-12-25T09:55:33Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12800,
+      "vertices": 539,
+      "triangles": 799,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afd7cd9c127805cdcd26497a6c596428f954ab30a0cb84e5da70f8f05b6795d9",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 325884,
+      "vertices": 13512,
+      "triangles": 4504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c73aedb215ec562933447781178a5e12cb1fdf7e72d7e7e101a9d7215c5173cf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 325884,
+      "vertices": 13512,
+      "triangles": 4504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c73aedb215ec562933447781178a5e12cb1fdf7e72d7e7e101a9d7215c5173cf"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 225284,
+      "vertices": 2570,
+      "triangles": 4504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "49c90212dfec386d73fbdde47e9feb363a30b76231b0532e26a5dc7fef389246"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 97584,
+      "vertices": 13512,
+      "triangles": 4504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1b73e911bf0e29b006078d290e7112d7ea185c3c46c563b63f42665caf4470a8",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 92920,
+      "vertices": 13512,
+      "triangles": 4504,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83a970ff6a26c3ad6e9455b7da6586738ff3dae10a62c25906f2543aa2287645",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb"
+    }
+  }
+}

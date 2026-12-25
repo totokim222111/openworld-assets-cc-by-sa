@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_sele_wonder_reliefs",
+  "name": "0 A.D. sele wonder reliefs",
+  "name_ko": "0 A.D. sele wonder reliefs (Wikimedia CC BY-SA 문화유산 기념물)",
+  "description": "A structural mesh of the Seleucid civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 문화유산 기념물 3D 스캔 (0 A.D. sele wonder reliefs).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/0_A.D._sele_wonder_reliefs.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. sele wonder reliefs' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. sele wonder reliefs' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._sele_wonder_reliefs.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 7052,
+    "triangles": 11850,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3054,
+        0,
+        -0.4029
+      ],
+      "max": [
+        0.3054,
+        1.65,
+        0.4029
+      ],
+      "size": [
+        0.6108,
+        1.65,
+        0.8059
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 592,584 B (11,850 tris) -> WEB 240,760 B (11,850 tris, meshopt) / VR 252,768 B (11,850 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "452f5e0139dcbcba864768eb62374670581ff9e46e574814dd7e3afd45ebe5b6",
+  "downloaded_at": "2026-12-25T09:53:56Z",
+  "verified_at": "2026-12-25T09:53:56Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "문화유산 기념물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25264,
+      "vertices": 1234,
+      "triangles": 1485,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "baecf7271a3a9d065b53cd8a98dcb2f1af629b0f759e844da7527f1e52d9638f",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 854804,
+      "vertices": 35550,
+      "triangles": 11850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9456495ad36d91e1077c2e1ba37bf3b1a4845380fd7bf6399213431111592f71"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 854804,
+      "vertices": 35550,
+      "triangles": 11850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9456495ad36d91e1077c2e1ba37bf3b1a4845380fd7bf6399213431111592f71"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 592584,
+      "vertices": 7052,
+      "triangles": 11850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "452f5e0139dcbcba864768eb62374670581ff9e46e574814dd7e3afd45ebe5b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 252768,
+      "vertices": 35550,
+      "triangles": 11850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f32ea260ab490434dfeade39fb569965f0bfaf41d3217937c4bc085ab7cd6141",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 240760,
+      "vertices": 35550,
+      "triangles": 11850,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a13d0184143f0e0f243766b715b56e18e412f9427fe6d22b57813b9230da6f2",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_sele_wonder_reliefs/wiki_sa_0_a_d_sele_wonder_reliefs_web.glb"
+    }
+  }
+}

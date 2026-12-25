@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_brazilian_battleship_riachuelo_1914_",
+  "name": "Brazilian battleship Riachuelo (1914) - Project 781 3D model",
+  "name_ko": "Brazilian battleship Riachuelo (1914) - Project 781 3D model (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "Technical schematic 3D model (1:1 metric scale, Z-up CAD orientation) of the cancelled Brazilian super-dreadnought battleship Riachuelo (Armstrong Whitworth Design No. 781, High Walker Yard No. 879, ordered in May 1914 and cancelled in May 1915), created as a visual aid to understand the ship's dimensions and proportio",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (Brazilian battleship Riachuelo (1914) - Project 781 3D model).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Maikê",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Brazilian_battleship_Riachuelo_%281914%29_-_Project_781_3D_model.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3494,
+    "triangles": 4868,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.2361
+      ],
+      "max": [
+        0.825,
+        0.3349,
+        0.2361
+      ],
+      "size": [
+        1.65,
+        0.3349,
+        0.4722
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 243,484 B (4,868 tris) -> WEB 94,688 B (4,868 tris, meshopt) / VR 99,720 B (4,868 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad0ab80d2c560b7e9c6f0eac1052379ca946699faaa3ad5f99b91cf82ad72729",
+  "downloaded_at": "2026-12-25T09:55:40Z",
+  "verified_at": "2026-12-25T09:55:40Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13836,
+      "vertices": 650,
+      "triangles": 795,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c3aef479a357251ddae9ec9365aa2b127183edc2beb3a0c256491ab60a8e902",
+      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 351804,
+      "vertices": 14604,
+      "triangles": 4868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89cb84872bc4fd496adba91fff595f6e6bb56a0c852b652eaae73f2b2feed9c4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 351804,
+      "vertices": 14604,
+      "triangles": 4868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89cb84872bc4fd496adba91fff595f6e6bb56a0c852b652eaae73f2b2feed9c4"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 243484,
+      "vertices": 3494,
+      "triangles": 4868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ad0ab80d2c560b7e9c6f0eac1052379ca946699faaa3ad5f99b91cf82ad72729"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 99720,
+      "vertices": 14604,
+      "triangles": 4868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "75b04e4b247a2b6128bddf70e7bed1beef8010d259f4f9662f863fa3c015fe16",
+      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 94688,
+      "vertices": 14604,
+      "triangles": 4868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a7aa167df937b8c2a916b56df9d1a74374a3235d91abd51d31e4248e14f41968",
+      "repo_file": "assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_brazilian_battleship_riachuelo_1914_/wiki_sa_brazilian_battleship_riachuelo_1914__web.glb"
+    }
+  }
+}

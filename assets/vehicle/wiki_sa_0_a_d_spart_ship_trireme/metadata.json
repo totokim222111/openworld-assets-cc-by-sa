@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_spart_ship_trireme",
+  "name": "0 A.D. spart ship trireme",
+  "name_ko": "0 A.D. spart ship trireme (Wikimedia CC BY-SA 교통·구조물)",
+  "description": "A structural mesh of the Spartan civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 교통·구조물 3D 스캔 (0 A.D. spart ship trireme).",
+  "category": "vehicle",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/0_A.D._spart_ship_trireme.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3791,
+    "triangles": 5254,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1641,
+        0,
+        -0.256
+      ],
+      "max": [
+        0.1641,
+        1.65,
+        0.256
+      ],
+      "size": [
+        0.3282,
+        1.65,
+        0.512
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 262,784 B (5,254 tris) -> WEB 105,204 B (5,254 tris, meshopt) / VR 110,656 B (5,254 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c4999b959b78e9223b2d0185e408ece7a053c8db1de778674f9a413d940fb1b9",
+  "downloaded_at": "2026-12-25T09:55:35Z",
+  "verified_at": "2026-12-25T09:55:35Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "vehicle",
+    "교통·구조물"
+  ],
+  "preview_image": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/preview.png",
+  "turntable_image": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13016,
+      "vertices": 601,
+      "triangles": 714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68efd074d990c1c9b22c4d4bc755fbaf88faeb27381b60409fc8fbfea50310fa",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 379868,
+      "vertices": 15762,
+      "triangles": 5254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b21b19e5e4a4298744667c705902a7a7b30c837008db8a822bdb4205a87978e8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 379868,
+      "vertices": 15762,
+      "triangles": 5254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b21b19e5e4a4298744667c705902a7a7b30c837008db8a822bdb4205a87978e8"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 262784,
+      "vertices": 3791,
+      "triangles": 5254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c4999b959b78e9223b2d0185e408ece7a053c8db1de778674f9a413d940fb1b9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 110656,
+      "vertices": 15762,
+      "triangles": 5254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ee59e341a6611ed7a102db98b5401e05f8620c1bad66a9c7c0d166f9c8c8eb5a",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105204,
+      "vertices": 15762,
+      "triangles": 5254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "14460c6100ecb035e4f7f847392d2a5e012a1c97191ebb35dafe2993f9755f05",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_spart_ship_trireme/wiki_sa_0_a_d_spart_ship_trireme_web.glb"
+    }
+  }
+}

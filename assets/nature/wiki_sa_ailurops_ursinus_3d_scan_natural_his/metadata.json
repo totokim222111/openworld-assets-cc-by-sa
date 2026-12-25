@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_ailurops_ursinus_3d_scan_natural_his",
+  "name": "Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254",
+  "name_ko": "Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254 (Wikimedia CC BY-SA 자연사·고고학 표본)",
+  "description": "Skull of Sulawesi bear cuscus, Ailurops ursinus (Temminck, 1824), 3D model",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 자연사·고고학 표본 3D 스캔 (Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254).",
+  "category": "nature",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Patrizia17",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Ailurops ursinus 3d scan Natural History Museum University of Pisa C 1254' by Patrizia17 (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Ailurops_ursinus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1254.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45003,
+    "triangles": 89998,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.506,
+        0,
+        -0.5426
+      ],
+      "max": [
+        0.506,
+        1.65,
+        0.5426
+      ],
+      "size": [
+        1.012,
+        1.65,
+        1.0852
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,384,634 B (89,998 tris) -> WEB 2,202,196 B (89,996 tris, meshopt) / VR 2,202,016 B (89,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9f9c080cf8b2ffb4928da3a5ae096a30ac76be9af8246adf8f4b1fc91c408c77",
+  "downloaded_at": "2026-12-25T09:54:50Z",
+  "verified_at": "2026-12-25T09:54:50Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "nature",
+    "자연사·고고학 표본"
+  ],
+  "preview_image": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/preview.png",
+  "turntable_image": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22376,
+      "vertices": 885,
+      "triangles": 1794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "997974364e2e4c072f69a41157e7bc1a00dfb872a4f658f9d67bfc93a66076c2",
+      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6480892,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c4aaa175438f63437669d62f438a6505c8d4659b6c3ecf22d2ace3cf6cada73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6480892,
+      "vertices": 269994,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c4aaa175438f63437669d62f438a6505c8d4659b6c3ecf22d2ace3cf6cada73"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 27384634,
+      "vertices": 45003,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9f9c080cf8b2ffb4928da3a5ae096a30ac76be9af8246adf8f4b1fc91c408c77"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2202016,
+      "vertices": 269978,
+      "triangles": 89996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6fb9ee83a80c29c5771f3ac9a3238b706ee736c5cd1a3b35a5861ea4627dea05",
+      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2202196,
+      "vertices": 269978,
+      "triangles": 89996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bab99404e554f0b0be7bdb77d4e81d4075afa84ad7f33ed3cf2ed33cc5e8a92c",
+      "repo_file": "assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_ailurops_ursinus_3d_scan_natural_his/wiki_sa_ailurops_ursinus_3d_scan_natural_his_web.glb"
+    }
+  }
+}

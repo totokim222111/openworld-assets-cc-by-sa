@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_ptol_tower_artillery_complete",
+  "name": "0 A.D. ptol tower artillery complete",
+  "name_ko": "0 A.D. ptol tower artillery complete (Wikimedia CC BY-SA 역사 건축물)",
+  "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 건축물 3D 스캔 (0 A.D. ptol tower artillery complete).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/0_A.D._ptol_tower_artillery_complete.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. ptol tower artillery complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. ptol tower artillery complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_tower_artillery_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1660,
+    "triangles": 2231,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2432,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2432,
+        0.4821,
+        0.825
+      ],
+      "size": [
+        0.4865,
+        0.4821,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 111,634 B (2,231 tris) -> WEB 49,816 B (2,231 tris, meshopt) / VR 52,196 B (2,231 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4b6be360e0380f69db05e81a77a1016525c52485ea7a6876cee17f3c5360b893",
+  "downloaded_at": "2026-12-25T09:53:49Z",
+  "verified_at": "2026-12-25T09:53:49Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25964,
+      "vertices": 1287,
+      "triangles": 1499,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aff718e523503b58c90ac385d5db42b21da7445e61354d35e2ddac82abd34afc",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 162216,
+      "vertices": 6693,
+      "triangles": 2231,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "750c111c79175ccd103aa2d281f98337f13dee813cde19e1ab36bbe7d855229b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 162216,
+      "vertices": 6693,
+      "triangles": 2231,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "750c111c79175ccd103aa2d281f98337f13dee813cde19e1ab36bbe7d855229b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 111634,
+      "vertices": 1660,
+      "triangles": 2231,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4b6be360e0380f69db05e81a77a1016525c52485ea7a6876cee17f3c5360b893"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52196,
+      "vertices": 6693,
+      "triangles": 2231,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f583cf4b5b03d20bbd1e72c510b3a2de80dec9df16f2b614badf960a78d1aa4",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 49816,
+      "vertices": 6693,
+      "triangles": 2231,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e61ba3f85451164d39ac6badca319f629e7d1aeec91577026a993f9451d02ceb",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_ptol_tower_artillery_complete/wiki_sa_0_a_d_ptol_tower_artillery_complete_web.glb"
+    }
+  }
+}
