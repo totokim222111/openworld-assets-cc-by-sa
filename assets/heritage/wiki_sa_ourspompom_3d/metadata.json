@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4c00de113a89410df95189bbc2923b82d40db9fed14a688814a57f13dacff8c6"
+      "checksum": "4c00de113a89410df95189bbc2923b82d40db9fed14a688814a57f13dacff8c6",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ec7b620f5f4e69f2a7cf724b1c2adf7a74bd914b6a2fdaa6fbc46682888f55b7"
+      "checksum": "ec7b620f5f4e69f2a7cf724b1c2adf7a74bd914b6a2fdaa6fbc46682888f55b7",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a250358b93dd2b1aebd8caad7fd51e9512efd286bdeea5c1f1c4c60f2ae40099"
+      "checksum": "a250358b93dd2b1aebd8caad7fd51e9512efd286bdeea5c1f1c4c60f2ae40099",
+      "repo_file": "assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_ourspompom_3d/wiki_sa_ourspompom_3d_web.glb"
     }
   }
 }

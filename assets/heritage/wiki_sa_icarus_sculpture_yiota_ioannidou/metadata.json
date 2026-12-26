@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "32d175a39f77871639e8901396bc97956695969448d438852c44811666afdf31"
+      "checksum": "32d175a39f77871639e8901396bc97956695969448d438852c44811666afdf31",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "12957ccdea4532f72bc0a6f64062651ee01d6327e78b2c1cfc2cb43b9745f17b"
+      "checksum": "12957ccdea4532f72bc0a6f64062651ee01d6327e78b2c1cfc2cb43b9745f17b",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "beb10e4224ef754b46c23471676c8f7a62a9cb68a73a93da36f255a23386eb2b"
+      "checksum": "beb10e4224ef754b46c23471676c8f7a62a9cb68a73a93da36f255a23386eb2b",
+      "repo_file": "assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_icarus_sculpture_yiota_ioannidou/wiki_sa_icarus_sculpture_yiota_ioannidou_web.glb"
     }
   }
 }

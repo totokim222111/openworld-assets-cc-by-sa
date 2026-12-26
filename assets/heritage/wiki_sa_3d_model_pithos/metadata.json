@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a7eeb3142eb263e7a25ab1b2759468fa9762b6feefb2cde64661140bff446037"
+      "checksum": "a7eeb3142eb263e7a25ab1b2759468fa9762b6feefb2cde64661140bff446037",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d0523ef65c7af8f989a7317df09f19aeb7461c4da15f6f8e3225b21f3f3795bf"
+      "checksum": "d0523ef65c7af8f989a7317df09f19aeb7461c4da15f6f8e3225b21f3f3795bf",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0a5cdb2247c1c33feed9749e3f3a433ed65211c714a09a26bc5c633cee537af5"
+      "checksum": "0a5cdb2247c1c33feed9749e3f3a433ed65211c714a09a26bc5c633cee537af5",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_pithos/wiki_sa_3d_model_pithos_web.glb"
     }
   }
 }

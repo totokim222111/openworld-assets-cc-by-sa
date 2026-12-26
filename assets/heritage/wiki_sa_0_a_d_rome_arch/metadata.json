@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "c2bd50362ce1743d17ee78a047bb2d001bc6d97c445b6191355df42b4fcf00b5"
+      "checksum": "c2bd50362ce1743d17ee78a047bb2d001bc6d97c445b6191355df42b4fcf00b5",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2c93664a5936cd3a132341ca7a6844033ab16795a122230a05296d0e4f59f382"
+      "checksum": "2c93664a5936cd3a132341ca7a6844033ab16795a122230a05296d0e4f59f382",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "32d0ed703641ffd617b0f6c811ed4c6f8ee473351e6f255db9089f3b2f2de936"
+      "checksum": "32d0ed703641ffd617b0f6c811ed4c6f8ee473351e6f255db9089f3b2f2de936",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_rome_arch/wiki_sa_0_a_d_rome_arch_web.glb"
     }
   }
 }

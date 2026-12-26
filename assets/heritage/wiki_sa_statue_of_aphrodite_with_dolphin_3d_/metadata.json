@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_statue_of_aphrodite_with_dolphin_3d_",
+  "name": "Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL)",
+  "name_ko": "Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 고대·중세 유물)",
+  "description": "A 3D scan of a statue of Aphrodite depicted with a dolphin, photographed and processed by Omar El Atabany as part of volunteer photogrammetry documentation of Egyptian heritage objects. This file is the untextured mesh geometry only, as required for Commons' current STL-only 3D support. A textured, colored version of t",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대·중세 유물 3D 스캔 (Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "OmarElAtabany",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Statue_of_Aphrodite_with_dolphin%2C_3D_photogrammetry_scan_%28STL%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 49996,
+    "triangles": 100008,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4114,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.4114,
+        0.8191,
+        0.825
+      ],
+      "size": [
+        0.8228,
+        0.8191,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,000,484 B (100,008 tris) -> WEB 2,561,612 B (100,008 tris, meshopt) / VR 2,561,436 B (100,008 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "18e85ffe3e575d75c1d61d7fc627b4b9b2e7844fc61a96fe39bf4e7578ef85ce",
+  "downloaded_at": "2026-12-26T06:57:34Z",
+  "verified_at": "2026-12-26T06:57:34Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대·중세 유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25580,
+      "vertices": 992,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5cf781b0ada248c67ca99dff93fed9177e46598ae221c958b8bc8e284cd3ef04",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7202296,
+      "vertices": 300024,
+      "triangles": 100008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db4c47630ca8073a13abfe85d90c4cc5e6808e753746806c2ea976b0eff210ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7202296,
+      "vertices": 300024,
+      "triangles": 100008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db4c47630ca8073a13abfe85d90c4cc5e6808e753746806c2ea976b0eff210ef"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5000484,
+      "vertices": 49996,
+      "triangles": 100008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "18e85ffe3e575d75c1d61d7fc627b4b9b2e7844fc61a96fe39bf4e7578ef85ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2561436,
+      "vertices": 300024,
+      "triangles": 100008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f4a77e55c3293882323e6e2d6423f22b13d99276cfd28606108402da9e79ea66",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2561612,
+      "vertices": 300024,
+      "triangles": 100008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bb4b5309aaa6f5dcdd1272ac5d6cd74a9e78e820936fb143b546f46587707b5c",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_aphrodite_with_dolphin_3d_/wiki_sa_statue_of_aphrodite_with_dolphin_3d__web.glb"
+    }
+  }
+}

@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f352046c812573e126d5f0cb5cc03b73d7549d91ae5d4b672f4044a513a5cac7"
+      "checksum": "f352046c812573e126d5f0cb5cc03b73d7549d91ae5d4b672f4044a513a5cac7",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1bbb81a4a84f4c88210e36fac9e9fa2aff0993157dcb175a16af02412dd013e9"
+      "checksum": "1bbb81a4a84f4c88210e36fac9e9fa2aff0993157dcb175a16af02412dd013e9",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1eaa485a6c3112694bbb13774b6c3dd8203d46cbec348777a3ff1521ea2a9b60"
+      "checksum": "1eaa485a6c3112694bbb13774b6c3dd8203d46cbec348777a3ff1521ea2a9b60",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_fish_plate/wiki_sa_3d_model_fish_plate_web.glb"
     }
   }
 }

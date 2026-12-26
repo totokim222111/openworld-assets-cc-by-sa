@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1ab98dadf122f886213acdba96a57c60c2b5c18e272bf46b42a5dce8fb2e0ffb"
+      "checksum": "1ab98dadf122f886213acdba96a57c60c2b5c18e272bf46b42a5dce8fb2e0ffb",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b2be11b279d326cefc0665c104abbf40f3f3157b44807a36f83004b75c677628"
+      "checksum": "b2be11b279d326cefc0665c104abbf40f3f3157b44807a36f83004b75c677628",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "df35030d1feb46b2ce2a71f9cad0735d448a269969429de9c2ace7ac9c1cc93c"
+      "checksum": "df35030d1feb46b2ce2a71f9cad0735d448a269969429de9c2ace7ac9c1cc93c",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_trireme/wiki_sa_0_a_d_ptol_ship_trireme_web.glb"
     }
   }
 }

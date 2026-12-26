@@ -87,7 +87,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "1180276abb42bae0a2e86ea67aee1bf4c4917953ada87a91edd9b6e41884b05a"
+      "checksum": "1180276abb42bae0a2e86ea67aee1bf4c4917953ada87a91edd9b6e41884b05a",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -127,7 +129,9 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "35428c44bde0b0c5efb371ec0ad60759a8b1b854e3db06bcb7cfa216c72326fc"
+      "checksum": "35428c44bde0b0c5efb371ec0ad60759a8b1b854e3db06bcb7cfa216c72326fc",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -137,7 +141,9 @@
       "draw_calls": 60,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "92be946b14f321768de90dac269e2ecbeb7d292a7879244a9f38e0819f62d52b"
+      "checksum": "92be946b14f321768de90dac269e2ecbeb7d292a7879244a9f38e0819f62d52b",
+      "repo_file": "assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_shipwrecked_boat_model/oga_ccbysa_shipwrecked_boat_model_web.glb"
     }
   }
 }

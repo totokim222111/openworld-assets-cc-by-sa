@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_pers_fortress_b",
+  "name": "0 A.D. pers fortress b",
+  "name_ko": "0 A.D. pers fortress b (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (0 A.D. pers fortress b).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_fortress_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/0_A.D._pers_fortress_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. pers fortress b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_fortress_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. pers fortress b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_fortress_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3692,
+    "triangles": 5028,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.673,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.673,
+        1.3323,
+        0.825
+      ],
+      "size": [
+        1.346,
+        1.3323,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 251,484 B (5,028 tris) -> WEB 103,568 B (5,028 tris, meshopt) / VR 108,760 B (5,028 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa7c5291f9859d30d6875a3942cac09c4ad41fb4352f8edc76f8ecd8e50c2dd0",
+  "downloaded_at": "2026-12-26T06:57:06Z",
+  "verified_at": "2026-12-26T06:57:06Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_pers_fortress_b/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_pers_fortress_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27764,
+      "vertices": 1455,
+      "triangles": 1463,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4112ca35a44326e5b499836880b78ad90e4ab6384b485417bddd438b1928eb94",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 363604,
+      "vertices": 15084,
+      "triangles": 5028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7bc381f38d9a46cb06c0f25ab3b379b1d9952bbfcbdf8415e428a70870a756ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 363604,
+      "vertices": 15084,
+      "triangles": 5028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7bc381f38d9a46cb06c0f25ab3b379b1d9952bbfcbdf8415e428a70870a756ad"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 251484,
+      "vertices": 3692,
+      "triangles": 5028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fa7c5291f9859d30d6875a3942cac09c4ad41fb4352f8edc76f8ecd8e50c2dd0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 108760,
+      "vertices": 15084,
+      "triangles": 5028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff33a114c16a4feba7feb48992e0a65c6223bb32307145b1fe142e636617778f",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103568,
+      "vertices": 15084,
+      "triangles": 5028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "06be7fc0938b48f87af370c24c55f083299add0fad3d769d1ec41be8ebb70e9d",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_fortress_b/wiki_sa_0_a_d_pers_fortress_b_web.glb"
+    }
+  }
+}

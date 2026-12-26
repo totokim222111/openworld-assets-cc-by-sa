@@ -87,7 +87,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6b25e6bff8d083ca9b0f169cff53a2185f7f54d9103a55a13d636788ec919c02"
+      "checksum": "6b25e6bff8d083ca9b0f169cff53a2185f7f54d9103a55a13d636788ec919c02",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -127,7 +129,9 @@
       "draw_calls": 1,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "bbbdb438e11eb22685f836f691c3a1f28e72c5a53d236cf49c7c0db65b685b0d"
+      "checksum": "bbbdb438e11eb22685f836f691c3a1f28e72c5a53d236cf49c7c0db65b685b0d",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -137,7 +141,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "a5037bed6c8429ecd1042bab91841e4ea71bc48e4f20e3176566e1e3181bc366"
+      "checksum": "a5037bed6c8429ecd1042bab91841e4ea71bc48e4f20e3176566e1e3181bc366",
+      "repo_file": "assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_re_laser_rifle/oga_ccbysa_re_laser_rifle_web.glb"
     }
   }
 }

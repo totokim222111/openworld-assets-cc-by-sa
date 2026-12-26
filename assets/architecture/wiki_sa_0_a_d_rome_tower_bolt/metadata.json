@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "002227e550a7bf7e51d17b49b411c7378c807b7eb95cf25f5d0305870358a777"
+      "checksum": "002227e550a7bf7e51d17b49b411c7378c807b7eb95cf25f5d0305870358a777",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "354a55fedc2d2dec7306a862595b05add11f20aeef8cc782f17b08585216790e"
+      "checksum": "354a55fedc2d2dec7306a862595b05add11f20aeef8cc782f17b08585216790e",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6dfd8fbbe2edbb6769b0727a3480847133e2071a9fac34367577bbdc953e9a1d"
+      "checksum": "6dfd8fbbe2edbb6769b0727a3480847133e2071a9fac34367577bbdc953e9a1d",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_rome_tower_bolt/wiki_sa_0_a_d_rome_tower_bolt_web.glb"
     }
   }
 }

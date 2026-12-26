@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6a33cbf38c8bbfafe6311503e4f4b0091d9bab09f2ca8adf24e95e5c04f8615b"
+      "checksum": "6a33cbf38c8bbfafe6311503e4f4b0091d9bab09f2ca8adf24e95e5c04f8615b",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8bb5076df88750887720f14d4062d3ba59c05d91bd4b0e6ffcbb8502eb969d26"
+      "checksum": "8bb5076df88750887720f14d4062d3ba59c05d91bd4b0e6ffcbb8502eb969d26",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "da927455290c64bf75ddb11efdf7e89821ddf10baa6a6f03b73187539faee98d"
+      "checksum": "da927455290c64bf75ddb11efdf7e89821ddf10baa6a6f03b73187539faee98d",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_han_ship_tower/wiki_sa_0_a_d_han_ship_tower_web.glb"
     }
   }
 }

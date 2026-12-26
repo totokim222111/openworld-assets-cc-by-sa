@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7208b24ccaec05f9dd3e5df83aa1aed47f995a660e66bbee408c10ee8b1a5fb1"
+      "checksum": "7208b24ccaec05f9dd3e5df83aa1aed47f995a660e66bbee408c10ee8b1a5fb1",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7e47edf4a0be1516c411ee16d47af2ad187b37c0c1fdfc94f4a26a86cd70ef46"
+      "checksum": "7e47edf4a0be1516c411ee16d47af2ad187b37c0c1fdfc94f4a26a86cd70ef46",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f0ba013ba8200b93d3cab496e79262006aed5971955c6618c25d78c9dd56ba20"
+      "checksum": "f0ba013ba8200b93d3cab496e79262006aed5971955c6618c25d78c9dd56ba20",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_bell_krater/wiki_sa_3d_model_bell_krater_web.glb"
     }
   }
 }

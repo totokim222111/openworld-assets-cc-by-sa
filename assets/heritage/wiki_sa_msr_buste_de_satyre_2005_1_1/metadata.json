@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_msr_buste_de_satyre_2005_1_1",
+  "name": "MSR-Buste-de-satyre-2005-1-1",
+  "name_ko": "MSR-Buste-de-satyre-2005-1-1 (Wikimedia CC BY-SA 박물관 조각·청동)",
+  "description": "Wikimedia Commons 3D scan (MSR-Buste-de-satyre-2005-1-1)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각·청동 3D 스캔 (MSR-Buste-de-satyre-2005-1-1).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Musée Saint-Raymond/IMA Solutions",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MSR-Buste-de-satyre-2005-1-1.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/MSR-Buste-de-satyre-2005-1-1.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'MSR-Buste-de-satyre-2005-1-1' by Musée Saint-Raymond/IMA Solutions (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:MSR-Buste-de-satyre-2005-1-1.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'MSR-Buste-de-satyre-2005-1-1' by Musée Saint-Raymond/IMA Solutions (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:MSR-Buste-de-satyre-2005-1-1.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 50000,
+    "triangles": 99996,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4753,
+        0,
+        -0.3457
+      ],
+      "max": [
+        0.4753,
+        1.65,
+        0.3457
+      ],
+      "size": [
+        0.9507,
+        1.65,
+        0.6913
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,999,884 B (99,996 tris) -> WEB 2,545,408 B (99,996 tris, meshopt) / VR 2,545,232 B (99,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "51332364ffabde5fe299b3ed47aad5113bc7df9782ade9e26a3ed41dd9a48bcf",
+  "downloaded_at": "2026-12-26T06:57:58Z",
+  "verified_at": "2026-12-26T06:57:58Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각·청동"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25196,
+      "vertices": 1001,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eeb493c745ae4de0b0b988269dc8bfc113fffb28df2dee79c4ddb9da5ec9f379",
+      "repo_file": "assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7200952,
+      "vertices": 299988,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3d68383c9d7122ddde7491c7e35a86a76b715a70ca61fc153ba23ba14690ba2b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7200952,
+      "vertices": 299988,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3d68383c9d7122ddde7491c7e35a86a76b715a70ca61fc153ba23ba14690ba2b"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 4999884,
+      "vertices": 50000,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "51332364ffabde5fe299b3ed47aad5113bc7df9782ade9e26a3ed41dd9a48bcf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2545232,
+      "vertices": 299988,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "045f3501bf637930ca09b47d978d8267b7b06e7dcf4bfc02c5a9842ce2a5fd45",
+      "repo_file": "assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2545408,
+      "vertices": 299988,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "610a2e2bd3923c88d4edf399afc96d26475eb908fa001fd189ff431e15480004",
+      "repo_file": "assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_buste_de_satyre_2005_1_1/wiki_sa_msr_buste_de_satyre_2005_1_1_web.glb"
+    }
+  }
+}

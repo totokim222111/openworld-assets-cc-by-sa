@@ -87,7 +87,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f64c2e7fc0de2ac984472893eba7201d0d8cbf5fb8297893e3ecb0cd2d42536d"
+      "checksum": "f64c2e7fc0de2ac984472893eba7201d0d8cbf5fb8297893e3ecb0cd2d42536d",
+      "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -127,7 +129,9 @@
       "draw_calls": 3,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "03750dc954713fa66365127079b1cf30f4d4e545cdda8f33ee3dc1ffb46b8bdf"
+      "checksum": "03750dc954713fa66365127079b1cf30f4d4e545cdda8f33ee3dc1ffb46b8bdf",
+      "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -137,7 +141,9 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "7d8f03744d8e7495bc58c3c6e78d51a7def4a55e4467e1c65b6370935882896e"
+      "checksum": "7d8f03744d8e7495bc58c3c6e78d51a7def4a55e4467e1c65b6370935882896e",
+      "repo_file": "assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_hamburger/oga_ccbysa_hamburger_web.glb"
     }
   }
 }

@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "36631867789809302222671250657c92617478e6e4ac246ffead0babe67f0cf1"
+      "checksum": "36631867789809302222671250657c92617478e6e4ac246ffead0babe67f0cf1",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d16c4c91216811d4ce17d9e52bcf5950526cf9e848a77a73b14e966007c07abf"
+      "checksum": "d16c4c91216811d4ce17d9e52bcf5950526cf9e848a77a73b14e966007c07abf",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e01ced9e01fbbd531824ab7baafa0e09be1c7d369839a0a9772bfa32ea0ef112"
+      "checksum": "e01ced9e01fbbd531824ab7baafa0e09be1c7d369839a0a9772bfa32ea0ef112",
+      "repo_file": "assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi/wiki_sa_bust_of_marcus_aurelus_mahg_19050_hi_web.glb"
     }
   }
 }

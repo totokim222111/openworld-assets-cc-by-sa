@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "9bb1f8354cdf513f095c47c9adafd0ee080038bcec1deea96239a4705cc0c1f6"
+      "checksum": "9bb1f8354cdf513f095c47c9adafd0ee080038bcec1deea96239a4705cc0c1f6",
+      "repo_file": "assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d0a708c66c3a2848ad064f447010fcd5cb53137dee17896599d8ed371e825566"
+      "checksum": "d0a708c66c3a2848ad064f447010fcd5cb53137dee17896599d8ed371e825566",
+      "repo_file": "assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b134e003e6291cc399137ba984e4b3eb929c42e5ba101aa1c76d9560521fab47"
+      "checksum": "b134e003e6291cc399137ba984e4b3eb929c42e5ba101aa1c76d9560521fab47",
+      "repo_file": "assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_tamandare_vessel/wiki_sa_tamandare_vessel_web.glb"
     }
   }
 }

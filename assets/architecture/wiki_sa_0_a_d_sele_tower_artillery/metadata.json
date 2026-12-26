@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "e660fe6b9d75d643adcfbbd4bfb7f13202010a291adc3a9769bc02a645f03d51"
+      "checksum": "e660fe6b9d75d643adcfbbd4bfb7f13202010a291adc3a9769bc02a645f03d51",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "92172214ca78c02671bbdb02dbba2acd7f853fc3c92ce3beb540f8a60665e4e0"
+      "checksum": "92172214ca78c02671bbdb02dbba2acd7f853fc3c92ce3beb540f8a60665e4e0",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "93656b7b57ca678e8ca2f9a92ffcaeaab0b7d332bc6b68eac5bc38abd7c71188"
+      "checksum": "93656b7b57ca678e8ca2f9a92ffcaeaab0b7d332bc6b68eac5bc38abd7c71188",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_sele_tower_artillery/wiki_sa_0_a_d_sele_tower_artillery_web.glb"
     }
   }
 }

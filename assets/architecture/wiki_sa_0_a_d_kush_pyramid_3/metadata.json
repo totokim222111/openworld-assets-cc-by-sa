@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_kush_pyramid_3",
+  "name": "0 A.D. kush pyramid 3",
+  "name_ko": "0 A.D. kush pyramid 3 (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "A structural mesh of the Kushite civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (0 A.D. kush pyramid 3).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kush_pyramid_3.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/0_A.D._kush_pyramid_3.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. kush pyramid 3' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_pyramid_3.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. kush pyramid 3' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_pyramid_3.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 694,
+    "triangles": 1032,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3647,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3647,
+        1.4706,
+        0.825
+      ],
+      "size": [
+        0.7293,
+        1.4706,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 51,684 B (1,032 tris) -> WEB 23,260 B (1,032 tris, meshopt) / VR 24,448 B (1,032 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b69d482c9359ce0a0a1a222e51d21ec50a37e37cbd151f2a2d18968471ec5085",
+  "downloaded_at": "2026-12-26T06:57:02Z",
+  "verified_at": "2026-12-26T06:57:02Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16064,
+      "vertices": 694,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f20ea60e656129b19fbc41b62aa7e01448d38d09ccce53a74062533aea050e40",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 75908,
+      "vertices": 3096,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9a57f400f4025f53dad42f46f0b9a473ff8228e15e147ce573931bdb0460d7d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 75908,
+      "vertices": 3096,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a9a57f400f4025f53dad42f46f0b9a473ff8228e15e147ce573931bdb0460d7d"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 51684,
+      "vertices": 694,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b69d482c9359ce0a0a1a222e51d21ec50a37e37cbd151f2a2d18968471ec5085"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24448,
+      "vertices": 3096,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fe10f49292c1c0b45375352a11b6f3ec0c661563e3996b79b1e1c0d6b297bf88",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 23260,
+      "vertices": 3096,
+      "triangles": 1032,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a1c30d25096fe8aa4bed7dd4a0476e518f2b5a13994fae199e616e52692167d6",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_kush_pyramid_3/wiki_sa_0_a_d_kush_pyramid_3_web.glb"
+    }
+  }
+}

@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5609aeccc0edd52fffe611cb27a72a595b2490a96424c6d850b2dfa3f36766e5"
+      "checksum": "5609aeccc0edd52fffe611cb27a72a595b2490a96424c6d850b2dfa3f36766e5",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "957d1d4852d0e3e6ddff4801bd88e1ff3531aae87dfea8463b79bb3cd2f11d3c"
+      "checksum": "957d1d4852d0e3e6ddff4801bd88e1ff3531aae87dfea8463b79bb3cd2f11d3c",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5c429f4ca3de2e8b96a87df0b8f2a1c20a6349b70d1942ef87f66c75b91210b6"
+      "checksum": "5c429f4ca3de2e8b96a87df0b8f2a1c20a6349b70d1942ef87f66c75b91210b6",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_ptol_ship_quinquereme/wiki_sa_0_a_d_ptol_ship_quinquereme_web.glb"
     }
   }
 }

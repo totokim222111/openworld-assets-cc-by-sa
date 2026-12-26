@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_settlement_seleucid_greek_buil",
+  "name": "0 A.D. settlement seleucid greek buildings",
+  "name_ko": "0 A.D. settlement seleucid greek buildings (Wikimedia CC BY-SA 고대·중세 유물)",
+  "description": "A structural mesh from the campaign from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대·중세 유물 3D 스캔 (0 A.D. settlement seleucid greek buildings).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._settlement_seleucid_greek_buildings.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/0_A.D._settlement_seleucid_greek_buildings.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. settlement seleucid greek buildings' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._settlement_seleucid_greek_buildings.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. settlement seleucid greek buildings' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._settlement_seleucid_greek_buildings.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 3416,
+    "triangles": 3186,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7814,
+        0,
+        -0.0855
+      ],
+      "max": [
+        0.7814,
+        1.65,
+        0.0855
+      ],
+      "size": [
+        1.5628,
+        1.65,
+        0.1711
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 159,384 B (3,186 tris) -> WEB 65,288 B (3,186 tris, meshopt) / VR 68,628 B (3,186 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1a72581fbcffb54a25933628e77fe639139e600388cf01b17ba85543a7622e98",
+  "downloaded_at": "2026-12-26T06:57:23Z",
+  "verified_at": "2026-12-26T06:57:23Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대·중세 유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32508,
+      "vertices": 1828,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f23db44a8619f3bd1cd4e0dff3cf7388fe8f74e673946000dec7b02f1d9dfa79",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 231032,
+      "vertices": 9558,
+      "triangles": 3186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e56702b5a003fabe134d8bce9de59f751d7441f2b2fa92aebecbdf111c08a83"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 231032,
+      "vertices": 9558,
+      "triangles": 3186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e56702b5a003fabe134d8bce9de59f751d7441f2b2fa92aebecbdf111c08a83"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 159384,
+      "vertices": 3416,
+      "triangles": 3186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1a72581fbcffb54a25933628e77fe639139e600388cf01b17ba85543a7622e98"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 68628,
+      "vertices": 9558,
+      "triangles": 3186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f111ca7a847d66e4eef4513cf925061c283cc94cedf5abd28214da21b2a816db",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 65288,
+      "vertices": 9558,
+      "triangles": 3186,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "51abb51c450ad226ff4730e40d8e9adbf4274b6b6529f1e30d188783044f6b26",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_settlement_seleucid_greek_buil/wiki_sa_0_a_d_settlement_seleucid_greek_buil_web.glb"
+    }
+  }
+}

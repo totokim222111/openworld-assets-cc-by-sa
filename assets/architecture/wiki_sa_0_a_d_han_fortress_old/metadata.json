@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_han_fortress_old",
+  "name": "0 A.D. han fortress old",
+  "name_ko": "0 A.D. han fortress old (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "A fortress from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (0 A.D. han fortress old).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._han_fortress_old.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/0_A.D._han_fortress_old.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. han fortress old' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._han_fortress_old.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. han fortress old' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._han_fortress_old.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 7002,
+    "triangles": 11234,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8108,
+        0,
+        -0.7958
+      ],
+      "max": [
+        0.8108,
+        1.65,
+        0.7958
+      ],
+      "size": [
+        1.6216,
+        1.65,
+        1.5917
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 561,784 B (11,234 tris) -> WEB 229,464 B (11,234 tris, meshopt) / VR 240,856 B (11,234 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "74d9df60db47ca8c64a6d4de1b6b2cec3fcbfaa58b8097bac140cff95f56af03",
+  "downloaded_at": "2026-12-26T06:56:52Z",
+  "verified_at": "2026-12-26T06:56:52Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_han_fortress_old/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_han_fortress_old/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28712,
+      "vertices": 1515,
+      "triangles": 1496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c79e4d84a614e94bebb7ba7c53a168f10805ab5975d60cc92cf0012cc9a57f34",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 810464,
+      "vertices": 33702,
+      "triangles": 11234,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa406a52ff26fe950b62a21cb2265a37602285726b723009805f0297dfb14e29"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 810464,
+      "vertices": 33702,
+      "triangles": 11234,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa406a52ff26fe950b62a21cb2265a37602285726b723009805f0297dfb14e29"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 561784,
+      "vertices": 7002,
+      "triangles": 11234,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "74d9df60db47ca8c64a6d4de1b6b2cec3fcbfaa58b8097bac140cff95f56af03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 240856,
+      "vertices": 33702,
+      "triangles": 11234,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b571b0fb31ba9b564a5ac07216cd2f567aa95eb008351a3c7ed5d7ccc779afaf",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 229464,
+      "vertices": 33702,
+      "triangles": 11234,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "81b26361ff03872de4014cc4d23df0502723d12068c37b7bb5759e79fa8e516c",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_han_fortress_old/wiki_sa_0_a_d_han_fortress_old_web.glb"
+    }
+  }
+}

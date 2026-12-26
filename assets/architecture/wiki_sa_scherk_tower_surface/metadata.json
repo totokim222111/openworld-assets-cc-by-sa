@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "fb32e3b3928d16f7f25ef3fab7f0ee480031dabe76bce4e05a1f851073915ea6"
+      "checksum": "fb32e3b3928d16f7f25ef3fab7f0ee480031dabe76bce4e05a1f851073915ea6",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7ed6aca855246ac15aebc0947ad573afc660b2a8230ab9a3ac772be6edd6c9c7"
+      "checksum": "7ed6aca855246ac15aebc0947ad573afc660b2a8230ab9a3ac772be6edd6c9c7",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "b3ec817866e822d5d42a70793a5bbd0fa532d43a4e9da23ab24ba164ef121371"
+      "checksum": "b3ec817866e822d5d42a70793a5bbd0fa532d43a4e9da23ab24ba164ef121371",
+      "repo_file": "assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_scherk_tower_surface/wiki_sa_scherk_tower_surface_web.glb"
     }
   }
 }

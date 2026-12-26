@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7a865d4feb110d711a6dab38b7df6d181a3a43263f06f5055d237e2cbf3569bf"
+      "checksum": "7a865d4feb110d711a6dab38b7df6d181a3a43263f06f5055d237e2cbf3569bf",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "93860296b0227f53b6ae77d29da27c867447f6daee4b56b308a1c2284f9525d6"
+      "checksum": "93860296b0227f53b6ae77d29da27c867447f6daee4b56b308a1c2284f9525d6",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "52bc18a0c57e212dbaf9df968d2e36519962419d165d1683d17d5c64704fe709"
+      "checksum": "52bc18a0c57e212dbaf9df968d2e36519962419d165d1683d17d5c64704fe709",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kantharos/wiki_sa_3d_model_kantharos_web.glb"
     }
   }
 }

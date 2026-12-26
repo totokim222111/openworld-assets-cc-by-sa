@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d5580bd70fe00416d42b32bb5535e3fb1b1e9f2260808e7f3ec136aaae16ff34"
+      "checksum": "d5580bd70fe00416d42b32bb5535e3fb1b1e9f2260808e7f3ec136aaae16ff34",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "04808b9a8679c4d338681166fc0386e48b2ba2477edc1c75a2901b780395d1bf"
+      "checksum": "04808b9a8679c4d338681166fc0386e48b2ba2477edc1c75a2901b780395d1bf",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "087865bf6f6b0eb49fd6b22019f1d8db43e333eb6d9525fd4b306ce48bc1d250"
+      "checksum": "087865bf6f6b0eb49fd6b22019f1d8db43e333eb6d9525fd4b306ce48bc1d250",
+      "repo_file": "assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_skull_3d_sr_file_nevit_dilmen/wiki_sa_skull_3d_sr_file_nevit_dilmen_web.glb"
     }
   }
 }

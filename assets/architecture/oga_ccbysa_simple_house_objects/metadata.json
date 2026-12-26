@@ -87,7 +87,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "be7d0df998d8be53ae9fc1d9281bc0b474de7edc1756fa339fbbcd5fedffb535"
+      "checksum": "be7d0df998d8be53ae9fc1d9281bc0b474de7edc1756fa339fbbcd5fedffb535",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -127,7 +129,9 @@
       "draw_calls": 3,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e8eaed130367ffb8b8e5d470129d1b466716c811bffd16d7caf2e549a71c42f7"
+      "checksum": "e8eaed130367ffb8b8e5d470129d1b466716c811bffd16d7caf2e549a71c42f7",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -137,7 +141,9 @@
       "draw_calls": 15,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9fd7a6a723d91c5dd719dd526375397af86fb0bf1c15c1f6b76f29e0e7f18ef4"
+      "checksum": "9fd7a6a723d91c5dd719dd526375397af86fb0bf1c15c1f6b76f29e0e7f18ef4",
+      "repo_file": "assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/oga_ccbysa_simple_house_objects/oga_ccbysa_simple_house_objects_web.glb"
     }
   }
 }

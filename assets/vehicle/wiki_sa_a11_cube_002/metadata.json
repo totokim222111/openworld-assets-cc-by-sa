@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "9394d21a9060e0c13f93dffa93d2053640655cbc311706b5753f5b6a3d52d14c"
+      "checksum": "9394d21a9060e0c13f93dffa93d2053640655cbc311706b5753f5b6a3d52d14c",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "27f0b6e09f73abef0c3b3f8e2aa5d119d2e49005792ef2e1257482cf5230e36e"
+      "checksum": "27f0b6e09f73abef0c3b3f8e2aa5d119d2e49005792ef2e1257482cf5230e36e",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "97d63c9cb9e8af2c2c336a132ad977666e7ca07b4c5aba9ec2075ae119337b9c"
+      "checksum": "97d63c9cb9e8af2c2c336a132ad977666e7ca07b4c5aba9ec2075ae119337b9c",
+      "repo_file": "assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_a11_cube_002/wiki_sa_a11_cube_002_web.glb"
     }
   }
 }

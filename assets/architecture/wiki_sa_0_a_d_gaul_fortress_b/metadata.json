@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_gaul_fortress_b",
+  "name": "0 A.D. gaul fortress b",
+  "name_ko": "0 A.D. gaul fortress b (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "A Gaul fortress from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (0 A.D. gaul fortress b).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._gaul_fortress_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/0_A.D._gaul_fortress_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. gaul fortress b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._gaul_fortress_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. gaul fortress b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._gaul_fortress_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2682,
+    "triangles": 3986,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6736,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.6736,
+        1.3743,
+        0.825
+      ],
+      "size": [
+        1.3472,
+        1.3743,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 199,384 B (3,986 tris) -> WEB 85,752 B (3,986 tris, meshopt) / VR 89,896 B (3,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf92dfba1799fefad0ebffb327676f738025f2c6c840c6c25c70c8a8a4b1c453",
+  "downloaded_at": "2026-12-26T06:56:49Z",
+  "verified_at": "2026-12-26T06:56:49Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27196,
+      "vertices": 1387,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c089691e4cfda5153ea5742039a0a5c5c24e91d045258521d317a74a05efbfa",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 288604,
+      "vertices": 11958,
+      "triangles": 3986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28311fc001f9f581d0c4de22b894ca2e5c3f8e63f458d998e72ad425d71dcbe0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 288604,
+      "vertices": 11958,
+      "triangles": 3986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28311fc001f9f581d0c4de22b894ca2e5c3f8e63f458d998e72ad425d71dcbe0"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 199384,
+      "vertices": 2682,
+      "triangles": 3986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cf92dfba1799fefad0ebffb327676f738025f2c6c840c6c25c70c8a8a4b1c453"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 89896,
+      "vertices": 11958,
+      "triangles": 3986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5f5eb8a8876ec17676ba87d110d43fb80f908ca1fc3fed4242aeb818b8e3c624",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85752,
+      "vertices": 11958,
+      "triangles": 3986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6cc426b5f0e359e2c0244ee96b35ee61148422c502bbfa86aeaab2754f40cc01",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_gaul_fortress_b/wiki_sa_0_a_d_gaul_fortress_b_web.glb"
+    }
+  }
+}

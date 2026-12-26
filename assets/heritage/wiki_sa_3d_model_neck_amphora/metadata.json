@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "2c328042904710e0244f6c69f165e991a775a9f61506a63bd650198fa93aa9d8"
+      "checksum": "2c328042904710e0244f6c69f165e991a775a9f61506a63bd650198fa93aa9d8",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "eaeffcc5f4c7197a7bdc7c3703d548960a098231d74ec1a1b3bba87381805fff"
+      "checksum": "eaeffcc5f4c7197a7bdc7c3703d548960a098231d74ec1a1b3bba87381805fff",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0cdf7d083f70af1a5b11332c1b6fdaaf0c2dd4da103975fedd819c155e4e415e"
+      "checksum": "0cdf7d083f70af1a5b11332c1b6fdaaf0c2dd4da103975fedd819c155e4e415e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_neck_amphora/wiki_sa_3d_model_neck_amphora_web.glb"
     }
   }
 }

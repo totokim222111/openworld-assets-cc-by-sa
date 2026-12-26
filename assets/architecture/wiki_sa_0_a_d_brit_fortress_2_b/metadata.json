@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_brit_fortress_2_b",
+  "name": "0 A.D. brit fortress 2 b",
+  "name_ko": "0 A.D. brit fortress 2 b (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "The British fortress from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (0 A.D. brit fortress 2 b).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._brit_fortress_2_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/0_A.D._brit_fortress_2_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. brit fortress 2 b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._brit_fortress_2_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. brit fortress 2 b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._brit_fortress_2_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2809,
+    "triangles": 4304,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7544,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.7544,
+        1.5859,
+        0.825
+      ],
+      "size": [
+        1.5088,
+        1.5859,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 215,284 B (4,304 tris) -> WEB 110,624 B (4,304 tris, meshopt) / VR 115,092 B (4,304 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1974c440c9e45ffc3e4d3ba5d104f0a15185894e82616ccabeef2e3f00be2ed7",
+  "downloaded_at": "2026-12-26T06:56:46Z",
+  "verified_at": "2026-12-26T06:56:46Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24672,
+      "vertices": 1179,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "45d1f9995ebd97c33babbccd44974e79692964519e1edeb37b537771c3e53097",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 311480,
+      "vertices": 12912,
+      "triangles": 4304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61be39f695157ce87a0aeb4e9fc7d110fde2ac4d5253e07dc2cb4ebc6a61c7e5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 311480,
+      "vertices": 12912,
+      "triangles": 4304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61be39f695157ce87a0aeb4e9fc7d110fde2ac4d5253e07dc2cb4ebc6a61c7e5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 215284,
+      "vertices": 2809,
+      "triangles": 4304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1974c440c9e45ffc3e4d3ba5d104f0a15185894e82616ccabeef2e3f00be2ed7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 115092,
+      "vertices": 12912,
+      "triangles": 4304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "44f31226d7e8ad5eb6089c12a9a0abb237ef80e39ad10e393c7a8b23975e3e6d",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 110624,
+      "vertices": 12912,
+      "triangles": 4304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8f9ec912fd2728203886ba3a517379694bfefd8c5969269a247e81671bfac473",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_brit_fortress_2_b/wiki_sa_0_a_d_brit_fortress_2_b_web.glb"
+    }
+  }
+}

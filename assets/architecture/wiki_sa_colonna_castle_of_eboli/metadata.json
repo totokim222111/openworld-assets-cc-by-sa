@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d20b0abd6597e12ea636f6823f25be883305a1eb999c415dfa6adb4a0664d07b"
+      "checksum": "d20b0abd6597e12ea636f6823f25be883305a1eb999c415dfa6adb4a0664d07b",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "2537942810b6188f9f83367217e32ef5e78a7c96cd185d9940b5f5f52807ab6d"
+      "checksum": "2537942810b6188f9f83367217e32ef5e78a7c96cd185d9940b5f5f52807ab6d",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "57c62ab4c60e896859df8988b805bbaed3d7d321819f9ad8c3aae176269162f0"
+      "checksum": "57c62ab4c60e896859df8988b805bbaed3d7d321819f9ad8c3aae176269162f0",
+      "repo_file": "assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_colonna_castle_of_eboli/wiki_sa_colonna_castle_of_eboli_web.glb"
     }
   }
 }

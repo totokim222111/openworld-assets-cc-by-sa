@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "259255471ef2ac625c2f24ac6122fdfcd6856c1df72a0f21c7b285c3d8d2c087"
+      "checksum": "259255471ef2ac625c2f24ac6122fdfcd6856c1df72a0f21c7b285c3d8d2c087",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f49986d28fdcd1ecdfd68d480b0a934f1d39b6dfa2ab58a04f3ab08ff48e050e"
+      "checksum": "f49986d28fdcd1ecdfd68d480b0a934f1d39b6dfa2ab58a04f3ab08ff48e050e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "59fd528072fadbc9f0971b5511eb3639529b1367efa348ec69b52700dbdad58e"
+      "checksum": "59fd528072fadbc9f0971b5511eb3639529b1367efa348ec69b52700dbdad58e",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_loutrophoros/wiki_sa_3d_model_loutrophoros_web.glb"
     }
   }
 }

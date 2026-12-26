@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "58ee320e78a51565b8f076e4e196cd2976e2c744edc14941be82e394e5f60075"
+      "checksum": "58ee320e78a51565b8f076e4e196cd2976e2c744edc14941be82e394e5f60075",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4052af413312c68aab500d689e9a313bf8a2672f93f7a3aef4a6b41c032fc214"
+      "checksum": "4052af413312c68aab500d689e9a313bf8a2672f93f7a3aef4a6b41c032fc214",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "73d57b9918b7aa0eb2df4216d34d71bd9f81388ccc70ad8aaad2104a9d7fe900"
+      "checksum": "73d57b9918b7aa0eb2df4216d34d71bd9f81388ccc70ad8aaad2104a9d7fe900",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_iber_tower_1/wiki_sa_0_a_d_iber_tower_1_web.glb"
     }
   }
 }

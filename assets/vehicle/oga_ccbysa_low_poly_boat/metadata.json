@@ -87,7 +87,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "414e83b3a86b88ecdbe6e7daf57ec048be2e556a665fe69c3b49af99234fb22a"
+      "checksum": "414e83b3a86b88ecdbe6e7daf57ec048be2e556a665fe69c3b49af99234fb22a",
+      "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -127,7 +129,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ecb76cc841f83bcb99a500ede612e2b39278e2edf9009ac25825ce25ae8bacfb"
+      "checksum": "ecb76cc841f83bcb99a500ede612e2b39278e2edf9009ac25825ce25ae8bacfb",
+      "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -137,7 +141,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "30c6c0d8b3f9d08d16aee28e2486a0c406c1a3ba4384337cffa620debf4307a6"
+      "checksum": "30c6c0d8b3f9d08d16aee28e2486a0c406c1a3ba4384337cffa620debf4307a6",
+      "repo_file": "assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/oga_ccbysa_low_poly_boat/oga_ccbysa_low_poly_boat_web.glb"
     }
   }
 }

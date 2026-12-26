@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "5220375405b518c5cf2e91018c1f91fbbeb6c7822c9274787b03a242539499b6"
+      "checksum": "5220375405b518c5cf2e91018c1f91fbbeb6c7822c9274787b03a242539499b6",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "db712ff0a5c668e90c5132467bd33cae4ca605706ee0e54ba4e9dfa531390062"
+      "checksum": "db712ff0a5c668e90c5132467bd33cae4ca605706ee0e54ba4e9dfa531390062",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "358028929d6c22f83f8e178aa9925be33e11a4abc8c7f58e0e543c16fc8bf39f"
+      "checksum": "358028929d6c22f83f8e178aa9925be33e11a4abc8c7f58e0e543c16fc8bf39f",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_phiale/wiki_sa_3d_model_phiale_web.glb"
     }
   }
 }

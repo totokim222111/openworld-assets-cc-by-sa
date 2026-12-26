@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "afd7cd9c127805cdcd26497a6c596428f954ab30a0cb84e5da70f8f05b6795d9"
+      "checksum": "afd7cd9c127805cdcd26497a6c596428f954ab30a0cb84e5da70f8f05b6795d9",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1b73e911bf0e29b006078d290e7112d7ea185c3c46c563b63f42665caf4470a8"
+      "checksum": "1b73e911bf0e29b006078d290e7112d7ea185c3c46c563b63f42665caf4470a8",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "83a970ff6a26c3ad6e9455b7da6586738ff3dae10a62c25906f2543aa2287645"
+      "checksum": "83a970ff6a26c3ad6e9455b7da6586738ff3dae10a62c25906f2543aa2287645",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_rome_ship_trireme/wiki_sa_0_a_d_rome_ship_trireme_web.glb"
     }
   }
 }

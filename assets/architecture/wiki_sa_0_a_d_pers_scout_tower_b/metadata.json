@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a8481c8cfebffceabc6a0d0889591d5bcf4daab2da3236ceb3ecf8393354a29e"
+      "checksum": "a8481c8cfebffceabc6a0d0889591d5bcf4daab2da3236ceb3ecf8393354a29e",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "dcc7f30a049c7938c84f2ae657b6c7e80a6c73d2f9c74f54f9f5be535bf1daef"
+      "checksum": "dcc7f30a049c7938c84f2ae657b6c7e80a6c73d2f9c74f54f9f5be535bf1daef",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "48f380bafa2a7809d5b7f8cb148e04c4be5b02276a7bda318dd7ef66504c09ac"
+      "checksum": "48f380bafa2a7809d5b7f8cb148e04c4be5b02276a7bda318dd7ef66504c09ac",
+      "repo_file": "assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_0_a_d_pers_scout_tower_b/wiki_sa_0_a_d_pers_scout_tower_b_web.glb"
     }
   }
 }

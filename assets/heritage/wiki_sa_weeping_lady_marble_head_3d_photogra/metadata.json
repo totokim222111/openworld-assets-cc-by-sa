@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_weeping_lady_marble_head_3d_photogra",
+  "name": "Weeping Lady, marble head, 3D photogrammetry scan (STL)",
+  "name_ko": "Weeping Lady, marble head, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 박물관 조각·청동)",
+  "description": "A 3D scan of a marble head, weary or mourning in expression, resting on one hand, informally called \"Weeping Lady,\" photographed and processed by Omar El Atabany as part of volunteer photogrammetry documentation of Egyptian heritage objects. This file is the untextured mesh geometry only, as required for Commons' curre",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각·청동 3D 스캔 (Weeping Lady, marble head, 3D photogrammetry scan (STL)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "OmarElAtabany",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Weeping_Lady,_marble_head,_3D_photogrammetry_scan_(STL).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Weeping_Lady%2C_marble_head%2C_3D_photogrammetry_scan_%28STL%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Weeping Lady, marble head, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Weeping_Lady,_marble_head,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Weeping Lady, marble head, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Weeping_Lady,_marble_head,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 14785,
+    "triangles": 29566,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7835
+      ],
+      "max": [
+        0.825,
+        0.9855,
+        0.7835
+      ],
+      "size": [
+        1.65,
+        0.9855,
+        1.567
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,478,384 B (29,566 tris) -> WEB 766,236 B (29,566 tris, meshopt) / VR 795,968 B (29,566 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c04d1ad5f219ec27c848650c85479a6e9d0c1bb80abb1d06df18bdcf8438e0a3",
+  "downloaded_at": "2026-12-26T06:58:01Z",
+  "verified_at": "2026-12-26T06:58:01Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각·청동"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19244,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b341d8f08f1df746c3c029ae1904f9d442c9e85faacdb80c92d1bbcfa7432471",
+      "repo_file": "assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2130020,
+      "vertices": 88698,
+      "triangles": 29566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b11c1c95bcc520f522f41b06edcbe16af20fa11fb4339e90b1a51dd5468a522"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2130020,
+      "vertices": 88698,
+      "triangles": 29566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b11c1c95bcc520f522f41b06edcbe16af20fa11fb4339e90b1a51dd5468a522"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 1478384,
+      "vertices": 14785,
+      "triangles": 29566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c04d1ad5f219ec27c848650c85479a6e9d0c1bb80abb1d06df18bdcf8438e0a3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 795968,
+      "vertices": 88698,
+      "triangles": 29566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b803d1930acfe3f91d448cdc0750709e7703339862a4fb7e2658b26e82153259",
+      "repo_file": "assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 766236,
+      "vertices": 88698,
+      "triangles": 29566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "07cd062689eaafbbc3be4d18448b8e2747b446e219b9bfb7112b60d649dca44b",
+      "repo_file": "assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_weeping_lady_marble_head_3d_photogra/wiki_sa_weeping_lady_marble_head_3d_photogra_web.glb"
+    }
+  }
+}

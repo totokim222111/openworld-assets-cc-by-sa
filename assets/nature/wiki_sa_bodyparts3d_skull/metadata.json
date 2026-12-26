@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f26a1597b88a030c7216659f13b9d8380b8100d7c7ecce26680df8b34c5fbb57"
+      "checksum": "f26a1597b88a030c7216659f13b9d8380b8100d7c7ecce26680df8b34c5fbb57",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "da1c1e10f2be3ed9718d80b51249706840c616de0d75f4c0c19eabbeb09663d1"
+      "checksum": "da1c1e10f2be3ed9718d80b51249706840c616de0d75f4c0c19eabbeb09663d1",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6e3bdaec7629a7da32c9303dbb79a420af937085fa088936ffec3e07a63fc402"
+      "checksum": "6e3bdaec7629a7da32c9303dbb79a420af937085fa088936ffec3e07a63fc402",
+      "repo_file": "assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/nature/wiki_sa_bodyparts3d_skull/wiki_sa_bodyparts3d_skull_web.glb"
     }
   }
 }

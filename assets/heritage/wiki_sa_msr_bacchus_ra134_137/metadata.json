@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_msr_bacchus_ra134_137",
+  "name": "MSR-Bacchus-Ra134-137",
+  "name_ko": "MSR-Bacchus-Ra134-137 (Wikimedia CC BY-SA 박물관 조각·청동)",
+  "description": "Wikimedia Commons 3D scan (MSR-Bacchus-Ra134-137)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 박물관 조각·청동 3D 스캔 (MSR-Bacchus-Ra134-137).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Musée Saint-Raymond/IMA Solutions",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MSR-Bacchus-Ra134-137.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/MSR-Bacchus-Ra134-137.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'MSR-Bacchus-Ra134-137' by Musée Saint-Raymond/IMA Solutions (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:MSR-Bacchus-Ra134-137.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'MSR-Bacchus-Ra134-137' by Musée Saint-Raymond/IMA Solutions (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:MSR-Bacchus-Ra134-137.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 44989,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2809,
+        0,
+        -0.2769
+      ],
+      "max": [
+        0.2809,
+        1.65,
+        0.2769
+      ],
+      "size": [
+        0.5617,
+        1.65,
+        0.5539
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 17,501,184 B (90,000 tris) -> WEB 2,227,644 B (90,000 tris, meshopt) / VR 2,317,812 B (90,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b2d31fc1ceca64c9430fd2275d146d41c834bd948c6d26cc227679396123a168",
+  "downloaded_at": "2026-12-26T06:57:53Z",
+  "verified_at": "2026-12-26T06:57:53Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "박물관 조각·청동"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_msr_bacchus_ra134_137/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_msr_bacchus_ra134_137/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22460,
+      "vertices": 889,
+      "triangles": 1800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7091637d67d4eddd85eeb9c4f09cda05251484b29a7e95c1b1da814acd77878a",
+      "repo_file": "assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "399da147187a5fa4213379f5e3231c7067f4735d19eaa8264cf3b46e11368aaa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481036,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "399da147187a5fa4213379f5e3231c7067f4735d19eaa8264cf3b46e11368aaa"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 17501184,
+      "vertices": 44989,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b2d31fc1ceca64c9430fd2275d146d41c834bd948c6d26cc227679396123a168"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2317812,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f8b10a4a9e2ebbbd475db550aabeef03b13ca3f4fd02658d4a51784a1c127478",
+      "repo_file": "assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2227644,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b01a9c5d9e1b0b36bc68e99ef24d81ff3c216809bcfd2caa844a63a833f843f9",
+      "repo_file": "assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_msr_bacchus_ra134_137/wiki_sa_msr_bacchus_ra134_137_web.glb"
+    }
+  }
+}

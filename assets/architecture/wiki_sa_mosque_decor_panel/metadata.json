@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_mosque_decor_panel",
+  "name": "Mosque decor panel",
+  "name_ko": "Mosque decor panel (Wikimedia CC BY-SA 궁궐·성채·사원)",
+  "description": "Mosque decor panel.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 궁궐·성채·사원 3D 스캔 (Mosque decor panel).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Own work",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mosque_decor_panel.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mosque_decor_panel.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Mosque decor panel' by Own work (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Mosque_decor_panel.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Mosque decor panel' by Own work (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Mosque_decor_panel.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 28974,
+    "triangles": 58062,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8004,
+        0,
+        -0.0393
+      ],
+      "max": [
+        0.8004,
+        1.65,
+        0.0393
+      ],
+      "size": [
+        1.6008,
+        1.65,
+        0.0786
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,903,184 B (58,062 tris) -> WEB 996,352 B (58,062 tris, meshopt) / VR 880,380 B (53,054 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c914a98347c3842a4877ef93e99d1dd5728e43d7b44411cda96fef868338b7e8",
+  "downloaded_at": "2026-12-26T06:57:09Z",
+  "verified_at": "2026-12-26T06:57:09Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "궁궐·성채·사원"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_mosque_decor_panel/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_mosque_decor_panel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19740,
+      "vertices": 801,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6d4969960042d5bb3ec00d9af56b0f2a8aaf4319b4955aeeb64832c1b7d351c",
+      "repo_file": "assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4181672,
+      "vertices": 174186,
+      "triangles": 58062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41f29ae6195215c59b2992c875c2852eb56d6855fe27e9ebea9fb590cdf93d1e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4181672,
+      "vertices": 174186,
+      "triangles": 58062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41f29ae6195215c59b2992c875c2852eb56d6855fe27e9ebea9fb590cdf93d1e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 2903184,
+      "vertices": 28974,
+      "triangles": 58062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c914a98347c3842a4877ef93e99d1dd5728e43d7b44411cda96fef868338b7e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 880380,
+      "vertices": 134978,
+      "triangles": 53054,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "14e2901e7bbf67ea06b4575ffb8f981f504f67613854935e9b511e519f525b59",
+      "repo_file": "assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 996352,
+      "vertices": 174186,
+      "triangles": 58062,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b4f054be41554070aa7accf94d472cdae72a44ebec063f906687e41faa0b4ecf",
+      "repo_file": "assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_mosque_decor_panel/wiki_sa_mosque_decor_panel_web.glb"
+    }
+  }
+}

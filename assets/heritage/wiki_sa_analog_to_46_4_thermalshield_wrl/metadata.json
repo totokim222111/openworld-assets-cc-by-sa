@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "662f0c698542d8b6c8e08e92208545cf68c2b538785ba66bad0ee47429bcac20"
+      "checksum": "662f0c698542d8b6c8e08e92208545cf68c2b538785ba66bad0ee47429bcac20",
+      "repo_file": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "797887abcdf3852928eea5dcea589ca81532901daecebc8b288a5ebf618afb1d"
+      "checksum": "797887abcdf3852928eea5dcea589ca81532901daecebc8b288a5ebf618afb1d",
+      "repo_file": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "896e54e4d2f27593798b2a8c315c959239b8f9c203e0f0a544204440367001de"
+      "checksum": "896e54e4d2f27593798b2a8c315c959239b8f9c203e0f0a544204440367001de",
+      "repo_file": "assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_analog_to_46_4_thermalshield_wrl/wiki_sa_analog_to_46_4_thermalshield_wrl_web.glb"
     }
   }
 }

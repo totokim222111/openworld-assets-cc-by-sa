@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "35b61049fb21560718161755c357a1fde4aa782099b9472896e47d0e37c799c5"
+      "checksum": "35b61049fb21560718161755c357a1fde4aa782099b9472896e47d0e37c799c5",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "5da29e92cdeb77aa395bcc2532ffcd182570272acf95a0684dfd0482318127d0"
+      "checksum": "5da29e92cdeb77aa395bcc2532ffcd182570272acf95a0684dfd0482318127d0",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6ff6e60bd9e78984f09120360df0d986860e5142648ba0424b47bb9f1dba5231"
+      "checksum": "6ff6e60bd9e78984f09120360df0d986860e5142648ba0424b47bb9f1dba5231",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_04/wiki_sa_0_a_d_elephant_asian_armored_04_web.glb"
     }
   }
 }

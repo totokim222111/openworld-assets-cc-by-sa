@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "d8890c07eebad8fe008f82d9aef93afdbfe88bc8cebbf44f2510f68710bdcb6b"
+      "checksum": "d8890c07eebad8fe008f82d9aef93afdbfe88bc8cebbf44f2510f68710bdcb6b",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ffa74d13dcb7c9c3f42725d82a47e7fc49c9d0199b28e5f23c5a60969d4bcf7d"
+      "checksum": "ffa74d13dcb7c9c3f42725d82a47e7fc49c9d0199b28e5f23c5a60969d4bcf7d",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a5dda41b8afd2ae1fbcce88f9afd9d9ddc154732da67445f90c84c41b20be6eb"
+      "checksum": "a5dda41b8afd2ae1fbcce88f9afd9d9ddc154732da67445f90c84c41b20be6eb",
+      "repo_file": "assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_alabastron/wiki_sa_3d_model_alabastron_web.glb"
     }
   }
 }

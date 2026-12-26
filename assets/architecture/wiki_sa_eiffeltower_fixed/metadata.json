@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "371f9b1ef197a2cd5749d66c78ff13f5ca0dbe01b18c37b76411c90894fbb5ee"
+      "checksum": "371f9b1ef197a2cd5749d66c78ff13f5ca0dbe01b18c37b76411c90894fbb5ee",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "ef4d56ed333ba63103a0e075e34389f07680e40b88b604135313634acb50ebde"
+      "checksum": "ef4d56ed333ba63103a0e075e34389f07680e40b88b604135313634acb50ebde",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "a8b3859e243273ab3f77b9d5fea3b1882372c31482289b882c30c5ebfb84d885"
+      "checksum": "a8b3859e243273ab3f77b9d5fea3b1882372c31482289b882c30c5ebfb84d885",
+      "repo_file": "assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_eiffeltower_fixed/wiki_sa_eiffeltower_fixed_web.glb"
     }
   }
 }

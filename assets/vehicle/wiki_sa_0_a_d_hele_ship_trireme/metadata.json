@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "21780d002699b533eff0058019d7eb520fdc0104725ef7edf4237d62d6fd9812"
+      "checksum": "21780d002699b533eff0058019d7eb520fdc0104725ef7edf4237d62d6fd9812",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "41084230d470c4e9e1dc6af604bbae363cca64c51c0944c601fedbbd47f68bb9"
+      "checksum": "41084230d470c4e9e1dc6af604bbae363cca64c51c0944c601fedbbd47f68bb9",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c585e9ea8b7f90a004b7b55f05f675ae1e0f84a060d5e73c0c8f7dd2b464276e"
+      "checksum": "c585e9ea8b7f90a004b7b55f05f675ae1e0f84a060d5e73c0c8f7dd2b464276e",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_hele_ship_trireme/wiki_sa_0_a_d_hele_ship_trireme_web.glb"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_roman_funerary_altar_augusta_emerita",
+  "name": "Roman funerary altar Augusta Emerita",
+  "name_ko": "Roman funerary altar Augusta Emerita (Wikimedia CC BY-SA 고대·중세 유물)",
+  "description": "Funerary Altar of G. Valerius Soldus, veteran of Legion VII Gemina Felix, from Augusta Emerita, Mérida (Badajoz, Spain). The inscription is preserved in the National Museum of Roman Art (inventory no. 589).",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대·중세 유물 3D 스캔 (Roman funerary altar Augusta Emerita).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Manuel Ramírez Sánchez",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Roman_funerary_altar_Augusta_Emerita.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Roman_funerary_altar_Augusta_Emerita.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Roman funerary altar Augusta Emerita' by Manuel Ramírez Sánchez (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Roman_funerary_altar_Augusta_Emerita.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Roman funerary altar Augusta Emerita' by Manuel Ramírez Sánchez (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Roman_funerary_altar_Augusta_Emerita.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 56839,
+    "triangles": 113674,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5622,
+        0,
+        -0.3387
+      ],
+      "max": [
+        0.5622,
+        1.65,
+        0.3387
+      ],
+      "size": [
+        1.1243,
+        1.65,
+        0.6774
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,683,784 B (113,674 tris) -> WEB 2,932,048 B (113,674 tris, meshopt) / VR 2,931,868 B (113,674 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "be80d64dffe1ae4c39346859cbbddaf74e52a042a958778cb15db53ab3fa1635",
+  "downloaded_at": "2026-12-26T06:57:28Z",
+  "verified_at": "2026-12-26T06:57:28Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대·중세 유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28968,
+      "vertices": 1138,
+      "triangles": 2272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "322683f609d42191ecab6602b11a03d55b0967237b49e400d1c284a758530dc6",
+      "repo_file": "assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8186252,
+      "vertices": 341022,
+      "triangles": 113674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25b74912265390bde15c2c773568457b0d143488bd8652336a7a7f53b0521207"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8186252,
+      "vertices": 341022,
+      "triangles": 113674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25b74912265390bde15c2c773568457b0d143488bd8652336a7a7f53b0521207"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 5683784,
+      "vertices": 56839,
+      "triangles": 113674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "be80d64dffe1ae4c39346859cbbddaf74e52a042a958778cb15db53ab3fa1635"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2931868,
+      "vertices": 341022,
+      "triangles": 113674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "275ff19d37dbdbb4902ef730836ac8e98ca63b6b60189d802b64f7ffb4cf97a5",
+      "repo_file": "assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2932048,
+      "vertices": 341022,
+      "triangles": 113674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a7b65a85ae76e4b613f6a8d4f4e36452066f357f150e42b33e9f8bf714bd0d3",
+      "repo_file": "assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_roman_funerary_altar_augusta_emerita/wiki_sa_roman_funerary_altar_augusta_emerita_web.glb"
+    }
+  }
+}

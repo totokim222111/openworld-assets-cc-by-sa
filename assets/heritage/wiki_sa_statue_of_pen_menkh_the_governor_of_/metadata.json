@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_statue_of_pen_menkh_the_governor_of_",
+  "name": "Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL)",
+  "name_ko": "Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 고대·중세 유물)",
+  "description": "A 3D scan of a granite-and-sandstone statue of Pen-Menkh, mayor of Dendara and priest of Hathor and Horus under Cleopatra VII and the Roman conquest of Egypt (Greco-Roman period, 1st century BC), photographed and processed by Omar El Atabany as part of volunteer photogrammetry documentation of Egyptian heritage objects",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 고대·중세 유물 3D 스캔 (Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "OmarElAtabany",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Pen-Menkh_the_Governor_of_Dendara,_3D_photogrammetry_scan_(STL).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Statue_of_Pen-Menkh_the_Governor_of_Dendara%2C_3D_photogrammetry_scan_%28STL%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Pen-Menkh_the_Governor_of_Dendara,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Pen-Menkh_the_Governor_of_Dendara,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 37206,
+    "triangles": 74412,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3066,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.3066,
+        0.5937,
+        0.825
+      ],
+      "size": [
+        0.6132,
+        0.5937,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,720,684 B (74,412 tris) -> WEB 1,813,780 B (74,412 tris, meshopt) / VR 1,888,364 B (74,412 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "edbe2795ed526d6c06e82b9d241033169b903395a22efc0531dd443fd9d2771e",
+  "downloaded_at": "2026-12-26T06:57:39Z",
+  "verified_at": "2026-12-26T06:57:39Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "고대·중세 유물"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19248,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55a6ba29ada43bb82bb8db1804b50779d5141439bf94d7b9fada95282a053b18",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5358936,
+      "vertices": 223236,
+      "triangles": 74412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1b5923f8a5fead03331439a2bb4c7c1deff18644d944919fa816dd69c0e30c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5358936,
+      "vertices": 223236,
+      "triangles": 74412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1b5923f8a5fead03331439a2bb4c7c1deff18644d944919fa816dd69c0e30c3"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 3720684,
+      "vertices": 37206,
+      "triangles": 74412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "edbe2795ed526d6c06e82b9d241033169b903395a22efc0531dd443fd9d2771e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1888364,
+      "vertices": 223236,
+      "triangles": 74412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "03fc240fd6db5d0953ce7fec09e7d2a6cb8b8f4f3d970d2af283e8ed5b3da245",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1813780,
+      "vertices": 223236,
+      "triangles": 74412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a671733669a8549127c1799d8ddb02a1b90df8699f0c09054cc9f6642990f4ab",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_pen_menkh_the_governor_of_/wiki_sa_statue_of_pen_menkh_the_governor_of__web.glb"
+    }
+  }
+}

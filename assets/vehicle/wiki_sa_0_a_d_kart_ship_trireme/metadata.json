@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0343beca5c08958476f24994df0b7ce717b83a26ad7950504419d93e39df2b18"
+      "checksum": "0343beca5c08958476f24994df0b7ce717b83a26ad7950504419d93e39df2b18",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d6192fea4a6b1f4895a17f19cf621f9084c4d4c915b96b0b4f71aaaae2d583cc"
+      "checksum": "d6192fea4a6b1f4895a17f19cf621f9084c4d4c915b96b0b4f71aaaae2d583cc",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e757d1923eeceb3c891ba6f613830dfd8f17895584e0d94b6b93b10f53d0acd4"
+      "checksum": "e757d1923eeceb3c891ba6f613830dfd8f17895584e0d94b6b93b10f53d0acd4",
+      "repo_file": "assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/vehicle/wiki_sa_0_a_d_kart_ship_trireme/wiki_sa_0_a_d_kart_ship_trireme_web.glb"
     }
   }
 }

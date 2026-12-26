@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "22bc5eb933de83dd3a69565cb853b86fb1e6d54b966b6af023787e8b3f2a4720"
+      "checksum": "22bc5eb933de83dd3a69565cb853b86fb1e6d54b966b6af023787e8b3f2a4720",
+      "repo_file": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "20a9be8d9f52755018270975cbd9db33975ccbdf3588ff159014a52a31e9244a"
+      "checksum": "20a9be8d9f52755018270975cbd9db33975ccbdf3588ff159014a52a31e9244a",
+      "repo_file": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7d688970f5ba430c318264045b1f74568f85e70b067b8db86f1efacee5e7c147"
+      "checksum": "7d688970f5ba430c318264045b1f74568f85e70b067b8db86f1efacee5e7c147",
+      "repo_file": "assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_splashscreen_blender_3_5_cozy_kitche/wiki_sa_splashscreen_blender_3_5_cozy_kitche_web.glb"
     }
   }
 }

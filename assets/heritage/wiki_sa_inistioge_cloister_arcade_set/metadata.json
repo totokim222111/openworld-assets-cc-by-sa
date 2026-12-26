@@ -88,7 +88,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8cbe4731beae54301b3685d7e89073909c7bd92ed8d056b99921cfde4b78ebd7"
+      "checksum": "8cbe4731beae54301b3685d7e89073909c7bd92ed8d056b99921cfde4b78ebd7",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -128,7 +130,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bfcced6c007e034b2381538fb44f58c0f928a489e93a670e2dee1c35eb287285"
+      "checksum": "bfcced6c007e034b2381538fb44f58c0f928a489e93a670e2dee1c35eb287285",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -138,7 +142,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "8acbbe0432c8ca52ad55a4efa1a2854ead19b69dd1d8fa0f72b70b46995c41db"
+      "checksum": "8acbbe0432c8ca52ad55a4efa1a2854ead19b69dd1d8fa0f72b70b46995c41db",
+      "repo_file": "assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_inistioge_cloister_arcade_set/wiki_sa_inistioge_cloister_arcade_set_web.glb"
     }
   }
 }
