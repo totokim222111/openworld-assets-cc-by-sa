@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e6d97ff32943f8a7b67eb196b0300bdf11451441a53085e3ea4e27b2fbbdae86",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_vr.glb"
+      "checksum": "e6d97ff32943f8a7b67eb196b0300bdf11451441a53085e3ea4e27b2fbbdae86"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "c82b1776dc60fed588aa35d9cc08516c63384b6ba476ee0961ecd5a04cde4800",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_hydria/wiki_sa_3d_model_hydria_web.glb"
+      "checksum": "c82b1776dc60fed588aa35d9cc08516c63384b6ba476ee0961ecd5a04cde4800"
     }
   }
 }

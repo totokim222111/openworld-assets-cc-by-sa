@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "1b80034006901f51d40fbe39a1132914335e855c58a63f1b1ae6abe3bd339162",
-      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_vr.glb"
+      "checksum": "1b80034006901f51d40fbe39a1132914335e855c58a63f1b1ae6abe3bd339162"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "479cf08fb21e38af5c5f918e67d889de8ebaff80bfbfb038e2e5ee102368fad5",
-      "repo_file": "assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_elephant_asian_armored_02/wiki_sa_0_a_d_elephant_asian_armored_02_web.glb"
+      "checksum": "479cf08fb21e38af5c5f918e67d889de8ebaff80bfbfb038e2e5ee102368fad5"
     }
   }
 }

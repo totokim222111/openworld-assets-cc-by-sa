@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-25T23:40:42Z
+# Generated: 2026-12-26T04:49:51Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================

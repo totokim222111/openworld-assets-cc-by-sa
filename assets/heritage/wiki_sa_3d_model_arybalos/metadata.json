@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "6925b59f51c467da78b26e70114fd71cc70b0a591c2acdc0b02edb114ce7b342",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_vr.glb"
+      "checksum": "6925b59f51c467da78b26e70114fd71cc70b0a591c2acdc0b02edb114ce7b342"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "48cdfa465f4f18554ab3741757c3dc8fde7cd794c8c13ed9959bf28fc11b063d",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_arybalos/wiki_sa_3d_model_arybalos_web.glb"
+      "checksum": "48cdfa465f4f18554ab3741757c3dc8fde7cd794c8c13ed9959bf28fc11b063d"
     }
   }
 }

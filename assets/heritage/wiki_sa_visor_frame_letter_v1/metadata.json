@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9427e47fa69f56250ee628cc78fe90b04640cfc4078f9f427f1f19dbe38577f0",
-      "repo_file": "assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_vr.glb"
+      "checksum": "9427e47fa69f56250ee628cc78fe90b04640cfc4078f9f427f1f19dbe38577f0"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "f68c4afbb6af33568e386d90b00f5e2e7be8530f2f81b132629aa9ca587d927f",
-      "repo_file": "assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_visor_frame_letter_v1/wiki_sa_visor_frame_letter_v1_web.glb"
+      "checksum": "f68c4afbb6af33568e386d90b00f5e2e7be8530f2f81b132629aa9ca587d927f"
     }
   }
 }

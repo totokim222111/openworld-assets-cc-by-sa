@@ -127,9 +127,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "0ffbae254543475ca015129bb88e75f0e12d3e816a3062fde821e86b5da86abf",
-      "repo_file": "assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_vr.glb"
+      "checksum": "0ffbae254543475ca015129bb88e75f0e12d3e816a3062fde821e86b5da86abf"
     },
     "WEB": {
       "format": "GLB",
@@ -139,9 +137,7 @@
       "draw_calls": 2,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "07373b6f29bf7256c09502bd0712acd15b9c68ee3d1f3a447656ed349dcf13cb",
-      "repo_file": "assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/prop/oga_ccbysa_thb_5j_thunderbird/oga_ccbysa_thb_5j_thunderbird_web.glb"
+      "checksum": "07373b6f29bf7256c09502bd0712acd15b9c68ee3d1f3a447656ed349dcf13cb"
     }
   }
 }

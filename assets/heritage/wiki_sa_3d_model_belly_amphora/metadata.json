@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bd7d8dcb9b65f111b5fa89bdb732fbcea82930bba4af14284d184afd8fbea43e",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_vr.glb"
+      "checksum": "bd7d8dcb9b65f111b5fa89bdb732fbcea82930bba4af14284d184afd8fbea43e"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "960a8276c372391fff5a38c6b0419c6988b83d6d1fe4e21178ed46f374fb87cf",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_belly_amphora/wiki_sa_3d_model_belly_amphora_web.glb"
+      "checksum": "960a8276c372391fff5a38c6b0419c6988b83d6d1fe4e21178ed46f374fb87cf"
     }
   }
 }

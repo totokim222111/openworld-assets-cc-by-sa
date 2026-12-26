@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "fe559b3ed7c38142bb554d48149f43bc57b9e40ac02e7bfc00d5caac5dc1b8d3",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_vr.glb"
+      "checksum": "fe559b3ed7c38142bb554d48149f43bc57b9e40ac02e7bfc00d5caac5dc1b8d3"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "d85a4364746253a77cd0ff9483b0924241a26f14b1ffc22584043fd72c2824a4",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_kalpis_hydria/wiki_sa_3d_model_kalpis_hydria_web.glb"
+      "checksum": "d85a4364746253a77cd0ff9483b0924241a26f14b1ffc22584043fd72c2824a4"
     }
   }
 }

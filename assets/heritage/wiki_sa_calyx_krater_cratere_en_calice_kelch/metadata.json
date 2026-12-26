@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "bce2e16472a2cd29d8862e3368de8f62ef3e46e09db1e57cbff7ac21816d2411",
-      "repo_file": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_vr.glb"
+      "checksum": "bce2e16472a2cd29d8862e3368de8f62ef3e46e09db1e57cbff7ac21816d2411"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "09af54918c332f971b52ae69fd50707030833747976f6cbfb8ca8dc697aa3dbe",
-      "repo_file": "assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_calyx_krater_cratere_en_calice_kelch/wiki_sa_calyx_krater_cratere_en_calice_kelch_web.glb"
+      "checksum": "09af54918c332f971b52ae69fd50707030833747976f6cbfb8ca8dc697aa3dbe"
     }
   }
 }

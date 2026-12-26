@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e27ab85bd55eaeea87a81f907ffcb9049b6861fec42a5834cd93377dae67ac31",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_vr.glb"
+      "checksum": "e27ab85bd55eaeea87a81f907ffcb9049b6861fec42a5834cd93377dae67ac31"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "dae2261e57d82533d2b6545f2176b81876b4d9b93bbebf5045278f3e04029b2b",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_volute_krater/wiki_sa_3d_model_volute_krater_web.glb"
+      "checksum": "dae2261e57d82533d2b6545f2176b81876b4d9b93bbebf5045278f3e04029b2b"
     }
   }
 }

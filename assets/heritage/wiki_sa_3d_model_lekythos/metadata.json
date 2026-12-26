@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "9c17ba02fea4e57877b8124678c08d859bad285c777c6b63b4beee936809301d",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_vr.glb"
+      "checksum": "9c17ba02fea4e57877b8124678c08d859bad285c777c6b63b4beee936809301d"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "62ddd6ba2c43b63fc4c963df845e210ad3b49ffe0119a6e2cbeab08bab214171",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_lekythos/wiki_sa_3d_model_lekythos_web.glb"
+      "checksum": "62ddd6ba2c43b63fc4c963df845e210ad3b49ffe0119a6e2cbeab08bab214171"
     }
   }
 }

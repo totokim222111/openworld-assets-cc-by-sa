@@ -128,9 +128,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "e79a7d0eadfaa009d20dfde34849a23a0b8fb1f8093c6f95f87e1caa7e3a9be8",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_vr.glb"
+      "checksum": "e79a7d0eadfaa009d20dfde34849a23a0b8fb1f8093c6f95f87e1caa7e3a9be8"
     },
     "WEB": {
       "format": "GLB",
@@ -140,9 +138,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "3f43e542435e2050cf586b1aa99025b4c6f973a80966107a31c1846ab42fb3aa",
-      "repo_file": "assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_3d_model_of_a_greek_olpe_oinochoe/wiki_sa_3d_model_of_a_greek_olpe_oinochoe_web.glb"
+      "checksum": "3f43e542435e2050cf586b1aa99025b4c6f973a80966107a31c1846ab42fb3aa"
     }
   }
 }
