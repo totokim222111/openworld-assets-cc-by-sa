@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_maur_big_stupa_struct_dome",
+  "name": "0 A.D. maur big stupa struct dome",
+  "name_ko": "0 A.D. maur big stupa struct dome (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Mauryas civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. maur big stupa struct dome).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_dome.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/0_A.D._maur_big_stupa_struct_dome.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. maur big stupa struct dome' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_dome.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. maur big stupa struct dome' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_dome.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2356,
+    "triangles": 3252,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.5129
+      ],
+      "max": [
+        0.825,
+        1.5989,
+        0.5129
+      ],
+      "size": [
+        1.65,
+        1.5989,
+        1.0257
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 162,684 B (3,252 tris) -> WEB 74,140 B (3,252 tris, meshopt) / VR 77,548 B (3,252 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f2aab1109f62976a15830f5c511f0b00d69749b5c4fa36cc7b9d981a8d068a02",
+  "downloaded_at": "2026-12-26T13:43:12Z",
+  "verified_at": "2026-12-26T13:43:12Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26056,
+      "vertices": 1296,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dec8a2744668e3f74d329a6d3a581346ab63a809060bbd436a8a0077db9d741a",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 235708,
+      "vertices": 9756,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96434b1e7252e2f6aa5e2446106f02fa9299f2b0f4ee1085b4a65303890e6193"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 235708,
+      "vertices": 9756,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96434b1e7252e2f6aa5e2446106f02fa9299f2b0f4ee1085b4a65303890e6193"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 162684,
+      "vertices": 2356,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f2aab1109f62976a15830f5c511f0b00d69749b5c4fa36cc7b9d981a8d068a02"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 77548,
+      "vertices": 9756,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a06a9e26a38e3e65f5e294399dac82312d9289a0109241df4542bec5a807c06d",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74140,
+      "vertices": 9756,
+      "triangles": 3252,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "438f19ee54689f09962e712daa2d53d2e295d2807932d68fc9fb09b0a8304008",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_struct_dome/wiki_sa_0_a_d_maur_big_stupa_struct_dome_web.glb"
+    }
+  }
+}

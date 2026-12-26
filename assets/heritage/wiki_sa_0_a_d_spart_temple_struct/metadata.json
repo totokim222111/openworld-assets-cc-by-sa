@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_spart_temple_struct",
+  "name": "0 A.D. spart temple struct",
+  "name_ko": "0 A.D. spart temple struct (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Spartan civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. spart temple struct).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._spart_temple_struct.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/0_A.D._spart_temple_struct.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. spart temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. spart temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 690,
+    "triangles": 1008,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.5076
+      ],
+      "max": [
+        0.825,
+        1.1263,
+        0.5076
+      ],
+      "size": [
+        1.65,
+        1.1263,
+        1.0153
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 50,484 B (1,008 tris) -> WEB 23,932 B (1,008 tris, meshopt) / VR 25,100 B (1,008 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1d43ab19778eadfc29ef65a26556d79bfefbae2ff959b5b60ccb8e1cb3768b7a",
+  "downloaded_at": "2026-12-26T13:43:25Z",
+  "verified_at": "2026-12-26T13:43:25Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_spart_temple_struct/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_spart_temple_struct/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15884,
+      "vertices": 690,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1db154f2461c388221fa47a1da969aa62264b88fc90bc6c5daa39b08987f8a36",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 74192,
+      "vertices": 3024,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5bfceee13309a14decc2ec861185b3da1550fa13d1e46e52a5b767b82305cf7c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 74192,
+      "vertices": 3024,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5bfceee13309a14decc2ec861185b3da1550fa13d1e46e52a5b767b82305cf7c"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 50484,
+      "vertices": 690,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1d43ab19778eadfc29ef65a26556d79bfefbae2ff959b5b60ccb8e1cb3768b7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25100,
+      "vertices": 3024,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d099041a85d8f9b0232b4ee05a7a8dc8b78c6f16ea71e03b92c413d76187ef24",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 23932,
+      "vertices": 3024,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c08e4a105fbb3db25f5a3f588d69ba5a9d88bedbf48307dbee169a8dd79ccdb0",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_spart_temple_struct/wiki_sa_0_a_d_spart_temple_struct_web.glb"
+    }
+  }
+}

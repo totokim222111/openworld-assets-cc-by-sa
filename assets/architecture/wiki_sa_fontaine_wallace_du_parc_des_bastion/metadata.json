@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_fontaine_wallace_du_parc_des_bastion",
+  "name": "Fontaine Wallace du parc des Bastions-High poly",
+  "name_ko": "Fontaine Wallace du parc des Bastions-High poly (Wikimedia CC BY-SA 역사 랜드마크)",
+  "description": "Wikimedia Commons 3D scan (Fontaine Wallace du parc des Bastions-High poly)",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 역사 랜드마크 3D 스캔 (Fontaine Wallace du parc des Bastions-High poly).",
+  "category": "architecture",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Rama",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+  "copyright_notice": "'Fontaine Wallace du parc des Bastions-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'Fontaine Wallace du parc des Bastions-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 45151,
+    "triangles": 90000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8219,
+        0,
+        -0.7651
+      ],
+      "max": [
+        0.8219,
+        1.65,
+        0.7651
+      ],
+      "size": [
+        1.6438,
+        1.65,
+        1.5301
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,236,534 B (90,000 tris) -> WEB 2,132,148 B (89,908 tris, meshopt) / VR 2,131,972 B (89,908 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b7c2370532b68d0a43f3064e134ffc07a50dcbe42ab5276a62271291db5a502c",
+  "downloaded_at": "2026-12-26T13:42:40Z",
+  "verified_at": "2026-12-26T13:42:40Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "architecture",
+    "역사 랜드마크"
+  ],
+  "preview_image": "assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/preview.png",
+  "turntable_image": "assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22900,
+      "vertices": 928,
+      "triangles": 1799,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9e938e3d54f55ceeadbf540d328056a73a71bc79e7d33e37f2868489d63a3da2",
+      "repo_file": "assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ac995c07492f5b3bd5a693eeef7ca599512b95d7222dd07afc9e8eef11f9ee9e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6481032,
+      "vertices": 270000,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ac995c07492f5b3bd5a693eeef7ca599512b95d7222dd07afc9e8eef11f9ee9e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 16236534,
+      "vertices": 45151,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b7c2370532b68d0a43f3064e134ffc07a50dcbe42ab5276a62271291db5a502c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2131972,
+      "vertices": 269721,
+      "triangles": 89908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "582f91a703a49913f8e4f48681273a4dde7257da25008ecc7c3e4befc3297d0e",
+      "repo_file": "assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2132148,
+      "vertices": 269721,
+      "triangles": 89908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9e3a5fcef79d9b47e299d68238d2baa43827f6c1477a49a768474a56af8003f8",
+      "repo_file": "assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/architecture/wiki_sa_fontaine_wallace_du_parc_des_bastion/wiki_sa_fontaine_wallace_du_parc_des_bastion_web.glb"
+    }
+  }
+}

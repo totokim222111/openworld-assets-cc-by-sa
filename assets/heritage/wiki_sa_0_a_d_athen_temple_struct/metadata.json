@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_athen_temple_struct",
+  "name": "0 A.D. athen temple struct",
+  "name_ko": "0 A.D. athen temple struct (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A temple structure of the Athenians from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. athen temple struct).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._athen_temple_struct.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/0_A.D._athen_temple_struct.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. athen temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. athen temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 808,
+    "triangles": 1339,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5631,
+        0,
+        -0.5076
+      ],
+      "max": [
+        0.5631,
+        1.65,
+        0.5076
+      ],
+      "size": [
+        1.1263,
+        1.65,
+        1.0153
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 67,034 B (1,339 tris) -> WEB 28,716 B (1,339 tris, meshopt) / VR 30,204 B (1,339 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6097c0b5573ef76f059b3bdef3a62bf3ce926809df5beff5270e0850690ca704",
+  "downloaded_at": "2026-12-26T13:42:55Z",
+  "verified_at": "2026-12-26T13:42:55Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_athen_temple_struct/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_athen_temple_struct/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19276,
+      "vertices": 808,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5060aa2755f61593f664c6eb5ce4d733ab02263b395c5f24ea91d3f0bb9e598f",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 98012,
+      "vertices": 4017,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80922e527e951600cfc1c765e1469e4c2916de4b05a8d55c169ae298987c5d7e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 98012,
+      "vertices": 4017,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80922e527e951600cfc1c765e1469e4c2916de4b05a8d55c169ae298987c5d7e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 67034,
+      "vertices": 808,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6097c0b5573ef76f059b3bdef3a62bf3ce926809df5beff5270e0850690ca704"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 30204,
+      "vertices": 4017,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "888e29abb2c5b619ea820313327da47247a0d2b93061fd3691374542c92f782a",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 28716,
+      "vertices": 4017,
+      "triangles": 1339,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0a355421049ab7c218e7001e1f1033fb9176217995105a1afa6f3b0d839fba09",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_athen_temple_struct/wiki_sa_0_a_d_athen_temple_struct_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_pers_temple_1",
+  "name": "0 A.D. pers temple 1",
+  "name_ko": "0 A.D. pers temple 1 (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Persian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. pers temple 1).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_temple_1.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/0_A.D._pers_temple_1.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. pers temple 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_temple_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. pers temple 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_temple_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 4110,
+    "triangles": 6500,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5295,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.5295,
+        1.0565,
+        0.825
+      ],
+      "size": [
+        1.0591,
+        1.0565,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 325,084 B (6,500 tris) -> WEB 139,468 B (6,500 tris, meshopt) / VR 146,132 B (6,500 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0a6234ed7dfaafc47b1fe439d5a5fe875a0b9146717de04a5d3781f128b4fcb4",
+  "downloaded_at": "2026-12-26T13:43:17Z",
+  "verified_at": "2026-12-26T13:43:17Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_pers_temple_1/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_pers_temple_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26656,
+      "vertices": 1343,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e5ecff49d24e10e70e0820e8a0d3bbaabd92f1b62cbf36eb2806c83d4543da4",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 469604,
+      "vertices": 19500,
+      "triangles": 6500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ba17aa4337069c1e8317d8cf72c551ecefd953b8fcd63bfebf34986985d12ee6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 469604,
+      "vertices": 19500,
+      "triangles": 6500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ba17aa4337069c1e8317d8cf72c551ecefd953b8fcd63bfebf34986985d12ee6"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 325084,
+      "vertices": 4110,
+      "triangles": 6500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0a6234ed7dfaafc47b1fe439d5a5fe875a0b9146717de04a5d3781f128b4fcb4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 146132,
+      "vertices": 19500,
+      "triangles": 6500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "df0e65bc902419991ac8b28ce55125634644a4321d1f5cc33b4d18e1af3e51b6",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 139468,
+      "vertices": 19500,
+      "triangles": 6500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6317fd5186b755108315e60960b2158ba4d59898f8591243b23e4f7b60e8431",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_pers_temple_1/wiki_sa_0_a_d_pers_temple_1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_maur_big_stupa_gates",
+  "name": "0 A.D. maur big stupa gates",
+  "name_ko": "0 A.D. maur big stupa gates (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Mauryas civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. maur big stupa gates).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_gates.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/0_A.D._maur_big_stupa_gates.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. maur big stupa gates' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_gates.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. maur big stupa gates' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_gates.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2232,
+    "triangles": 2256,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.1474
+      ],
+      "max": [
+        0.825,
+        1.65,
+        0.1474
+      ],
+      "size": [
+        1.65,
+        1.65,
+        0.2948
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 112,884 B (2,256 tris) -> WEB 42,208 B (2,256 tris, meshopt) / VR 44,628 B (2,256 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7361b782051e4d08870fdd1d77fe320deceb35654c9b2ab8764a6be84ac0638f",
+  "downloaded_at": "2026-12-26T13:43:07Z",
+  "verified_at": "2026-12-26T13:43:07Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28192,
+      "vertices": 1476,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a2d03b0344585460119a2bb6135bf66a7d13f116c86bbb214cdbb777fb358d86",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 163972,
+      "vertices": 6768,
+      "triangles": 2256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce087a48d5bd3e3e06f940e6bfbdf5a5206cab1a7eceea4afaf564a4b3979ad7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 163972,
+      "vertices": 6768,
+      "triangles": 2256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce087a48d5bd3e3e06f940e6bfbdf5a5206cab1a7eceea4afaf564a4b3979ad7"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 112884,
+      "vertices": 2232,
+      "triangles": 2256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7361b782051e4d08870fdd1d77fe320deceb35654c9b2ab8764a6be84ac0638f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 44628,
+      "vertices": 6768,
+      "triangles": 2256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "efcb3ba5b7360a46307e6b85f335eba53d09607e40583d0bf9e619441e335f4e",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 42208,
+      "vertices": 6768,
+      "triangles": 2256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "37c1fb79c30e2a59f740fd8bc33674d8fa41ad03ca53f5a9a825418274a83760",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_big_stupa_gates/wiki_sa_0_a_d_maur_big_stupa_gates_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_statue_of_khonsu_3d_photogrammetry_s",
+  "name": "Statue of Khonsu, 3D photogrammetry scan (STL)",
+  "name_ko": "Statue of Khonsu, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A 3D scan of a granite statue of Khonsu, New Kingdom god of the moon and member of the Theban Triad, from the Temple of Khonsu at Karnak (18th Dynasty, 1550-1295 BC), its features associated with the reign of Tutankhamun, photographed and processed by Omar El Atabany as part of volunteer photogrammetry documentation of",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (Statue of Khonsu, 3D photogrammetry scan (STL)).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "OmarElAtabany",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Khonsu,_3D_photogrammetry_scan_(STL).stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Statue_of_Khonsu%2C_3D_photogrammetry_scan_%28STL%29.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Statue of Khonsu, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Khonsu,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Statue of Khonsu, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Khonsu,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 47388,
+    "triangles": 94780,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2038,
+        0,
+        -0.825
+      ],
+      "max": [
+        0.2038,
+        0.5376,
+        0.825
+      ],
+      "size": [
+        0.4075,
+        0.5376,
+        1.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,739,084 B (94,780 tris) -> WEB 2,240,148 B (94,760 tris, meshopt) / VR 2,239,968 B (94,760 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62af5fbdef2e58b5ddbd1cb89c6c0c414d3bc758e686631a4a2742caa2695deb",
+  "downloaded_at": "2026-12-26T13:43:32Z",
+  "verified_at": "2026-12-26T13:43:32Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23912,
+      "vertices": 945,
+      "triangles": 1894,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "62e859d81bb22ccf04ed289d8f28139037c0dfa5e4374fc02a6caf30049a4ce5",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6825432,
+      "vertices": 284340,
+      "triangles": 94780,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdd801b185b7929fbc4b936d64e6204d2c705dc17312ad961e594a43b5187a20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6825432,
+      "vertices": 284340,
+      "triangles": 94780,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdd801b185b7929fbc4b936d64e6204d2c705dc17312ad961e594a43b5187a20"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 4739084,
+      "vertices": 47388,
+      "triangles": 94780,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "62af5fbdef2e58b5ddbd1cb89c6c0c414d3bc758e686631a4a2742caa2695deb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2239968,
+      "vertices": 284085,
+      "triangles": 94760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9a4e2166b754c24ac77e915b775e2666e3abdc4c0a99815cec7101995e579c0c",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2240148,
+      "vertices": 284085,
+      "triangles": 94760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ec25d11d0e646a6f2711372d3d62a567ccfdd14b81a558f2f94e83760b99d9ba",
+      "repo_file": "assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_statue_of_khonsu_3d_photogrammetry_s/wiki_sa_statue_of_khonsu_3d_photogrammetry_s_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_han_shrine",
+  "name": "0 A.D. Han shrine",
+  "name_ko": "0 A.D. Han shrine (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A Shrine Gate from the Han civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. Han shrine).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._Han_shrine.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/0_A.D._Han_shrine.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. Han shrine' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_shrine.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. Han shrine' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_shrine.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 894,
+    "triangles": 1304,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.5398
+      ],
+      "max": [
+        0.825,
+        0.4437,
+        0.5398
+      ],
+      "size": [
+        1.65,
+        0.4437,
+        1.0796
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 65,284 B (1,304 tris) -> WEB 33,180 B (1,304 tris, meshopt) / VR 34,644 B (1,304 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1641188e4b34bc8c297a321beb6634f2fa6d7cab4b78c7e256d493102c066a2d",
+  "downloaded_at": "2026-12-26T13:42:54Z",
+  "verified_at": "2026-12-26T13:42:54Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_han_shrine/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_han_shrine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20068,
+      "vertices": 894,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ae6793050a958b716cb84c616a6f7bbf2985515159e039c0d524103d56009c57",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 95464,
+      "vertices": 3912,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cdd14f06ca1983c571c62fc3c791f596ff72efa3df059b36802317e098d0f6cd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 95464,
+      "vertices": 3912,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cdd14f06ca1983c571c62fc3c791f596ff72efa3df059b36802317e098d0f6cd"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 65284,
+      "vertices": 894,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1641188e4b34bc8c297a321beb6634f2fa6d7cab4b78c7e256d493102c066a2d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34644,
+      "vertices": 3912,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7013bd357598cc5be4210fd7a117c6e4ddd840192a39fa7dba6786cd18e1cf24",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 33180,
+      "vertices": 3912,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a0b11ab2fe325c5d9dc11274c1c90cb6c3828fe4e0306af89fbc7f53bf51c16",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_han_shrine/wiki_sa_0_a_d_han_shrine_web.glb"
+    }
+  }
+}

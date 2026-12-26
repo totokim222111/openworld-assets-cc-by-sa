@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_kush_temple_amun_front",
+  "name": "0 A.D. kush temple amun front",
+  "name_ko": "0 A.D. kush temple amun front (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Kushite civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. kush temple amun front).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_front.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/0_A.D._kush_temple_amun_front.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. kush temple amun front' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_front.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. kush temple amun front' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_front.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2478,
+    "triangles": 3868,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7043
+      ],
+      "max": [
+        0.825,
+        1.4512,
+        0.7043
+      ],
+      "size": [
+        1.65,
+        1.4512,
+        1.4086
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 193,484 B (3,868 tris) -> WEB 83,748 B (3,868 tris, meshopt) / VR 87,780 B (3,868 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4fb843ecd320a2d4ad4a0e17bc159ad8eb22b240e0df8eb297362a24c02f3f0",
+  "downloaded_at": "2026-12-26T13:43:05Z",
+  "verified_at": "2026-12-26T13:43:05Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25192,
+      "vertices": 1218,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "991ac22bda3a116c29247a03f137e79260cc56e425fc781040c3ff785179e17b",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 280136,
+      "vertices": 11604,
+      "triangles": 3868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd0422909e54a654084823208b4d7b726d691b6ca8e46ebba015c86587ded3f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 280136,
+      "vertices": 11604,
+      "triangles": 3868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd0422909e54a654084823208b4d7b726d691b6ca8e46ebba015c86587ded3f9"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 193484,
+      "vertices": 2478,
+      "triangles": 3868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e4fb843ecd320a2d4ad4a0e17bc159ad8eb22b240e0df8eb297362a24c02f3f0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 87780,
+      "vertices": 11604,
+      "triangles": 3868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bcee7eb4f071d322a14c494c478ca8e1bdf25ee0e0e3d618e5ea32f6b0f18de",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 83748,
+      "vertices": 11604,
+      "triangles": 3868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e823e97bab69a9408b59e3a94341576f7f3bc05a810a6b31f6d368bf1d15b11",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kush_temple_amun_front/wiki_sa_0_a_d_kush_temple_amun_front_web.glb"
+    }
+  }
+}

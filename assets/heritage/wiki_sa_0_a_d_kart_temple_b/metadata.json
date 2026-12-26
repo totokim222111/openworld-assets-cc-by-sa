@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_kart_temple_b",
+  "name": "0 A.D. kart temple b",
+  "name_ko": "0 A.D. kart temple b (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Carthaginian civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. kart temple b).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/0_A.D._kart_temple_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. kart temple b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. kart temple b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1094,
+    "triangles": 1501,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4206,
+        0,
+        -0.6183
+      ],
+      "max": [
+        0.4206,
+        1.65,
+        0.6183
+      ],
+      "size": [
+        0.8412,
+        1.65,
+        1.2365
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 75,134 B (1,501 tris) -> WEB 35,564 B (1,501 tris, meshopt) / VR 37,224 B (1,501 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "607d2ab4621c4beb1f80e197f0a40b3190b26f5c361b27d842e21a10e800e68f",
+  "downloaded_at": "2026-12-26T13:42:59Z",
+  "verified_at": "2026-12-26T13:42:59Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_kart_temple_b/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_kart_temple_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22624,
+      "vertices": 1047,
+      "triangles": 1424,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1fa2ba6e4355e0f7ba8d370c73357aeede8f5b9986d14ed1bfed8a81852d3a3",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 109648,
+      "vertices": 4503,
+      "triangles": 1501,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a76008a82e8f69451cb266b2157e8729027db53d9a3d4da06d662f4b709348f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 109648,
+      "vertices": 4503,
+      "triangles": 1501,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a76008a82e8f69451cb266b2157e8729027db53d9a3d4da06d662f4b709348f"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 75134,
+      "vertices": 1094,
+      "triangles": 1501,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "607d2ab4621c4beb1f80e197f0a40b3190b26f5c361b27d842e21a10e800e68f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37224,
+      "vertices": 4503,
+      "triangles": 1501,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "52139a0618a9407cf740c2b6e345e15cfe6aa95b129a5188b0042e1f10f28994",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 35564,
+      "vertices": 4503,
+      "triangles": 1501,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a716dd11e8241b2ca1b9537d842a06a6cbcb6960d3e23df108f24b171ab73adc",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_kart_temple_b/wiki_sa_0_a_d_kart_temple_b_web.glb"
+    }
+  }
+}

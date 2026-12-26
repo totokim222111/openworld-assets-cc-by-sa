@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_ptol_temple_helle_2",
+  "name": "0 A.D. ptol temple helle 2",
+  "name_ko": "0 A.D. ptol temple helle 2 (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Ptolemaic civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. ptol temple helle 2).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/0_A.D._ptol_temple_helle_2.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. ptol temple helle 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. ptol temple helle 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 2464,
+    "triangles": 3712,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3834,
+        0,
+        -0.7323
+      ],
+      "max": [
+        0.3834,
+        1.65,
+        0.7323
+      ],
+      "size": [
+        0.7667,
+        1.65,
+        1.4646
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 185,684 B (3,712 tris) -> WEB 76,840 B (3,712 tris, meshopt) / VR 80,716 B (3,712 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c88641a8e112f40d2a536510fc167fd31bffaca234b6c2e9002c1d41cb06525c",
+  "downloaded_at": "2026-12-26T13:43:20Z",
+  "verified_at": "2026-12-26T13:43:20Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26656,
+      "vertices": 1341,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dab09fd3e6e154920b268113544a6323b9ee2ff83e4c3cff551c8e65bea3a144",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 268888,
+      "vertices": 11136,
+      "triangles": 3712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7faf647c9640998e3793f8bf9b8841cfc18f7f2833b95cb15b22822dbee982e5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 268888,
+      "vertices": 11136,
+      "triangles": 3712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7faf647c9640998e3793f8bf9b8841cfc18f7f2833b95cb15b22822dbee982e5"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 185684,
+      "vertices": 2464,
+      "triangles": 3712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c88641a8e112f40d2a536510fc167fd31bffaca234b6c2e9002c1d41cb06525c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80716,
+      "vertices": 11136,
+      "triangles": 3712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d2a34c8dc725c07079835986638c0b99b8dad6c7b471851607c4695626d5309f",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76840,
+      "vertices": 11136,
+      "triangles": 3712,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4542c0983c36dff3f95e0eef7551a828aed16fbc407da550438efc84754edfc7",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_ptol_temple_helle_2/wiki_sa_0_a_d_ptol_temple_helle_2_web.glb"
+    }
+  }
+}

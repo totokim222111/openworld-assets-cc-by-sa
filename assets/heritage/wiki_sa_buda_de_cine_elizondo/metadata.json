@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_buda_de_cine_elizondo",
+  "name": "Buda de Cine Elizondo",
+  "name_ko": "Buda de Cine Elizondo (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "Objeto tridimensional que representa a escultura de buda de la felicidad originalmente colocado en los interiores de la obra demolida Cine Elizondo, ubicado en Monterrey, Nuevo León.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (Buda de Cine Elizondo).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Miguel Ángel López",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Buda_de_Cine_Elizondo.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Buda_de_Cine_Elizondo.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 4.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "copyright_notice": "'Buda de Cine Elizondo' by Miguel Ángel López (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Buda_de_Cine_Elizondo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "attribution": "'Buda de Cine Elizondo' by Miguel Ángel López (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Buda_de_Cine_Elizondo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 33854,
+    "triangles": 68106,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -0.7593
+      ],
+      "max": [
+        0.825,
+        1.0497,
+        0.7593
+      ],
+      "size": [
+        1.65,
+        1.0497,
+        1.5185
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,405,384 B (68,106 tris) -> WEB 1,465,048 B (68,106 tris, meshopt) / VR 1,525,912 B (67,988 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e12c7be25520135e848075b2860d199439fd3f039c82d158f4579ca32ed0919e",
+  "downloaded_at": "2026-12-26T13:43:29Z",
+  "verified_at": "2026-12-26T13:43:29Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_buda_de_cine_elizondo/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_buda_de_cine_elizondo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19348,
+      "vertices": 751,
+      "triangles": 1483,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6ad8bff4e9735fbfbc5c446f8f69bb8c4ada4347d76121f92f145125ba025649",
+      "repo_file": "assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4905136,
+      "vertices": 204318,
+      "triangles": 68106,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9695fd3c35c4c51c6bdcb2627abfdd6abe1a32534d2f654b7dee9c28eb1a6b2e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4905136,
+      "vertices": 204318,
+      "triangles": 68106,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9695fd3c35c4c51c6bdcb2627abfdd6abe1a32534d2f654b7dee9c28eb1a6b2e"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 3405384,
+      "vertices": 33854,
+      "triangles": 68106,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e12c7be25520135e848075b2860d199439fd3f039c82d158f4579ca32ed0919e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1525912,
+      "vertices": 202673,
+      "triangles": 67988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fa7efeaa15656febe31667181db73862977116a1f8a424d9c999d08f3f74cc7c",
+      "repo_file": "assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1465048,
+      "vertices": 204318,
+      "triangles": 68106,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50154ce6cd6ca55bc388ffea59e7eec33bff014b19f636d50711875c765c389c",
+      "repo_file": "assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_buda_de_cine_elizondo/wiki_sa_buda_de_cine_elizondo_web.glb"
+    }
+  }
+}

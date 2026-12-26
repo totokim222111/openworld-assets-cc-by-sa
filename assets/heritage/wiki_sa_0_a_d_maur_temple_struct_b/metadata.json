@@ -1,0 +1,150 @@
+{
+  "asset_id": "wiki_sa_0_a_d_maur_temple_struct_b",
+  "name": "0 A.D. maur temple struct b",
+  "name_ko": "0 A.D. maur temple struct b (Wikimedia CC BY-SA 아시아 사원·불상)",
+  "description": "A structural mesh of the Mauryas civilization from the computer game 0 A.D. by Wildfire Games.",
+  "description_ko": "Wikimedia Commons 공개 CC BY-SA 아시아 사원·불상 3D 스캔 (0 A.D. maur temple struct b).",
+  "category": "heritage",
+  "subcategory": "wikimedia_3d",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Wikimedia Commons 3D Archive",
+  "author": "Wildfire Games (https://wildfiregames.com/)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_b.stl",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/0_A.D._maur_temple_struct_b.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY-SA 3.0",
+  "license_bucket": "cc_by_sa",
+  "license_grade": "YELLOW",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "copyright_notice": "'0 A.D. maur temple struct b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "attribution": "'0 A.D. maur temple struct b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "unknown",
+    "attribution_required": "allowed",
+    "share_alike_required": "allowed"
+  },
+  "geometry": {
+    "format": "STL/GLB",
+    "vertices": 1365,
+    "triangles": 1972,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4409,
+        0,
+        -0.5455
+      ],
+      "max": [
+        0.4409,
+        1.65,
+        0.5455
+      ],
+      "size": [
+        0.8818,
+        1.65,
+        1.091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 98,684 B (1,972 tris) -> WEB 44,808 B (1,972 tris, meshopt) / VR 46,980 B (1,972 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9b50f2ceb8eef5ae64852f2d08a47ef92f0e6c82a40c45e27b4126231a93f410",
+  "downloaded_at": "2026-12-26T13:43:14Z",
+  "verified_at": "2026-12-26T13:43:14Z",
+  "tags": [
+    "wikimedia",
+    "cc-by-sa",
+    "sharealike",
+    "heritage",
+    "sculpture",
+    "heritage",
+    "아시아 사원·불상"
+  ],
+  "preview_image": "assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/preview.png",
+  "turntable_image": "assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23076,
+      "vertices": 1051,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e763714102f7630470f04d1f5fc75fbaff46ec0c4ebdc9f4fe42e0b44cf60fc3",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 143504,
+      "vertices": 5916,
+      "triangles": 1972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f2c1f8ba3db84f0e7841328d00511239b2792ad1f790dbefc7aee163aee6a46a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 143504,
+      "vertices": 5916,
+      "triangles": 1972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f2c1f8ba3db84f0e7841328d00511239b2792ad1f790dbefc7aee163aee6a46a"
+    },
+    "SOURCE": {
+      "format": "STL",
+      "file_size": 98684,
+      "vertices": 1365,
+      "triangles": 1972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9b50f2ceb8eef5ae64852f2d08a47ef92f0e6c82a40c45e27b4126231a93f410"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46980,
+      "vertices": 5916,
+      "triangles": 1972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b2832f780d7f82e2ab6e88da9fe8c04db0d0cc86148e572996a2163437663a9",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 44808,
+      "vertices": 5916,
+      "triangles": 1972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f673f561a54a2282aa34d495e3dcf89c1e19e1067750eb646e04233dcc89ebae",
+      "repo_file": "assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by-sa/main/assets/heritage/wiki_sa_0_a_d_maur_temple_struct_b/wiki_sa_0_a_d_maur_temple_struct_b_web.glb"
+    }
+  }
+}

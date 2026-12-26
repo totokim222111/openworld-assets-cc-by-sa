@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — CC BY-SA (ShareAlike)
-# Generated: 2026-12-26T10:44:00Z
+# Generated: 2026-12-26T16:10:30Z
 # License Policy: CC BY-SA 4.0 / 3.0 (Attribution-ShareAlike). Derivatives MUST be distributed under the same CC BY-SA license with full attribution (`CREDITS.txt`).
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -70,6 +70,12 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl
   Credit   : '0 A.D. athen ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_athen_temple_struct] 0 A.D. athen temple struct (0 A.D. athen temple struct (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._athen_temple_struct.stl
+  Credit   : '0 A.D. athen temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._athen_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_brit_fortress_2] 0 A.D. brit fortress 2 (0 A.D. brit fortress 2 (Wikimedia CC BY-SA 궁궐·성채·사원))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -135,6 +141,12 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl
   Credit   : '0 A.D. Han ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_han_shrine] 0 A.D. Han shrine (0 A.D. Han shrine (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._Han_shrine.stl
+  Credit   : '0 A.D. Han shrine' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._Han_shrine.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_hele_fortress_up] 0 A.D. hele fortress up (0 A.D. hele fortress up (Wikimedia CC BY-SA 궁궐·성채·사원))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -208,6 +220,18 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl
   Credit   : '0 A.D. kart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_kart_temple_b] 0 A.D. kart temple b (0 A.D. kart temple b (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_b.stl
+  Credit   : '0 A.D. kart temple b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_kart_temple_big] 0 A.D. kart temple big (0 A.D. kart temple big (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_big.stl
+  Credit   : '0 A.D. kart temple big' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kart_temple_big.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_kart_tower_artillery] 0 A.D. kart tower artillery (0 A.D. kart tower artillery (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -244,11 +268,77 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kush_pyramid_4.stl
   Credit   : '0 A.D. kush pyramid 4' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_pyramid_4.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_kush_temple_amun] 0 A.D. kush temple amun (0 A.D. kush temple amun (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun.stl
+  Credit   : '0 A.D. kush temple amun' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_kush_temple_amun_back] 0 A.D. kush temple amun back (0 A.D. kush temple amun back (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_back.stl
+  Credit   : '0 A.D. kush temple amun back' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_back.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_kush_temple_amun_front] 0 A.D. kush temple amun front (0 A.D. kush temple amun front (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_front.stl
+  Credit   : '0 A.D. kush temple amun front' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._kush_temple_amun_front.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_mace_ship_trireme] 0 A.D. mace ship trireme (0 A.D. mace ship trireme (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl
   Credit   : '0 A.D. mace ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_mace_temple_struct] 0 A.D. mace temple struct (0 A.D. mace temple struct (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._mace_temple_struct.stl
+  Credit   : '0 A.D. mace temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._mace_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_big_stupa_gates] 0 A.D. maur big stupa gates (0 A.D. maur big stupa gates (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_gates.stl
+  Credit   : '0 A.D. maur big stupa gates' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_gates.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_big_stupa_struct] 0 A.D. maur big stupa struct (0 A.D. maur big stupa struct (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct.stl
+  Credit   : '0 A.D. maur big stupa struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_big_stupa_struct_complete] 0 A.D. maur big stupa struct complete (0 A.D. maur big stupa struct complete (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_complete.stl
+  Credit   : '0 A.D. maur big stupa struct complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_big_stupa_struct_dome] 0 A.D. maur big stupa struct dome (0 A.D. maur big stupa struct dome (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_dome.stl
+  Credit   : '0 A.D. maur big stupa struct dome' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_big_stupa_struct_dome.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_temple_struct] 0 A.D. maur temple struct (0 A.D. maur temple struct (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct.stl
+  Credit   : '0 A.D. maur temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_temple_struct_b] 0 A.D. maur temple struct b (0 A.D. maur temple struct b (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_b.stl
+  Credit   : '0 A.D. maur temple struct b' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_b.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_maur_temple_struct_complete] 0 A.D. maur temple struct complete (0 A.D. maur temple struct complete (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_complete.stl
+  Credit   : '0 A.D. maur temple struct complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._maur_temple_struct_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_maur_tower_double_a] 0 A.D. maur tower double a (0 A.D. maur tower double a (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -286,6 +376,18 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl
   Credit   : '0 A.D. pers ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_pers_temple_1] 0 A.D. pers temple 1 (0 A.D. pers temple 1 (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._pers_temple_1.stl
+  Credit   : '0 A.D. pers temple 1' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._pers_temple_1.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_lighthouse] 0 A.D. ptol lighthouse (0 A.D. ptol lighthouse (Wikimedia CC BY-SA 역사 랜드마크))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_lighthouse.stl
+  Credit   : '0 A.D. ptol lighthouse' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_lighthouse.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_ptol_ship_bireme] 0 A.D. ptol ship bireme (0 A.D. ptol ship bireme (Wikimedia CC BY-SA 교통·구조물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -309,6 +411,30 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl
   Credit   : '0 A.D. ptol ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_temple_helle] 0 A.D. ptol temple helle (0 A.D. ptol temple helle (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle.stl
+  Credit   : '0 A.D. ptol temple helle' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_temple_helle_2] 0 A.D. ptol temple helle 2 (0 A.D. ptol temple helle 2 (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2.stl
+  Credit   : '0 A.D. ptol temple helle 2' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_temple_helle_2_complete] 0 A.D. ptol temple helle 2 complete (0 A.D. ptol temple helle 2 complete (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2_complete.stl
+  Credit   : '0 A.D. ptol temple helle 2 complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_2_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_ptol_temple_helle_complete] 0 A.D. ptol temple helle complete (0 A.D. ptol temple helle complete (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_complete.stl
+  Credit   : '0 A.D. ptol temple helle complete' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_complete.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_ptol_tower_artillery] 0 A.D. ptol tower artillery (0 A.D. ptol tower artillery (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -376,6 +502,12 @@
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl
   Credit   : '0 A.D. rome ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_0_a_d_rome_temple_big] 0 A.D. rome temple big (0 A.D. rome temple big (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._rome_temple_big.stl
+  Credit   : '0 A.D. rome temple big' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._rome_temple_big.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_0_a_d_rome_tower_artillery] 0 A.D. rome tower artillery (0 A.D. rome tower artillery (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
@@ -411,6 +543,12 @@
   License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
   Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl
   Credit   : '0 A.D. spart ship trireme' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_ship_trireme.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
+[wiki_sa_0_a_d_spart_temple_struct] 0 A.D. spart temple struct (0 A.D. spart temple struct (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source   : https://commons.wikimedia.org/wiki/File:0_A.D._spart_temple_struct.stl
+  Credit   : '0 A.D. spart temple struct' by Wildfire Games (https://wildfiregames.com/) (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:0_A.D._spart_temple_struct.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
 [wiki_sa_0_a_d_spart_tower_bolt] 0 A.D. spart tower bolt (0 A.D. spart tower bolt (Wikimedia CC BY-SA 역사 건축물))
   Provider : Wikimedia Commons 3D Archive | Author: Wildfire Games (https://wildfiregames.com/)
@@ -586,6 +724,12 @@
   Source   : https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl
   Credit   : 'Brazilian battleship Riachuelo (1914) - Project 781 3D model' by Maikê (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Brazilian_battleship_Riachuelo_(1914)_-_Project_781_3D_model.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
+[wiki_sa_buda_de_cine_elizondo] Buda de Cine Elizondo (Buda de Cine Elizondo (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: Miguel Ángel López
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Buda_de_Cine_Elizondo.stl
+  Credit   : 'Buda de Cine Elizondo' by Miguel Ángel López (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Buda_de_Cine_Elizondo.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
 [wiki_sa_bust_of_augustus_mahg_009164_high_po] Marble Bust of Emperor Augustus (MAHG Museum Scan) (아우구스투스 황제 대리석 흉상 (제네바 박물관))
   Provider : Wikimedia Commons 3D Archive | Author: Rama
   License  : CC BY-SA 3.0 FR (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en)
@@ -640,6 +784,12 @@
   Source   : https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl
   Credit   : 'EiffelTower fixed' by Newcandle from Thingiverse (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:EiffelTower_fixed.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
 
+[wiki_sa_fontaine_wallace_du_parc_des_bastion] Fontaine Wallace du parc des Bastions-High poly (Fontaine Wallace du parc des Bastions-High poly (Wikimedia CC BY-SA 역사 랜드마크))
+  Provider : Wikimedia Commons 3D Archive | Author: Rama
+  License  : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en)
+  Source   : https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl
+  Credit   : 'Fontaine Wallace du parc des Bastions-High poly' by Rama (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_du_parc_des_Bastions-High_poly.stl) is licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 3.0 license.
+
 [wiki_sa_hippopotamus_amphibius_mandible_3d_s] Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228 (Hippopotamus amphibius (mandible) 3d scan Natural History Museum University of Pisa C228 (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: Patrizia17
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
@@ -681,6 +831,12 @@
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:MSR-Buste-de-satyre-2005-1-1.stl
   Credit   : 'MSR-Buste-de-satyre-2005-1-1' by Musée Saint-Raymond/IMA Solutions (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:MSR-Buste-de-satyre-2005-1-1.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_night_godness_statue_2023_09_1694689] Night godness statue 2023-09 1694689871 (Night godness statue 2023-09 1694689871 (Wikimedia CC BY-SA 역사 랜드마크))
+  Provider : Wikimedia Commons 3D Archive | Author: Artyom Svetlov
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Night_godness_statue_2023-09_1694689871.stl
+  Credit   : 'Night godness statue 2023-09 1694689871' by Artyom Svetlov (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Night_godness_statue_2023-09_1694689871.stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_notamacropus_agilis_skull_3d_scan_na] Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Notamacropus agilis (skull) 3d scan Natural History Museum University of Pisa C 1252 (Wikimedia CC BY-SA 자연사·고고학 표본))
   Provider : Wikimedia Commons 3D Archive | Author: SimoneFarina77
@@ -743,6 +899,12 @@ Extraction + Tweaks (smoothing): PantheraLeo1359531  (Wikimedia Commons 3D Archi
   License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
   Source   : https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl
   Credit   : 'Statue of Aphrodite with dolphin, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
+
+[wiki_sa_statue_of_khonsu_3d_photogrammetry_s] Statue of Khonsu, 3D photogrammetry scan (STL) (Statue of Khonsu, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 아시아 사원·불상))
+  Provider : Wikimedia Commons 3D Archive | Author: OmarElAtabany
+  License  : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source   : https://commons.wikimedia.org/wiki/File:Statue_of_Khonsu,_3D_photogrammetry_scan_(STL).stl
+  Credit   : 'Statue of Khonsu, 3D photogrammetry scan (STL)' by OmarElAtabany (Wikimedia Commons 3D Archive, https://commons.wikimedia.org/wiki/File:Statue_of_Khonsu,_3D_photogrammetry_scan_(STL).stl) is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. Derivative distributed under the same CC BY-SA 4.0 license.
 
 [wiki_sa_statue_of_pen_menkh_the_governor_of_] Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL) (Statue of Pen-Menkh the Governor of Dendara, 3D photogrammetry scan (STL) (Wikimedia CC BY-SA 고대·중세 유물))
   Provider : Wikimedia Commons 3D Archive | Author: OmarElAtabany
